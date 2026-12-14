@@ -170,35 +170,68 @@
     }
   }
 
-  // ===== 3. Przykłady: przycisk „Porównaj wersje” =====
-  // Bez JS obie kolumny są po prostu widoczne. Przycisk tylko wyróżnia różnice:
-  // przekreśla kroki ręczne, które znikają ([data-gone]), i podświetla kroki AI.
-  document.querySelectorAll('[data-example]').forEach((ex) => {
-    const foot = ex.querySelector('.example__foot');
-    const cols = ex.querySelector('.example__cols');
-    if (!foot || !cols) return;
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'btn btn--quiet example__cmp';
-    b.textContent = 'Porównaj wersje';
-    b.setAttribute('aria-pressed', 'false');
-    b.setAttribute('aria-controls', cols.id);
-    b.addEventListener('click', () => {
-      const on = b.getAttribute('aria-pressed') !== 'true';
-      b.setAttribute('aria-pressed', String(on));
-      ex.classList.toggle('is-compare', on);
-      ex.querySelectorAll('[data-gone]').forEach((li) => {
-        const note = li.querySelector('.step__note');
-        if (on && !note) {
-          const s = document.createElement('span');
-          s.className = 'visually-hidden step__note';
-          s.textContent = ' (znika po automatyzacji)';
-          li.append(s);
-        } else if (!on && note) note.remove();
+  // ===== 3. Przykłady: kartki z zakładkami (wzorzec tabs) =====
+  // Bez JS trzy sekcje są widoczne jedna pod drugą. Tu dokładamy pasek zakładek;
+  // widoczna jest jedna kartka, pozostałe wystają zza niej jako zakładki.
+  const tabsBox = document.querySelector('[data-tabs]');
+  if (tabsBox) {
+    const panels = [...tabsBox.querySelectorAll('.tabs__panel')];
+    const list = document.createElement('div');
+    list.className = 'tabs__list';
+    list.setAttribute('role', 'tablist');
+    list.setAttribute('aria-label', 'Przykłady');
+    const tabs = panels.map((panel) => {
+      const tab = document.createElement('button');
+      tab.type = 'button';
+      tab.className = 'tabs__tab';
+      tab.id = `${panel.id}-tab`;
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', panel.id);
+      tab.setAttribute('aria-label', panel.querySelector('.tabs__h').textContent);
+      const full = document.createElement('span');
+      full.className = 'tabs__full';
+      full.innerHTML = panel.querySelector('.tabs__h').innerHTML;
+      const short = document.createElement('span');
+      short.className = 'tabs__short';
+      short.textContent = panel.dataset.short;
+      tab.append(full, short);
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', tab.id);
+      panel.tabIndex = 0;
+      list.append(tab);
+      return tab;
+    });
+    const select = (idx, focus) => {
+      tabs.forEach((tab, i) => {
+        const on = i === idx;
+        tab.setAttribute('aria-selected', String(on));
+        tab.tabIndex = on ? 0 : -1;
+        tab.style.zIndex = on ? tabs.length + 1 : tabs.length - i;
+        panels[i].hidden = !on;
+      });
+      if (focus) {
+        tabs[idx].focus();
+        tabs[idx].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      }
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(i, false));
+      tab.addEventListener('keydown', (e) => {
+        const n = tabs.length;
+        let j = null;
+        if (e.key === 'ArrowRight') j = (i + 1) % n;
+        else if (e.key === 'ArrowLeft') j = (i - 1 + n) % n;
+        else if (e.key === 'Home') j = 0;
+        else if (e.key === 'End') j = n - 1;
+        if (j === null) return;
+        e.preventDefault();
+        select(j, true);
       });
     });
-    foot.append(b);
-  });
+    tabsBox.prepend(list);
+    tabsBox.classList.add('is-enhanced');
+    select(0, false);
+  }
 
   // ===== 4. Log przykładowej automatyzacji =====
   const tlog = document.querySelector('[data-tlog]');

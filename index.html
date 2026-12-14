@@ -251,7 +251,8 @@
       </div>
     </section>
 
-    <!-- PRZYKŁADY (przełączniki widoku: interactive.js). Bez JS widoczne obie wersje. -->
+    <!-- PRZYKŁADY: kartki z zakładkami. Bez JS trzy sekcje jedna pod drugą;
+         interactive.js dokłada pasek zakładek (wzorzec tabs) i pokazuje jedną kartkę naraz. -->
     <section class="section" id="przyklady" aria-labelledby="przyklady-h">
       <div class="container row">
         <header class="row__label">
@@ -261,86 +262,38 @@
         </header>
         <div class="row__body">
           <p class="hook">Rozpoznajesz u&nbsp;siebie któryś z&nbsp;tych scenariuszy? Porządki zaczynam zawsze od jednej, najbardziej uciążliwej czynności.</p>
-          <article class="example" data-example aria-labelledby="ex1-h">
-            <h3 id="ex1-h">Zapytania z formularza</h3>
-            <div class="example__cols" id="ex1-cols">
-              <div class="example__col" data-col="manual">
-                <h4 class="example__colh">Ręcznie · 5 kroków</h4>
-                <ol class="steps">
-                  <li data-gone><span class="tag tag--you">Ty</span>Sprawdzasz skrzynkę z formularza</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Przepisujesz dane do arkusza</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Oceniasz temat i pilność</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Wpisujesz kontakt do CRM</li>
-                  <li><span class="tag tag--you">Ty</span>Piszesz odpowiedź od zera</li>
-                </ol>
-              </div>
-              <div class="example__col" data-col="auto">
-                <h4 class="example__colh">Z automatyzacją · 4 AI + 1 Ty</h4>
-                <ol class="steps">
-                  <li><span class="tag">AI</span>Zgłoszenie trafia do automatyzacji</li>
-                  <li><span class="tag">AI</span>AI nadaje temat i pilność</li>
-                  <li><span class="tag">AI</span>Kontakt zapisuje się w CRM</li>
-                  <li><span class="tag">AI</span>Powstaje szkic odpowiedzi</li>
-                  <li><span class="tag tag--you">Ty</span>Czytasz szkic i wysyłasz</li>
-                </ol>
-              </div>
-            </div>
-            <div class="example__foot">
-              <p class="example__count">Kroki ręczne: <strong>5</strong><span class="visually-hidden"> przed automatyzacją,</span> <span aria-hidden="true">→</span> <strong>1</strong><span class="visually-hidden"> po automatyzacji</span></p>
-            </div>
-          </article>
-          <article class="example" data-example aria-labelledby="ex2-h">
-            <h3 id="ex2-h">Faktury z poczty</h3>
-            <div class="example__cols" id="ex2-cols">
-              <div class="example__col" data-col="manual">
-                <h4 class="example__colh">Ręcznie · 4 kroki</h4>
-                <ol class="steps">
-                  <li data-gone><span class="tag tag--you">Ty</span>Otwierasz maila i załącznik PDF</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Przepisujesz kontrahenta, kwotę i termin</li>
-                  <li><span class="tag tag--you">Ty</span>Sprawdzasz, czy nie ma literówek</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Zapisujesz plik w folderze</li>
-                </ol>
-              </div>
-              <div class="example__col" data-col="auto">
-                <h4 class="example__colh">Z automatyzacją · 3 AI + 1 Ty</h4>
-                <ol class="steps">
-                  <li><span class="tag">AI</span>Faktura z wydzielonej skrzynki trafia do automatyzacji</li>
-                  <li><span class="tag">AI</span>Odczyt kontrahenta, kwoty i terminu</li>
-                  <li><span class="tag">AI</span>Wiersz w arkuszu, plik w folderze</li>
-                  <li><span class="tag tag--you">Ty</span>Sprawdzasz tylko odczyty oznaczone jako niepewne</li>
-                </ol>
-              </div>
-            </div>
-            <div class="example__foot">
-              <p class="example__count">Kroki ręczne: <strong>4</strong><span class="visually-hidden"> przed automatyzacją,</span> <span aria-hidden="true">→</span> <strong>1</strong><span class="visually-hidden"> po automatyzacji</span></p>
-            </div>
-          </article>
-          <article class="example" data-example aria-labelledby="ex3-h">
-            <h3 id="ex3-h">Cotygodniowe zestawienie</h3>
-            <div class="example__cols" id="ex3-cols">
-              <div class="example__col" data-col="manual">
-                <h4 class="example__colh">Ręcznie · 5 kroków</h4>
-                <ol class="steps">
-                  <li data-gone><span class="tag tag--you">Ty</span>Eksportujesz dane ze sprzedaży</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Eksportujesz dane z księgowości</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Eksportujesz stany magazynu</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Sklejasz liczby w arkuszu</li>
-                  <li data-gone><span class="tag tag--you">Ty</span>Wysyłasz zestawienie zespołowi</li>
-                </ol>
-              </div>
-              <div class="example__col" data-col="auto">
-                <h4 class="example__colh">Z automatyzacją · 3 AI, bez Ciebie</h4>
-                <ol class="steps">
-                  <li><span class="tag">AI</span>W poniedziałek rano pobranie danych z trzech systemów</li>
-                  <li><span class="tag">AI</span>Złożenie zestawienia w arkuszu</li>
-                  <li><span class="tag">AI</span>Mail z zestawieniem do zespołu</li>
-                </ol>
-              </div>
-            </div>
-            <div class="example__foot">
-              <p class="example__count">Kroki ręczne: <strong>5</strong><span class="visually-hidden"> przed automatyzacją,</span> <span aria-hidden="true">→</span> <strong>0</strong><span class="visually-hidden"> po automatyzacji</span></p>
-            </div>
-          </article>
+          <div class="tabs" data-tabs>
+            <section class="tabs__panel" id="ex1" data-short="Zapytania" aria-labelledby="ex1-h">
+              <h3 class="tabs__h" id="ex1-h">Zapytania z&nbsp;formularza</h3>
+              <p class="tabs__sum">Zgłoszenie samo trafia do CRM, a&nbsp;Ty tylko zatwierdzasz szkic odpowiedzi.</p>
+              <ol class="steps">
+                <li><span class="tag">AI</span>Zgłoszenie trafia do automatyzacji</li>
+                <li><span class="tag">AI</span>AI nadaje temat i pilność</li>
+                <li><span class="tag">AI</span>Kontakt zapisuje się w CRM</li>
+                <li><span class="tag">AI</span>Powstaje szkic odpowiedzi</li>
+                <li><span class="tag tag--you">Ty</span>Czytasz szkic i wysyłasz</li>
+              </ol>
+            </section>
+            <section class="tabs__panel" id="ex2" data-short="Faktury" aria-labelledby="ex2-h">
+              <h3 class="tabs__h" id="ex2-h">Faktury z&nbsp;poczty</h3>
+              <p class="tabs__sum">Kontrahent, kwota i&nbsp;termin same lądują w&nbsp;arkuszu; sprawdzasz tylko niepewne odczyty.</p>
+              <ol class="steps">
+                <li><span class="tag">AI</span>Faktura z wydzielonej skrzynki trafia do automatyzacji</li>
+                <li><span class="tag">AI</span>Odczyt kontrahenta, kwoty i terminu</li>
+                <li><span class="tag">AI</span>Wiersz w arkuszu, plik w folderze</li>
+                <li><span class="tag tag--you">Ty</span>Sprawdzasz tylko odczyty oznaczone jako niepewne</li>
+              </ol>
+            </section>
+            <section class="tabs__panel" id="ex3" data-short="Raport" aria-labelledby="ex3-h">
+              <h3 class="tabs__h" id="ex3-h">Cotygodniowe zestawienie</h3>
+              <p class="tabs__sum">W&nbsp;poniedziałek rano raport przychodzi do zespołu sam, bez Twojego udziału.</p>
+              <ol class="steps">
+                <li><span class="tag">AI</span>W poniedziałek rano pobranie danych z trzech systemów</li>
+                <li><span class="tag">AI</span>Złożenie zestawienia w arkuszu</li>
+                <li><span class="tag">AI</span>Mail z zestawieniem do zespołu</li>
+              </ol>
+            </section>
+          </div>
         </div>
       </div>
     </section>
