@@ -84,45 +84,57 @@
     <!-- WSTĘP — pełna granatowa sekcja -->
     <section class="hero" aria-labelledby="hero-h">
       <div class="container hero__inner">
-        <p class="kicker">Automatyzacje · narzędzia AI · strony internetowe</p>
-        <h1 id="hero-h">Porządek w&nbsp;codziennej pracy małej firmy.</h1>
-        <p class="lead">Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — żeby nikt nie przepisywał danych ręcznie. AI dokładam tylko tam, gdzie się sprawdza.</p>
-        <p class="hero__cta">
-          <a href="#kontakt" class="btn btn--light">Opisz proces — odpowiem mailem</a>
-          <a href="#przyklady" class="link link--light">Zobacz przykłady</a>
-        </p>
+        <div class="hero__text">
+          <p class="kicker">Automatyzacje · narzędzia AI · strony internetowe</p>
+          <h1 id="hero-h">Porządek w&nbsp;codziennej pracy małej firmy.</h1>
+          <p class="lead">Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — żeby nikt nie przepisywał danych ręcznie. AI dokładam tylko tam, gdzie się sprawdza.</p>
+          <p class="hero__cta">
+            <a href="#kontakt" class="btn btn--light">Opisz proces — odpowiem mailem</a>
+            <a href="#przyklady" class="link link--light">Zobacz przykłady</a>
+          </p>
+        </div>
+        <aside class="hero__card" aria-labelledby="hero-card-h">
+          <h2 id="hero-card-h" class="hero__card-title">Warunki współpracy</h2>
+          <dl class="terms">
+            <div><dt>Kontakt</dt><dd>Jedna osoba od rozmowy do wdrożenia</dd></div>
+            <div><dt>Wycena</dt><dd>Cena i termin na piśmie przed startem</dd></div>
+            <div><dt>Odpowiedź</dt><dd>W ciągu 2 dni roboczych</dd></div>
+            <div><dt>Po wdrożeniu</dt><dd>Instrukcja na jednej kartce A4</dd></div>
+          </dl>
+        </aside>
       </div>
-      <!-- pas przejściowy: granat → granatowa szarość → beż -->
-      <div class="hero__band">
-        <ul class="container facts">
-          <li>Jedna osoba od rozmowy do wdrożenia</li>
-          <li>Cena i termin na piśmie przed startem</li>
-          <li>Odpowiedź w 2 dni robocze</li>
-        </ul>
-      </div>
+      <div class="hero__band" aria-hidden="true"></div>
     </section>
 
     <!-- ZAKRES I KOSZTY -->
     <section class="section" id="uslugi" aria-labelledby="uslugi-h">
       <div class="container row">
         <header class="row__label">
-          <p class="eyebrow">Zakres</p>
-          <h2 id="uslugi-h">Zakres i&nbsp;koszty</h2>
+          <p class="eyebrow">Zakres i koszty</p>
+          <h2 id="uslugi-h">Co robię i&nbsp;ile to kosztuje</h2>
+          <p class="row__hint">Ceny orientacyjne, netto, bez abonamentów narzędzi. Dane demonstracyjne.</p>
         </header>
         <div class="row__body">
           <table class="price-table">
-            <caption>Netto, bez abonamentów narzędzi. Dane demonstracyjne.</caption>
+            <caption class="visually-hidden">Usługi, zakres i orientacyjne ceny netto</caption>
             <thead>
-              <tr><th scope="col">Zakres</th><th scope="col">Netto</th></tr>
+              <tr><th scope="col">Usługa</th><th scope="col">Netto</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Automatyzacja między aplikacjami<small>np. formularz → arkusz → e-mail</small></th><td>1 200 – 2 500 zł</td></tr>
-              <tr><th scope="row">Narzędzie AI w jednym zadaniu<small>np. sortowanie zapytań, odczyt faktur</small></th><td>3 000 – 7 000 zł</td></tr>
-              <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td>2 500 – 6 000 zł</td></tr>
-              <tr><th scope="row">Przegląd procesów lub warsztat<small>lista priorytetów albo szkolenie zespołu</small></th><td>od 1 500 zł / dzień</td></tr>
+              <tr><th scope="row">Automatyzacja między aplikacjami<small>Łączę pocztę, arkusze i CRM, żeby dane przechodziły same; dostajesz działający przepływ z powiadomieniem o błędach.</small></th><td>1 200 – 2 500 zł</td></tr>
+              <tr><th scope="row">Narzędzie AI w jednym zadaniu<small>Testuję model na Twoich przykładach, np. sortowanie zapytań; dostajesz narzędzie albo uczciwą informację, że prostsze rozwiązanie wystarczy.</small></th><td>3 000 – 7 000 zł</td></tr>
+              <tr><th scope="row">Strona lub landing page<small>Lekka strona z formularzem podpiętym pod proces; dostajesz stronę i automatyczny obieg zgłoszeń.</small></th><td>2 500 – 6 000 zł</td></tr>
+              <tr><th scope="row">Przegląd procesów lub warsztat<small>Przechodzę z zespołem przez codzienną pracę; dostajesz listę zmian uszeregowaną według zysku i kosztu.</small></th><td>od 1 500 zł / dzień</td></tr>
             </tbody>
           </table>
-          <p class="muted">Przebieg: opis problemu → propozycja na piśmie → wdrożenie na danych testowych → opieka po starcie.</p>
+
+          <h3 class="subhead">Przebieg</h3>
+          <ol class="flow">
+            <li><span class="flow__n">1</span>Opis problemu mailem</li>
+            <li><span class="flow__n">2</span>Propozycja na piśmie</li>
+            <li><span class="flow__n">3</span>Wdrożenie i testy</li>
+            <li><span class="flow__n">4</span>Opieka po starcie</li>
+          </ol>
         </div>
       </div>
     </section>
@@ -166,7 +178,10 @@
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">O mnie</p>
-          <img class="portrait" src="img/avatar-karol.svg" width="400" height="500" alt="Karol Pucybut (ilustracja, postać fikcyjna)" loading="lazy" decoding="async">
+          <figure class="monogram">
+            <div class="monogram__mark" aria-hidden="true">KP</div>
+            <figcaption>Karol Pucybut</figcaption>
+          </figure>
         </header>
         <div class="row__body">
           <h2 id="o-mnie-h">Karol Pucybut</h2>
@@ -232,7 +247,7 @@
         <div class="row__body">
           <p>Kilka zdań wystarczy. Odpowiadam osobiście w ciągu 2 dni roboczych.</p>
           <p class="contact__info">
-            <a data-contact-email href="#kontakt">adres e-mail pojawi się po załadowaniu strony</a> · Polska, praca zdalna
+            <a data-contact-email href="mailto:kontakt@example.com">kontakt@example.com</a> · Polska, praca zdalna
           </p>
           <p class="note">Wersja ćwiczeniowa: adres jest przykładowy (example.com), więc wiadomości nigdzie nie trafią.</p>
 
@@ -280,11 +295,11 @@
               <button type="submit" class="btn" aria-describedby="f-submit-note">Przygotuj wiadomość</button>
               <p class="form__note" id="f-submit-note">Otworzy się Twój program pocztowy z gotowym tekstem. Wyślesz go dopiero tam.</p>
             </div>
-            <noscript><p class="form__note">Formularz i adres e-mail wymagają włączonego JavaScriptu.</p></noscript>
+            <noscript><p class="form__note">Formularz wymaga JavaScriptu — napisz bezpośrednio na kontakt@example.com.</p></noscript>
 
             <div class="form__status" role="status" aria-live="polite"></div>
             <div class="form__fallback" hidden>
-              <p>Jeśli program pocztowy się nie otworzył, skopiuj wiadomość lub napisz na <a data-contact-email href="#kontakt">adres kontaktowy</a>.</p>
+              <p>Jeśli program pocztowy się nie otworzył, skopiuj wiadomość lub napisz na <a data-contact-email href="mailto:kontakt@example.com">kontakt@example.com</a>.</p>
               <button type="button" class="btn btn--quiet" id="copy-message">Kopiuj wiadomość</button>
               <label class="visually-hidden" for="message-preview">Treść wiadomości do skopiowania</label>
               <textarea id="message-preview" class="form__preview" rows="6" readonly hidden></textarea>
@@ -304,7 +319,7 @@
         </header>
         <div class="row__body">
           <div id="game-slot" class="game-slot">
-            <p class="game__help">Strzałki — wybór karty, Enter lub Spacja — odkrycie.</p>
+
           </div>
         </div>
       </div>

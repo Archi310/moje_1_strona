@@ -1,5 +1,8 @@
 // =====================================================================
-// KONFIGURACJA — jedyne miejsce, w którym jest adres kontaktowy.
+// KONFIGURACJA — źródło prawdy dla adresu kontaktowego.
+// Skrypt nadpisuje nim wszystkie elementy [data-contact-email]. W HTML adres
+// jest też wpisany wprost (żeby był widoczny bez JS) — przy zmianie wyszukaj
+// „data-contact-email” w index.html i polityka-prywatnosci.html.
 // Strona ćwiczeniowa: example.com to domena zarezerwowana do przykładów
 // (RFC 2606), więc wiadomości nigdzie nie dotrą. W prawdziwym wdrożeniu
 // wpisz tu własny adres.

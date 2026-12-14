@@ -13,12 +13,19 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
   <style>
-    .legal { padding: clamp(3rem, 7vw, 5rem) 0 var(--section-y); }
+    .legal-head { background: var(--accent); color: var(--on-accent); padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(2rem, 5vw, 3rem); }
+    .legal-head h1 { color: var(--on-accent); margin-bottom: .4em; }
+    .legal-head p { margin: 0; color: var(--on-accent-muted); max-width: 60ch; }
+    .legal { padding: clamp(2.5rem, 6vw, 4rem) 0 var(--section-y); }
     .legal .container { max-width: 680px; }
-    .legal h2 { font-size: 1.3rem; margin-top: 2.5rem; }
+    .legal h2 { font-size: 1.3rem; margin-top: 2.5rem; scroll-margin-top: 84px; }
     .legal ul { list-style: disc; padding-left: 1.3rem; margin: 0 0 1em; }
     .legal li { margin-bottom: .35em; }
-    .legal .disclaimer { padding: 1rem 0; border-block: 1px solid var(--line); }
+    .toc { padding: 1.2rem 0; border-block: 1px solid var(--line); }
+    .toc h2 { margin: 0 0 .6rem; font-family: var(--sans); font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    .toc ol { list-style: decimal; padding-left: 1.4rem; columns: 2 16rem; column-gap: 2rem; }
+    .toc li { margin: 0; }
+    .toc a { display: inline-flex; align-items: center; min-height: 44px; }
   </style>
 </head>
 <body>
@@ -37,27 +44,42 @@
     </div>
   </header>
 
-  <main id="tresc" class="legal" tabindex="-1">
-    <div class="container">
-      <h1>Polityka prywatności</h1>
+  <main id="tresc" tabindex="-1">
+    <div class="legal-head">
+      <div class="container">
+        <h1>Polityka prywatności</h1>
+        <p>Strona ćwiczeniowa: administrator, adres, NIP i dostawcy są fikcyjni. Tekst jest przykładem, nie poradą prawną.</p>
+      </div>
+    </div>
 
-      <p class="disclaimer">
-        <strong>Strona ćwiczeniowa — wszystkie dane są fikcyjne.</strong> Administrator, adres, NIP i dostawcy
-        wymienieni poniżej zostali wymyśleni na potrzeby ćwiczenia. Tekst jest przykładem, a nie poradą prawną —
-        przy prawdziwym wdrożeniu trzeba go dostosować i w razie wątpliwości skonsultować z prawnikiem.
-      </p>
+    <div class="legal">
+    <div class="container">
+      <nav class="toc" aria-labelledby="toc-h">
+        <h2 id="toc-h">Spis treści</h2>
+        <ol>
+          <li><a href="#administrator">Kto jest administratorem danych</a></li>
+          <li><a href="#dane">Jakie dane zbieram i skąd</a></li>
+          <li><a href="#cel">Cel i podstawa prawna</a></li>
+          <li><a href="#okres">Jak długo przechowuję dane</a></li>
+          <li><a href="#odbiorcy">Komu mogą być przekazane dane</a></li>
+          <li><a href="#prawa">Twoje prawa</a></li>
+          <li><a href="#cookies">Hosting, pliki cookies i statystyki</a></li>
+          <li><a href="#dobrowolnosc">Dobrowolność podania danych</a></li>
+          <li><a href="#zmiany">Zmiany polityki</a></li>
+        </ol>
+      </nav>
 
       <p>Ostatnia aktualizacja: 14 grudnia 2026</p>
 
-      <h2>1. Kto jest administratorem danych</h2>
+      <h2 id="administrator">1. Kto jest administratorem danych</h2>
       <p>
         Administratorem Twoich danych osobowych jest Karol Pucybut, prowadzący działalność gospodarczą pod nazwą
         Pracownia Procesów, ul. Przykładowa 1, 00-000 Warszawa, NIP 000-000-00-00 (dane fikcyjne). W sprawach danych osobowych napisz na:
-        <a data-contact-email href="./#kontakt">adres podany na stronie głównej</a>.
+        <a data-contact-email href="mailto:kontakt@example.com">kontakt@example.com</a>.
       </p>
 
-      <h2>2. Jakie dane zbieram i skąd</h2>
-      <p>Przetwarzam tylko dane, które sam(a) mi przekazujesz, pisząc wiadomość:</p>
+      <h2 id="dane">2. Jakie dane zbieram i skąd</h2>
+      <p>Przetwarzam tylko dane, które przekazujesz mi w wiadomości:</p>
       <ul>
         <li>imię,</li>
         <li>adres e-mail,</li>
@@ -69,21 +91,21 @@
         Dane trafiają do mnie dopiero, gdy wyślesz tę wiadomość.
       </p>
 
-      <h2>3. Cel i podstawa prawna</h2>
+      <h2 id="cel">3. Cel i podstawa prawna</h2>
       <ul>
         <li>Odpowiedź na wiadomość i prowadzenie korespondencji — na podstawie Twojej zgody (art. 6 ust. 1 lit. a RODO) oraz mojego prawnie uzasadnionego interesu, jakim jest odpowiadanie na zapytania (art. 6 ust. 1 lit. f RODO).</li>
         <li>Przygotowanie oferty na Twoją prośbę — działania przed zawarciem umowy (art. 6 ust. 1 lit. b RODO).</li>
         <li>Wypełnienie obowiązków księgowych i podatkowych, jeśli zawrzemy umowę (art. 6 ust. 1 lit. c RODO).</li>
       </ul>
 
-      <h2>4. Jak długo przechowuję dane</h2>
+      <h2 id="okres">4. Jak długo przechowuję dane</h2>
       <p>
         Korespondencję przechowuję przez czas potrzebny do odpowiedzi i ewentualnej współpracy, a potem przez 12 miesięcy
         od ostatniej wiadomości. Dokumenty księgowe — przez okres wymagany przepisami podatkowymi (zwykle 5 lat),
         chyba że wcześniej wycofasz zgodę lub zgłosisz sprzeciw.
       </p>
 
-      <h2>5. Komu mogą być przekazane dane</h2>
+      <h2 id="odbiorcy">5. Komu mogą być przekazane dane</h2>
       <p>
         Dane mogą być przechowywane u dostawcy mojej poczty elektronicznej:
         Przykładowy Hosting sp. z o.o. (podmiot fikcyjny), z serwerami w Unii Europejskiej.
@@ -91,7 +113,7 @@
         Dane z korespondencji nie są przekazywane poza Europejski Obszar Gospodarczy.
       </p>
 
-      <h2>6. Twoje prawa</h2>
+      <h2 id="prawa">6. Twoje prawa</h2>
       <p>Masz prawo do:</p>
       <ul>
         <li>dostępu do swoich danych i otrzymania ich kopii,</li>
@@ -104,7 +126,7 @@
         <li>wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl" rel="noopener">uodo.gov.pl</a>).</li>
       </ul>
 
-      <h2>7. Hosting, pliki cookies i statystyki</h2>
+      <h2 id="cookies">7. Hosting, pliki cookies i statystyki</h2>
       <p>
         Strona jest hostowana w serwisie GitHub Pages (GitHub, Inc.). Przy odwiedzinach serwer hostingu może zapisywać
         techniczne dane połączenia, takie jak adres IP, w celach bezpieczeństwa — zgodnie z polityką prywatności GitHub.
@@ -113,11 +135,12 @@
         Strona nie używa plików cookies ani narzędzi analitycznych. Czcionki są hostowane lokalnie, bez połączeń z Google Fonts.
       </p>
 
-      <h2>8. Dobrowolność podania danych</h2>
+      <h2 id="dobrowolnosc">8. Dobrowolność podania danych</h2>
       <p>Podanie danych jest dobrowolne, ale bez adresu e-mail nie mogę odpowiedzieć na wiadomość.</p>
 
-      <h2>9. Zmiany polityki</h2>
+      <h2 id="zmiany">9. Zmiany polityki</h2>
       <p>O istotnych zmianach poinformuję na tej stronie, aktualizując datę na górze dokumentu.</p>
+    </div>
     </div>
   </main>
 

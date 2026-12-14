@@ -6,31 +6,27 @@
    Kontrasty WCAG AA policzone (wyniki przy kolorach).
    ========================================================= */
 
-/* ---------- Fonty (hostowane lokalnie, licencja OFL — fonts/OFL-*.txt) ---------- */
+/* ---------- Fonty (hostowane lokalnie, licencja OFL — fonts/OFL-*.txt) ----------
+   Pliki zawężone pyftsubset: *-latin = ASCII + potrzebna typografia (ok. 12 KB),
+   *-latin-ext = tylko polskie litery (ok. 2 KB). Nowe znaki w treści → dopisać do subsetu. */
 @font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 400; font-display: swap;
   src: url("fonts/source-serif-4-latin-ext-400.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  unicode-range: U+0104-0107, U+0118-0119, U+0141-0144, U+015A-015B, U+0179-017C; }
 @font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 400; font-display: swap;
   src: url("fonts/source-serif-4-latin-400.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 600; font-display: swap;
-  src: url("fonts/source-serif-4-latin-ext-600.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 600; font-display: swap;
-  src: url("fonts/source-serif-4-latin-600.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B7, U+00BB, U+00D3, U+00F3, U+2011, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2032-2033, U+2190-2193, U+2212, U+2715; }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap;
   src: url("fonts/inter-latin-ext-400.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  unicode-range: U+0104-0107, U+0118-0119, U+0141-0144, U+015A-015B, U+0179-017C; }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap;
   src: url("fonts/inter-latin-400.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B7, U+00BB, U+00D3, U+00F3, U+2011, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2032-2033, U+2190-2193, U+2212, U+2715; }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap;
   src: url("fonts/inter-latin-ext-600.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  unicode-range: U+0104-0107, U+0118-0119, U+0141-0144, U+015A-015B, U+0179-017C; }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap;
   src: url("fonts/inter-latin-600.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B7, U+00BB, U+00D3, U+00F3, U+2011, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2032-2033, U+2190-2193, U+2212, U+2715; }
 
 /* ---------- Zmienne ---------- */
 :root {
@@ -51,7 +47,7 @@
   --container: 1040px;
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --section-y: clamp(3.5rem, 7vw, 6rem);
+  --section-y: clamp(3rem, 6vw, 4.75rem);
 }
 
 /* ---------- Baza ---------- */
@@ -130,18 +126,24 @@ main:focus { outline: none; }
 
 /* ---------- Wstęp (pełna granatowa sekcja) ---------- */
 .hero { background: var(--accent); color: var(--on-accent); }
-.hero__inner { padding: clamp(4rem, 10vw, 7.5rem) 0 clamp(3.5rem, 8vw, 6rem); }
+.hero__inner { padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(3rem, 7vw, 5rem); }
 .hero h1 { color: var(--on-accent); }
-.kicker, .eyebrow { margin: 0 0 1.2rem; font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.kicker, .eyebrow { margin: 0 0 1.2rem; font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .hero .kicker, .hero .lead { color: var(--on-accent-muted); }   /* 8.5:1 */
 .lead { font-size: clamp(1.08rem, 1.5vw, 1.18rem); max-width: 58ch; }
 .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; margin: 2.2rem 0 0; }
 
-/* Pas przejściowy: granatowa szarość między granatem a beżem */
-.hero__band { background: var(--band); color: var(--on-accent); }
-.facts { display: flex; flex-wrap: wrap; padding: 1.1rem 0; font-size: .92rem; }
-.facts li { padding: .35rem 1.4rem .35rem 0; margin-right: 1.4rem; border-right: 1px solid rgba(245, 241, 234, .25); }
-.facts li:last-child { border-right: 0; margin-right: 0; }
+/* Pas przejściowy: wąski pas granatowej szarości między granatem a beżem */
+.hero__band { height: 12px; background: var(--band); }
+
+/* Kartka z warunkami współpracy (prawa kolumna hero) */
+.hero__inner { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2.5rem clamp(2rem, 6vw, 5rem); align-items: center; }
+.hero__card { padding: 1.6rem 1.8rem; border: 1px solid rgba(245, 241, 234, .35); }
+.hero__card-title { margin: 0 0 1rem; font-family: var(--sans); font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--on-accent-muted); }
+.terms > div { padding: .8rem 0; border-top: 1px solid rgba(245, 241, 234, .2); }
+.terms > div:last-child { padding-bottom: 0; }
+.terms dt { font-size: .875rem; color: var(--on-accent-muted); }
+.terms dd { font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; color: var(--on-accent); }
 
 /* ---------- Sekcje: etykieta po lewej, treść po prawej ---------- */
 .section { padding: var(--section-y) 0; }
@@ -152,26 +154,37 @@ main:focus { outline: none; }
 .row__body { max-width: 640px; }
 .small { font-size: .88rem; }
 
+/* Przebieg — 4 kroki w poziomie */
+.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; counter-reset: none; }
+.flow li { padding-top: .8rem; border-top: 2px solid var(--accent); font-weight: 600; line-height: 1.4; }
+.flow__n { display: block; margin-bottom: .2rem; font-family: var(--serif); font-weight: 400; font-size: 1.3rem; color: var(--accent); }
+
 /* Przykłady */
 .note { color: var(--muted); padding-left: 1rem; border-left: 2px solid var(--accent); }
 .example { padding: 1.3rem 0; border-top: 1px solid var(--line); }
 .example:first-child { border-top: 0; padding-top: 0; }
 .example h3 { color: var(--accent); font-family: var(--serif); font-weight: 400; font-size: 1.2rem; margin-bottom: .6rem; }
 .example__ba { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .4rem 1rem; }
-.example__ba dt { font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-top: .2rem; }
+.example__ba dt { font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-top: .2rem; }
 .example__ba dd { color: var(--text); }
 
 /* Koszty */
 .price-table { width: 100%; border-collapse: collapse; margin-bottom: 1.2rem; }
-.price-table caption { text-align: left; color: var(--muted); font-size: .9rem; margin-bottom: .8rem; }
-.price-table th, .price-table td { padding: 1rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
-.price-table thead th { padding-top: 0; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border-bottom-color: var(--border); }
+.price-table th, .price-table td { padding: 1rem 0; text-align: left; vertical-align: baseline; border-bottom: 1px solid var(--line); }
+.price-table thead th { padding-top: 0; font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border-bottom-color: var(--border); }
 .price-table tbody th { font-weight: 600; padding-right: 1.5rem; }
-.price-table tbody th small { display: block; font-weight: 400; font-size: .9rem; color: var(--muted); }
+.price-table tbody th small { display: block; margin-top: .25rem; font-weight: 400; font-size: .9rem; line-height: 1.55; color: var(--muted); }
 .price-table td, .price-table thead th:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
-/* O mnie */
-.portrait { display: block; width: 100%; max-width: 220px; height: auto; margin-top: 1.2rem; border: 1px solid var(--line); background: var(--bg-alt); }
+/* O mnie — monogram zamiast portretu */
+.monogram { margin: 1.2rem 0 0; width: 100%; max-width: 200px; }
+.monogram__mark {
+  display: grid; place-items: center; aspect-ratio: 4 / 5;
+  border: 1px solid var(--accent); outline: 1px solid var(--accent); outline-offset: -8px;
+  background: var(--bg-alt); color: var(--accent);
+  font-family: var(--serif); font-size: 4.2rem; letter-spacing: .04em; line-height: 1;
+}
+.monogram figcaption { margin-top: .6rem; font-family: var(--serif); font-style: italic; color: var(--muted); }
 .subhead { color: var(--accent); margin: 2.4rem 0 1rem; font-family: var(--serif); font-weight: 400; font-size: 1.25rem; }
 .principles { counter-reset: zasada; border-top: 1px solid var(--line); }
 .principles li { counter-increment: zasada; display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); padding: .9rem 0; border-bottom: 1px solid var(--line); font-family: var(--serif); font-size: 1.1rem; line-height: 1.5; }
@@ -194,6 +207,11 @@ main:focus { outline: none; }
 /* Memory (sekcja #gra; bez JS ukryta) */
 html:not(.js) .game-section { display: none; }
 .game__help { margin: 0 0 1rem; color: var(--muted); font-size: .9rem; }
+.game__help--keys { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .game__help--keys { display: inline; }
+  .game__help--touch { display: none; }
+}
 .game__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 360px; }
 .game__card {
   aspect-ratio: 1; min-width: 44px; margin: 0; padding: 0;
@@ -212,6 +230,7 @@ html:not(.js) .game-section { display: none; }
 /* Kontakt */
 .contact__info { margin: 1.5rem 0 2.5rem; color: var(--muted); }
 .contact__info a { color: var(--accent); font-weight: 600; text-underline-offset: 4px; }
+.contact__info a:hover, .form__fallback a:hover, .field--check label a:hover, .legal a:hover { text-decoration-thickness: 2px; }
 
 .form { display: grid; gap: 1.3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .field { display: grid; gap: .35rem; }
@@ -224,7 +243,7 @@ html:not(.js) .game-section { display: none; }
 .field textarea, .form__preview { resize: vertical; min-height: 120px; }
 .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
 .field [aria-invalid="true"] { border-color: var(--error); }
-.field__hint { margin: 0; font-size: .86rem; color: var(--muted); }
+.field__hint { margin: 0; font-size: .875rem; color: var(--muted); }
 .field__error { margin: 0; font-size: .88rem; font-weight: 600; color: var(--error); }
 .field__error:empty { display: none; }
 
@@ -236,7 +255,7 @@ html:not(.js) .game-section { display: none; }
 
 .form__actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; }
 .form__actions .form__note { flex: 1 1 220px; }
-.form__note { margin: 0; font-size: .86rem; color: var(--muted); }
+.form__note { margin: 0; font-size: .875rem; color: var(--muted); }
 .form__status { font-weight: 600; }
 .form__status:empty { display: none; }
 .form__status.is-error { color: var(--error); }
@@ -272,11 +291,11 @@ html:not(.js) .game-section { display: none; }
 @media (max-width: 860px) {
   .row { grid-template-columns: 1fr; }
   .row__body { max-width: none; }
-  .portrait { max-width: 160px; }
+  .monogram { max-width: 150px; }
+  .monogram__mark { font-size: 3.2rem; }
   .row__hint { max-width: none; }
-  .facts { flex-direction: column; padding: .8rem 0; }
-  .facts li { border-right: 0; margin-right: 0; padding: .3rem 0; }
-  .facts li + li { border-top: 1px solid rgba(245, 241, 234, .2); }
+  .hero__inner { grid-template-columns: 1fr; align-items: start; }
+  .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.2rem; }
 
   .js .nav__toggle {
     display: inline-flex; flex-direction: column; justify-content: center; gap: 6px;

@@ -1,7 +1,7 @@
 // =====================================================================
 // Memory — 8 par, czysty JS, bez bibliotek i zewnętrznych zasobów.
 // Montuje się w #game-slot. Bez JS sekcja #gra jest ukryta w CSS.
-// Klawiatura: strzałki (ruch po siatce 4×4), Enter / Spacja (odkrycie),
+// Klawiatura: strzałki (ruch po siatce 4 x 4), Enter / Spacja (odkrycie),
 // Home / End (pierwsza / ostatnia karta). Bez animacji i dźwięku.
 // =====================================================================
 (() => {
@@ -23,7 +23,7 @@
   const HIDE_DELAY = 900; // ms, po którym niedopasowana para się zakrywa
 
   slot.innerHTML = `
-    <p class="game__help" id="game-help">Strzałki — wybór karty, Enter lub Spacja — odkrycie.</p>
+    <p class="game__help" id="game-help"><span class="game__help--keys">Strzałki — wybór karty, Enter lub Spacja — odkrycie.</span><span class="game__help--touch">Dotknij kart, aby je odkrywać.</span></p>
     <div class="game__grid" role="group" aria-label="Plansza memory, 16 kart" aria-describedby="game-help"></div>
     <p class="game__status" role="status" aria-live="polite"></p>
     <button type="button" class="btn btn--quiet game__restart">Zagraj jeszcze raz</button>`;
