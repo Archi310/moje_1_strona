@@ -400,7 +400,7 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
   .reveal { opacity: 0; transition: opacity .7s ease-out; }
   .reveal.is-visible { opacity: 1; }
 }
-@media print { .reveal { opacity: 1 !important; } }
+@media print { .reveal { opacity: 1 !important; } .wm::before { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -459,3 +459,27 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
   .price-table tbody th, .price-table td { display: block; padding: 0; border: 0; text-align: left; white-space: normal; }
   .price-table td { margin-top: .35rem; }
 }
+
+/* ---------- Znaki wodne: etapy automatyzacji (kolejność sekcji = kolejność potoku) ----------
+   Ikony liniowe w img/wm/ użyte jako maska, kolor odwrócony względem tła sekcji.
+   Leżą pod treścią (z-index -1 w izolowanej sekcji), nie przechwytują kliknięć. */
+.wm { position: relative; isolation: isolate; overflow: clip; --wm-ink: rgba(27, 42, 65, .06); --wm-size: clamp(280px, 30vw, 400px); }
+.section--alt.wm { --wm-ink: rgba(27, 42, 65, .035); }  /* na --bg-alt: --muted nad obrysem nadal 4.5:1 */
+.hero.wm { --wm-ink: rgba(245, 241, 234, .07); }
+.wm::before { content: ""; position: absolute; z-index: -1; left: calc(max(1.25rem, (100% - var(--container)) / 2) - 110px); bottom: 1.5rem; width: var(--wm-size); height: var(--wm-size); background-color: var(--wm-ink); -webkit-mask: var(--wm-img) center / contain no-repeat; mask: var(--wm-img) center / contain no-repeat; pointer-events: none; }
+.hero.wm::before { left: auto; right: calc(max(1.25rem, (100% - var(--container)) / 2) - 250px); top: 2.5rem; bottom: auto; }
+.wm--1 { --wm-img: url("img/wm/1-wyzwalacz.svg"); }      /* hero — Wyzwalacz */
+.wm--2 { --wm-img: url("img/wm/2-odbior.svg"); }         /* Zakres — Odbiór danych */
+.wm--3 { --wm-img: url("img/wm/3-przetwarzanie.svg"); }  /* Kalkulator — Przetwarzanie */
+.wm--4 { --wm-img: url("img/wm/4-ai.svg"); }             /* Przykłady — AI */
+.wm--5 { --wm-img: url("img/wm/5-zapis.svg"); }          /* O mnie — Zapis */
+.wm--6 { --wm-img: url("img/wm/6-zatwierdzenie.svg"); }  /* Pytania — Zatwierdzenie */
+.wm--7 { --wm-img: url("img/wm/7-powiadomienie.svg"); }  /* Kontakt — Powiadomienie */
+.wm--8 { --wm-img: url("img/wm/8-wysylka.svg"); }        /* Gra — Wysyłka */
+@media (max-width: 560px) {
+  .wm { --wm-ink: rgba(27, 42, 65, .045); --wm-size: 190px; }
+  .section--alt.wm { --wm-ink: rgba(27, 42, 65, .03); }
+  .hero.wm { --wm-ink: rgba(245, 241, 234, .055); }
+  .wm::before, .hero.wm::before { left: auto; right: -50px; top: auto; bottom: .75rem; }
+}
+@media (prefers-contrast: more) { .wm::before { display: none; } }

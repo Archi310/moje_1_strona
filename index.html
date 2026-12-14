@@ -81,8 +81,12 @@
   </header>
 
   <main id="tresc" tabindex="-1">
+    <!-- Znaki wodne (.wm, styles.css) — etapy automatyzacji od góry do dołu:
+         1 hero: Wyzwalacz (koperta) · 2 Zakres: Odbiór danych (lejek) · 3 Kalkulator: Przetwarzanie (trybik)
+         4 Przykłady: AI (iskra) · 5 O mnie: Zapis (baza danych) · 6 Pytania: Zatwierdzenie (tarcza z ptaszkiem)
+         7 Kontakt: Powiadomienie (dzwonek) · 8 Gra: Wysyłka (papierowy samolot) -->
     <!-- WSTĘP — pełna granatowa sekcja -->
-    <section class="hero" aria-labelledby="hero-h">
+    <section class="hero wm wm--1" aria-labelledby="hero-h">
       <div class="container hero__inner">
         <div class="hero__text">
           <p class="kicker">Automatyzacje · narzędzia AI · strony internetowe</p>
@@ -169,7 +173,7 @@
     </section>
 
     <!-- ZAKRES I KOSZTY -->
-    <section class="section" id="uslugi" aria-labelledby="uslugi-h">
+    <section class="section wm wm--2" id="uslugi" aria-labelledby="uslugi-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Zakres i koszty</p>
@@ -202,7 +206,7 @@
     </section>
 
     <!-- KALKULATOR (interactive.js). Bez JS: wynik dla wartości domyślnych. -->
-    <section class="section section--alt" id="kalkulator" aria-labelledby="kalk-h">
+    <section class="section section--alt wm wm--3" id="kalkulator" aria-labelledby="kalk-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Kalkulator</p>
@@ -253,7 +257,7 @@
 
     <!-- PRZYKŁADY: kartki z zakładkami. Bez JS trzy sekcje jedna pod drugą;
          interactive.js dokłada pasek zakładek (wzorzec tabs) i pokazuje jedną kartkę naraz. -->
-    <section class="section" id="przyklady" aria-labelledby="przyklady-h">
+    <section class="section wm wm--4" id="przyklady" aria-labelledby="przyklady-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Przykłady</p>
@@ -299,7 +303,7 @@
     </section>
 
     <!-- O MNIE -->
-    <section class="section section--alt" id="o-mnie" aria-labelledby="o-mnie-h">
+    <section class="section section--alt wm wm--5" id="o-mnie" aria-labelledby="o-mnie-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">O mnie</p>
@@ -335,7 +339,7 @@
     </section>
 
     <!-- PYTANIA -->
-    <section class="section" id="faq" aria-labelledby="faq-h">
+    <section class="section wm wm--6" id="faq" aria-labelledby="faq-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Pytania</p>
@@ -363,7 +367,7 @@
     </section>
 
     <!-- KONTAKT -->
-    <section class="section section--alt" id="kontakt" aria-labelledby="kontakt-h">
+    <section class="section section--alt wm wm--7" id="kontakt" aria-labelledby="kontakt-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Kontakt</p>
@@ -453,7 +457,7 @@
     </section>
 
     <!-- NA KONIEC — memory (game.js). Bez JS sekcja jest ukryta (html:not(.js) .game-section). -->
-    <section class="section game-section" id="gra" aria-labelledby="gra-h">
+    <section class="section game-section wm wm--8" id="gra" aria-labelledby="gra-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Na koniec</p>
