@@ -35,8 +35,8 @@
   <link rel="stylesheet" href="styles.css">
 
   <!--
-    JSON-LD: dane strukturalne. Pola w nawiasach [DO UZUPEŁNIENIA] podmień na prawdziwe
-    dane albo usuń całą linię. Nie wpisuj danych, których nie masz (adres, telefon, oceny).
+    JSON-LD: dane strukturalne. UWAGA: strona ćwiczeniowa — osoba i e-mail są fikcyjne
+    (domena example.com jest zarezerwowana do przykładów).
   -->
   <script type="application/ld+json">
   {
@@ -49,8 +49,10 @@
     "description": "Automatyzacje procesów, wdrożenia narzędzi AI i strony internetowe dla małych firm.",
     "areaServed": { "@type": "Country", "name": "Polska" },
     "knowsAbout": ["automatyzacja procesów", "Make", "n8n", "Zapier", "sztuczna inteligencja", "strony internetowe"],
-    "email": "[DO UZUPEŁNIENIA: adres e-mail]",
-    "founder": { "@type": "Person", "name": "[DO UZUPEŁNIENIA: imię i nazwisko]" }
+    "email": "kontakt@example.com",
+    "priceRange": "1200–7000 PLN",
+    "founder": { "@type": "Person", "name": "Marta Wierzbicka", "jobTitle": "Automatyzacje i wdrożenia AI" },
+    "disambiguatingDescription": "Strona ćwiczeniowa — wszystkie dane są fikcyjne."
   }
   </script>
 </head>
@@ -258,17 +260,16 @@
           <p>Dokładną kwotę podaję po rozmowie, na piśmie. Abonamenty narzędzi (np. Make, n8n w chmurze, API modelu) opłacasz bezpośrednio u dostawcy — wiesz, za co płacisz.</p>
         </header>
 
-        <!-- TODO(właściciel): wpisz prawdziwe widełki i usuń oznaczenia [DO POTWIERDZENIA]. -->
         <table class="price-table reveal">
-          <caption class="todo">[DO POTWIERDZENIA PRZEZ WŁAŚCICIELA] — kwoty poniżej nie są jeszcze ustalone</caption>
+          <caption>Kwoty netto, bez abonamentów narzędzi. Dane demonstracyjne (strona ćwiczeniowa).</caption>
           <thead>
             <tr><th scope="col">Zakres</th><th scope="col">Orientacyjnie (netto)</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Pojedyncza automatyzacja<small>np. formularz → arkusz → e-mail</small></th><td><span class="todo">[DO UZUPEŁNIENIA: od … zł]</span></td></tr>
-            <tr><th scope="row">Automatyzacja z elementem AI<small>np. klasyfikacja zapytań, odczyt faktur</small></th><td><span class="todo">[DO UZUPEŁNIENIA: … – … zł]</span></td></tr>
-            <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td><span class="todo">[DO UZUPEŁNIENIA: … – … zł]</span></td></tr>
-            <tr><th scope="row">Przegląd procesów / warsztat<small>lista priorytetów lub szkolenie zespołu</small></th><td><span class="todo">[DO UZUPEŁNIENIA: … zł]</span></td></tr>
+            <tr><th scope="row">Pojedyncza automatyzacja<small>np. formularz → arkusz → e-mail</small></th><td>1 200 – 2 500 zł</td></tr>
+            <tr><th scope="row">Automatyzacja z elementem AI<small>np. klasyfikacja zapytań, odczyt faktur</small></th><td>3 000 – 7 000 zł</td></tr>
+            <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td>2 500 – 6 000 zł</td></tr>
+            <tr><th scope="row">Przegląd procesów / warsztat<small>lista priorytetów lub szkolenie zespołu</small></th><td>od 1 500 zł / dzień</td></tr>
           </tbody>
         </table>
       </div>
@@ -277,22 +278,35 @@
     <!-- O MNIE -->
     <section class="section" id="o-mnie" aria-labelledby="o-mnie-h">
       <div class="container about">
-        <!-- TODO(właściciel): podmień placeholder na <img src="img/zdjecie.jpg" alt="Imię Nazwisko" width="480" height="560"> -->
-        <div class="about__photo reveal" role="img" aria-label="Miejsce na zdjęcie właściciela (do uzupełnienia)">
-          <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false"><circle cx="60" cy="52" r="24"/><path d="M18 136c4-28 22-44 42-44s38 16 42 44"/></svg>
-          <span class="todo">[DO UZUPEŁNIENIA: zdjęcie]</span>
-        </div>
+        <figure class="about__photo reveal">
+          <img src="img/avatar-marta.svg" width="400" height="500" alt="Ilustracja przedstawiająca Martę Wierzbicką — kobietę w okularach, z ciemnymi włosami do ramion (postać fikcyjna)" loading="lazy">
+          <figcaption>Ilustracja — postać fikcyjna</figcaption>
+        </figure>
 
         <div class="about__text reveal">
           <p class="eyebrow"><span>05</span> Kto za tym stoi</p>
-          <h2 id="o-mnie-h"><span class="todo">[DO UZUPEŁNIENIA: imię i nazwisko]</span></h2>
+          <h2 id="o-mnie-h">Marta Wierzbicka</h2>
           <p class="lead">Iskrę AI prowadzę jednoosobowo. Rozmawiasz z osobą, która potem buduje i utrzymuje Twoją automatyzację — bez pośredników i przekazywania sprawy dalej.</p>
-          <p class="todo todo--block">[DO UZUPEŁNIENIA: 2–3 zdania o sobie — doświadczenie zawodowe, w jakich branżach pracujesz, skąd zainteresowanie automatyzacją.]</p>
+          <p class="about__bio">Przez osiem lat pracowałam w dziale operacyjnym firmy dystrybucyjnej — najpierw przy zamówieniach, potem przy raportowaniu. Pierwszą automatyzację zbudowałam dla siebie, żeby nie przepisywać co tydzień tych samych liczb. Od 2023 roku robię to dla małych firm: biur rachunkowych, sklepów internetowych i gabinetów usługowych.</p>
 
-          <h3 class="about__sub">Realizacje</h3>
-          <p class="todo todo--block">[DO UZUPEŁNIENIA: prawdziwe realizacje — tylko za zgodą klienta. Do tego czasu ta sekcja może zostać usunięta.]</p>
+          <h3 class="about__sub">Projekty demonstracyjne</h3>
+          <p class="about__hint">Fikcyjne projekty przygotowane na potrzeby tej strony ćwiczeniowej — bez prawdziwych klientów i opinii.</p>
+          <ul class="projects">
+            <li>
+              <h4>Biuro rachunkowe: faktury z maila do arkusza</h4>
+              <p>Załączniki PDF z dedykowanej skrzynki trafiają do folderu klienta, a n8n z modułem odczytu dokumentów wpisuje kontrahenta, kwotę i termin płatności do arkusza. Niepewne odczyty są oznaczane do ręcznego sprawdzenia.</p>
+            </li>
+            <li>
+              <h4>Sklep z rękodziełem: sortowanie zapytań</h4>
+              <p>Wiadomości z formularza i maila są klasyfikowane przez model językowy (zamówienie nietypowe, reklamacja, pytanie o wysyłkę). Do każdej powstaje szkic odpowiedzi, który właścicielka zatwierdza jednym kliknięciem.</p>
+            </li>
+            <li>
+              <h4>Gabinet fizjoterapii: strona z zapisami</h4>
+              <p>Lekka strona z formularzem zgłoszenia na wizytę. Zgłoszenie trafia do kalendarza i arkusza, a pacjent dostaje mail z potwierdzeniem i przypomnienie dzień przed terminem.</p>
+            </li>
+          </ul>
 
-          <p class="about__links"><span class="todo">[DO UZUPEŁNIENIA: link do LinkedIn / GitHub / portfolio]</span></p>
+          <p class="about__links"><a class="link-arrow" href="https://example.com/portfolio" rel="noopener">Portfolio (przykładowy adres example.com)</a></p>
         </div>
       </div>
     </section>
@@ -410,7 +424,8 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© <span id="year">2026</span> Iskra AI · <span class="todo">[DO UZUPEŁNIENIA: dane firmy, np. NIP — jeśli dotyczy]</span></p>
+      <p>© <span id="year">2026</span> Iskra AI · Marta Wierzbicka · NIP 000-000-00-00</p>
+      <p class="footer__demo"><strong>Strona ćwiczeniowa — wszystkie dane są fikcyjne.</strong> Osoba, adres e-mail, NIP, ceny i projekty zostały wymyślone na potrzeby ćwiczenia.</p>
       <nav aria-label="Stopka">
         <a href="polityka-prywatnosci.html">Polityka prywatności</a>
         <a href="#top">Do góry</a>

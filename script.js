@@ -1,11 +1,12 @@
 // =====================================================================
 // KONFIGURACJA — jedyne miejsce, w którym jest adres kontaktowy.
-// TODO(właściciel): podmień na swój prawdziwy adres e-mail. Domena
-// iskra-ai.pl jest tylko przykładem — nie wiadomo, czy istnieje.
+// Strona ćwiczeniowa: example.com to domena zarezerwowana do przykładów
+// (RFC 2606), więc wiadomości nigdzie nie dotrą. W prawdziwym wdrożeniu
+// wpisz tu własny adres.
 // =====================================================================
-const CONTACT_EMAIL = 'kontakt@iskra-ai.pl';
+const CONTACT_EMAIL = 'kontakt@example.com';
 
-// TODO(opcjonalnie): adres endpointu Formspree / webhooka Make / n8n.
+// Opcjonalnie: adres endpointu Formspree / webhooka Make / n8n.
 // Gdy jest pusty, formularz otwiera program pocztowy (mailto).
 // Opis podpięcia: komentarz nad <form> w index.html.
 const FORM_ENDPOINT = '';
