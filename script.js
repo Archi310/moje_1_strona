@@ -66,7 +66,7 @@ if (form) {
   const messages = {
     name: { valueMissing: 'Podaj imię.' },
     email: { valueMissing: 'Podaj adres e-mail.', typeMismatch: 'Ten adres e-mail wygląda na niepełny (np. jan@firma.pl).' },
-    message: { valueMissing: 'Napisz kilka słów o tym, w czym mogę pomóc.' },
+    message: { valueMissing: 'Opisz krótko, co robicie ręcznie.' },
     consent: { valueMissing: 'Zaznacz zgodę — bez niej nie mogę odpowiedzieć na wiadomość.' },
   };
 
@@ -143,7 +143,7 @@ if (form) {
 
     // Wariant domyślny: mailto. NIE czyścimy formularza — nic jeszcze nie zostało wysłane.
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    status.textContent = 'Próbuję otworzyć Twój program pocztowy z gotową wiadomością. Wiadomość wyślesz dopiero tam.';
+    status.textContent = 'Otwieram program pocztowy z gotową wiadomością. Wyślesz ją dopiero tam.';
     status.className = 'form__status is-info';
     fallback.hidden = false;
   });
@@ -152,12 +152,14 @@ if (form) {
     if (!lastText) return;
     try {
       await navigator.clipboard.writeText(lastText);
-      copyBtn.textContent = 'Skopiowano ✓';
+      copyBtn.textContent = 'Skopiowano';
       setTimeout(() => { copyBtn.textContent = 'Kopiuj wiadomość'; }, 2500);
     } catch {
       // Brak dostępu do schowka (np. strona otwarta z pliku) — pokaż tekst do ręcznego skopiowania.
       preview.value = lastText;
       preview.hidden = false;
+      status.textContent = 'Nie mam dostępu do schowka. Zaznaczyłem tekst poniżej — skopiuj go skrótem Ctrl+C.';
+      status.className = 'form__status is-info';
       preview.focus();
       preview.select();
     }

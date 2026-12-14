@@ -8,7 +8,7 @@
   <meta name="description" content="Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — tak, by dane nie wymagały ręcznego przepisywania. Narzędzia AI stosuję tam, gdzie mają uzasadnienie.">
   <link rel="canonical" href="https://archi310.github.io/moje_1_strona/">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f5f1ea">
+  <meta name="theme-color" content="#1b2a41">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
@@ -81,86 +81,80 @@
   </header>
 
   <main id="tresc" tabindex="-1">
-    <!-- WSTĘP -->
-    <section class="hero">
-      <div class="container">
+    <!-- WSTĘP — pełna granatowa sekcja -->
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="container hero__inner">
         <p class="kicker">Automatyzacje · narzędzia AI · strony internetowe</p>
-        <h1>Porządek w&nbsp;codziennej pracy małej firmy.</h1>
-        <p class="lead">
-          Łączę aplikacje, których już używasz — pocztę, arkusze, CRM, system do faktur — tak,
-          by dane nie wymagały ręcznego przepisywania. Narzędzia AI stosuję tam, gdzie mają uzasadnienie:
-          przy sortowaniu zapytań, odczycie dokumentów, szkicach odpowiedzi.
-        </p>
+        <h1 id="hero-h">Porządek w&nbsp;codziennej pracy małej firmy.</h1>
+        <p class="lead">Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — żeby nikt nie przepisywał danych ręcznie. AI dokładam tylko tam, gdzie się sprawdza.</p>
         <p class="hero__cta">
-          <a href="#kontakt" class="btn">Opisz proces — odpowiem mailem</a>
-          <a href="#przyklady" class="link">Przykładowe scenariusze</a>
+          <a href="#kontakt" class="btn btn--light">Opisz proces — odpowiem mailem</a>
+          <a href="#przyklady" class="link link--light">Zobacz przykłady</a>
         </p>
-        <p class="hero__note">Najpierw rozmowa i propozycja na piśmie. Decyzję podejmujesz, znając zakres i koszt.</p>
+      </div>
+      <!-- pas przejściowy: granat → granatowa szarość → beż -->
+      <div class="hero__band">
+        <ul class="container facts">
+          <li>Jedna osoba od rozmowy do wdrożenia</li>
+          <li>Cena i termin na piśmie przed startem</li>
+          <li>Odpowiedź w 2 dni robocze</li>
+        </ul>
       </div>
     </section>
 
-    <!-- ZAKRES, TRYB PRACY I KOSZTY -->
+    <!-- ZAKRES I KOSZTY -->
     <section class="section" id="uslugi" aria-labelledby="uslugi-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Zakres</p>
-          <h2 id="uslugi-h">Zakres, tryb pracy i&nbsp;koszty</h2>
+          <h2 id="uslugi-h">Zakres i&nbsp;koszty</h2>
         </header>
         <div class="row__body">
           <table class="price-table">
-            <caption>Orientacyjnie, netto, bez abonamentów narzędzi (Make, n8n, API modelu). Dane demonstracyjne.</caption>
+            <caption>Netto, bez abonamentów narzędzi. Dane demonstracyjne.</caption>
             <thead>
               <tr><th scope="col">Zakres</th><th scope="col">Netto</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Automatyzacja między aplikacjami<small>np. formularz → arkusz → e-mail, z powiadomieniem o błędach</small></th><td>1 200 – 2 500 zł</td></tr>
-              <tr><th scope="row">Narzędzie AI w konkretnym zadaniu<small>klasyfikacja zapytań, odczyt faktur, szkice odpowiedzi</small></th><td>3 000 – 7 000 zł</td></tr>
+              <tr><th scope="row">Automatyzacja między aplikacjami<small>np. formularz → arkusz → e-mail</small></th><td>1 200 – 2 500 zł</td></tr>
+              <tr><th scope="row">Narzędzie AI w jednym zadaniu<small>np. sortowanie zapytań, odczyt faktur</small></th><td>3 000 – 7 000 zł</td></tr>
               <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td>2 500 – 6 000 zł</td></tr>
               <tr><th scope="row">Przegląd procesów lub warsztat<small>lista priorytetów albo szkolenie zespołu</small></th><td>od 1 500 zł / dzień</td></tr>
             </tbody>
           </table>
-
-          <h3 class="subhead">Tryb pracy</h3>
-          <ol class="steps">
-            <li><h4>Opis problemu</h4><p>Kilka zdań mailem; dopytuję o szczegóły.</p></li>
-            <li><h4>Propozycja na piśmie</h4><p>Zakres, termin, koszt wdrożenia i abonamentów. Bez zobowiązań.</p></li>
-            <li><h4>Wdrożenie i opieka</h4><p>Testy na danych próbnych, krótka instrukcja, poprawki po zmianach w narzędziach.</p></li>
-          </ol>
+          <p class="muted">Przebieg: opis problemu → propozycja na piśmie → wdrożenie na danych testowych → opieka po starcie.</p>
         </div>
       </div>
     </section>
 
     <!-- PRZYKŁADY -->
-    <section class="section" id="przyklady" aria-labelledby="przyklady-h">
+    <section class="section section--alt" id="przyklady" aria-labelledby="przyklady-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Przykłady</p>
           <h2 id="przyklady-h">Jak to może wyglądać</h2>
+          <p class="row__hint">Scenariusze przykładowe, nie realizacje dla klientów.</p>
         </header>
         <div class="row__body">
-          <p class="note">Poniżej są przykładowe scenariusze, nie opisy realizacji dla klientów. Czas wdrożenia i efekt zależą od narzędzi i skali.</p>
-
           <article class="example">
             <h3>Zapytania z formularza</h3>
             <dl class="example__ba">
-              <dt>Dziś</dt><dd>Zapytania trafiają na ogólną skrzynkę. Ktoś je czyta, przepisuje do arkusza i odpisuje, gdy znajdzie czas.</dd>
-              <dt>Po zmianie</dt><dd>Formularz zapisuje kontakt w CRM, model językowy oznacza temat i pilność, a szkic odpowiedzi czeka na zatwierdzenie.</dd>
+              <dt>Dziś</dt><dd>Ktoś przepisuje zapytania do arkusza i odpisuje, gdy znajdzie czas.</dd>
+              <dt>Po zmianie</dt><dd>Kontakt trafia do CRM z tematem i pilnością, a szkic odpowiedzi czeka na zatwierdzenie.</dd>
             </dl>
           </article>
-
           <article class="example">
-            <h3>Faktury kosztowe z poczty</h3>
+            <h3>Faktury z poczty</h3>
             <dl class="example__ba">
-              <dt>Dziś</dt><dd>Pliki PDF z kilku skrzynek są ręcznie zapisywane w folderze, a kwoty i terminy przepisywane do arkusza.</dd>
-              <dt>Po zmianie</dt><dd>Załączniki trafiają do folderu, a kontrahent, kwota i termin — do arkusza. Niepewne odczyty są oznaczone do sprawdzenia.</dd>
+              <dt>Dziś</dt><dd>Kwoty i terminy z PDF-ów przepisywane ręcznie do arkusza.</dd>
+              <dt>Po zmianie</dt><dd>Dane trafiają do arkusza same; niepewne odczyty są oznaczone do sprawdzenia.</dd>
             </dl>
           </article>
-
           <article class="example">
             <h3>Cotygodniowe zestawienie</h3>
             <dl class="example__ba">
-              <dt>Dziś</dt><dd>W piątek ktoś zbiera liczby z trzech systemów i składa je w jedną tabelę.</dd>
-              <dt>Po zmianie</dt><dd>W poniedziałek rano zestawienie przychodzi mailem, z krótkim opisem zmian wobec poprzedniego tygodnia.</dd>
+              <dt>Dziś</dt><dd>W piątek ktoś skleja liczby z trzech systemów.</dd>
+              <dt>Po zmianie</dt><dd>W poniedziałek rano zestawienie przychodzi mailem.</dd>
             </dl>
           </article>
         </div>
@@ -172,31 +166,36 @@
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">O mnie</p>
-          <figure class="portrait">
-            <img src="img/avatar-karol.svg" width="400" height="500" alt="Karol Pucybut (ilustracja, postać fikcyjna)" loading="lazy">
-          </figure>
+          <img class="portrait" src="img/avatar-karol.svg" width="400" height="500" alt="Karol Pucybut (ilustracja, postać fikcyjna)" loading="lazy" decoding="async">
         </header>
         <div class="row__body">
           <h2 id="o-mnie-h">Karol Pucybut</h2>
-          <p class="lead">Pracownię prowadzę jednoosobowo. Rozmawiasz z osobą, która potem buduje i utrzymuje Twoją automatyzację.</p>
-          <p>Osiem lat pracowałem w dziale operacyjnym firmy dystrybucyjnej. Od 2023 roku automatyzuję pracę biur rachunkowych, sklepów internetowych i gabinetów usługowych.</p>
+          <p class="lead">Osiem lat przepisywałem dane w dziale operacyjnym firmy dystrybucyjnej. Od 2023 roku automatyzuję tę pracę w małych firmach.</p>
+
+          <h3 class="subhead">Trzy zasady</h3>
+          <ol class="principles">
+            <li>Najpierw sprawdzam, czy da się prościej. Jeśli wystarczy arkusz, nie proponuję systemu.</li>
+            <li>Cenę i termin podaję na piśmie, zanim zacznę pracę.</li>
+            <li>Każde wdrożenie kończę instrukcją na jednej kartce A4 — zrozumiałą dla kogoś, kto nie był na żadnym spotkaniu.</li>
+          </ol>
+          <p class="signature">Karol Pucybut</p>
 
           <h3 class="subhead">Projekty demonstracyjne</h3>
-          <p class="muted">Fikcyjne, bez prawdziwych klientów i opinii.</p>
           <dl class="projects">
             <dt>Biuro rachunkowe</dt>
-            <dd>Faktury z wydzielonej skrzynki trafiają do arkusza z kontrahentem, kwotą i terminem, a niepewne odczyty są oznaczane do sprawdzenia.</dd>
+            <dd>Faktury z wydzielonej skrzynki trafiają do arkusza z kontrahentem, kwotą i terminem.</dd>
             <dt>Sklep z rękodziełem</dt>
             <dd>Model językowy sortuje zapytania i przygotowuje szkice odpowiedzi do zatwierdzenia.</dd>
             <dt>Gabinet fizjoterapii</dt>
-            <dd>Strona z formularzem zapisów, który tworzy wpis w kalendarzu i wysyła pacjentowi przypomnienie.</dd>
+            <dd>Formularz zapisów tworzy wpis w kalendarzu i wysyła pacjentowi przypomnienie.</dd>
           </dl>
+          <p class="muted small">Projekty fikcyjne, bez prawdziwych klientów i opinii.</p>
         </div>
       </div>
     </section>
 
     <!-- PYTANIA -->
-    <section class="section" id="faq" aria-labelledby="faq-h">
+    <section class="section section--alt" id="faq" aria-labelledby="faq-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Pytania</p>
@@ -205,23 +204,19 @@
         <div class="row__body faq">
           <details>
             <summary>Czy muszę znać się na technologii?</summary>
-            <p>Nie. Potrzebuję opisu, jak dziś wygląda praca, i dostępu do używanych narzędzi. Po wdrożeniu dostajesz krótką instrukcję.</p>
-          </details>
-          <details>
-            <summary>Ile to kosztuje?</summary>
-            <p>Zależy od liczby kroków i systemów do połączenia. Orientacyjne widełki są wyżej; konkretną kwotę podaję na piśmie, zanim cokolwiek zaczniemy.</p>
+            <p>Nie. Wystarczy opis, jak dziś wygląda praca, i dostęp do używanych narzędzi.</p>
           </details>
           <details>
             <summary>Ile trwa wdrożenie?</summary>
-            <p>Termin podaję w propozycji. Zależy od zakresu i od tego, jak szybko dostanę dostępy. Połączenie dwóch aplikacji to zwykle mniej pracy niż projekt z AI i kilkoma systemami.</p>
+            <p>Termin podaję w propozycji. Połączenie dwóch aplikacji to zwykle dni, projekt z AI i kilkoma systemami — tygodnie.</p>
           </details>
           <details>
             <summary>Co z danymi i RODO?</summary>
-            <p>Przed startem ustalamy, jakie dane przechodzą przez automatyzację i u jakich dostawców są przetwarzane. Tam, gdzie to wymagane, zawieramy umowę powierzenia. Dane osobowe trafiają do modelu AI tylko wtedy, gdy jest to potrzebne i uzgodnione.</p>
+            <p>Przed startem ustalamy, które dane i u jakich dostawców są przetwarzane. W razie potrzeby zawieramy umowę powierzenia.</p>
           </details>
           <details>
             <summary>Co, jeśli automatyzacja przestanie działać?</summary>
-            <p>Każda automatyzacja ma powiadomienie o błędzie. W ramach opieki poprawiam ją w uzgodnionym czasie; poza nią wyceniam poprawkę przed rozpoczęciem pracy.</p>
+            <p>Dostajesz powiadomienie o błędzie. W ramach opieki poprawiam ją w uzgodnionym czasie, poza opieką — po wycenie.</p>
           </details>
         </div>
       </div>
@@ -235,12 +230,11 @@
           <h2 id="kontakt-h">Opisz jedną rzecz, która zabiera czas</h2>
         </header>
         <div class="row__body">
-          <p>Wystarczy kilka zdań: czym zajmuje się firma, co robicie ręcznie i jak często. Odpowiadam osobiście w ciągu 2 dni roboczych.</p>
-          <p class="note">W wersji ćwiczeniowej adres kontaktowy jest przykładowy (domena example.com), więc wiadomości nigdzie nie trafią.</p>
+          <p>Kilka zdań wystarczy. Odpowiadam osobiście w ciągu 2 dni roboczych.</p>
           <p class="contact__info">
-            <a data-contact-email href="#kontakt">adres e-mail pojawi się po załadowaniu strony</a><br>
-            Polska, praca zdalna
+            <a data-contact-email href="#kontakt">adres e-mail pojawi się po załadowaniu strony</a> · Polska, praca zdalna
           </p>
+          <p class="note">Wersja ćwiczeniowa: adres jest przykładowy (example.com), więc wiadomości nigdzie nie trafią.</p>
 
           <!--
             Formularz nie wysyła danych na serwer (GitHub Pages to hosting statyczny).
@@ -264,7 +258,7 @@
               <label for="f-topic">Temat</label>
               <select id="f-topic" name="topic">
                 <option>Automatyzacja procesu</option>
-                <option>Narzędzie AI w konkretnym zadaniu</option>
+                <option>Narzędzie AI w jednym zadaniu</option>
                 <option>Strona internetowa</option>
                 <option>Przegląd procesów lub warsztat</option>
                 <option>Jeszcze nie wiem</option>
@@ -273,18 +267,20 @@
             <div class="field">
               <label for="f-message">Co robicie ręcznie i jak często?</label>
               <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-hint f-message-err"></textarea>
-              <p class="field__hint" id="f-message-hint">Np. „Codziennie ok. 20 zapytań z formularza przepisujemy do arkusza i odpisujemy ręcznie.”</p>
+              <p class="field__hint" id="f-message-hint">Np. „Codziennie ok. 20 zapytań z formularza przepisujemy do arkusza.”</p>
               <p class="field__error" id="f-message-err"></p>
             </div>
             <div class="field field--check">
               <input id="f-consent" type="checkbox" name="consent" required aria-describedby="f-consent-err">
-              <label for="f-consent">Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na wiadomość. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</label>
+              <label for="f-consent">Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na wiadomość (<a href="polityka-prywatnosci.html">polityka prywatności</a>).</label>
               <p class="field__error" id="f-consent-err"></p>
             </div>
 
-            <button type="submit" class="btn">Przygotuj wiadomość w programie pocztowym</button>
-            <p class="form__note">Otworzy się Twój program pocztowy z gotowym tekstem. Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij” w poczcie.</p>
-            <noscript><p class="form__note">Formularz wymaga włączonego JavaScriptu.</p></noscript>
+            <div class="form__actions">
+              <button type="submit" class="btn" aria-describedby="f-submit-note">Przygotuj wiadomość</button>
+              <p class="form__note" id="f-submit-note">Otworzy się Twój program pocztowy z gotowym tekstem. Wyślesz go dopiero tam.</p>
+            </div>
+            <noscript><p class="form__note">Formularz i adres e-mail wymagają włączonego JavaScriptu.</p></noscript>
 
             <div class="form__status" role="status" aria-live="polite"></div>
             <div class="form__fallback" hidden>
@@ -298,23 +294,18 @@
       </div>
     </section>
 
-    <!--
-      MIEJSCE NA MINIGRĘ (gra zostanie wybrana później).
-      Jak podpiąć: dodaj plik game.js (czysty JS, bez bibliotek) dołączony przez
-      <script src="game.js" defer></script> przed </body>; skrypt powinien znaleźć
-      #game-slot, wyczyścić jego zawartość i zbudować w nim planszę. Bez JS cała
-      sekcja jest ukryta (CSS: html:not(.js) .game-section). Pamiętaj o obsłudze klawiatury, aria-live dla wyniku
-      i przycisku „Zagraj jeszcze raz”.
-    -->
-    <section class="section game-section" id="gra" aria-labelledby="gra-h">
+    <!-- NA KONIEC — memory (game.js). Bez JS sekcja jest ukryta (html:not(.js) .game-section). -->
+    <section class="section section--alt game-section" id="gra" aria-labelledby="gra-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Na koniec</p>
           <h2 id="gra-h">Chwila oddechu</h2>
+          <p class="row__hint">Czekasz na decyzję szefa albo wspólnika? Znajdź osiem par.</p>
         </header>
         <div class="row__body">
-          <p>Czekasz na decyzję szefa albo wspólnika?</p>
-          <div id="game-slot" class="game-slot"><p>Gra pojawi się tutaj</p></div>
+          <div id="game-slot" class="game-slot">
+            <p class="game__help">Strzałki — wybór karty, Enter lub Spacja — odkrycie.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -327,10 +318,11 @@
         <a href="polityka-prywatnosci.html">Polityka prywatności</a>
         <a href="#top">Do góry</a>
       </nav>
-      <p class="footer__demo">Strona ćwiczeniowa — wszystkie dane są fikcyjne. Osoba, adres e-mail, NIP, ceny i projekty zostały wymyślone na potrzeby ćwiczenia.</p>
+      <p class="footer__demo">Strona ćwiczeniowa — wszystkie dane (osoba, e&#8209;mail, NIP, ceny, projekty) są fikcyjne.</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
+  <script src="game.js" defer></script>
 </body>
 </html>
