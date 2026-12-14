@@ -131,6 +131,9 @@ main:focus { outline: none; }
 .kicker, .eyebrow { margin: 0 0 1.2rem; font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .hero .kicker, .hero .lead { color: var(--on-accent-muted); }   /* 8.5:1 */
 .lead { font-size: clamp(1.08rem, 1.5vw, 1.18rem); max-width: 58ch; }
+.hook { margin: 0 0 1.4rem; max-width: 52ch; font-family: var(--serif); font-size: 1.12rem; line-height: 1.5; color: var(--accent); }
+.hero .hook { margin-bottom: 1rem; color: var(--on-accent); }
+.hook + .example { border-top: 0; padding-top: 0; }
 .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; margin: 2.2rem 0 0; }
 
 /* Pas przejściowy: wąski pas granatowej szarości między granatem a beżem */
@@ -285,6 +288,7 @@ html:not(.js) .game-section { display: none; }
 .demo__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1.2rem 2rem; margin-bottom: 1.8rem; }
 .demo__title { margin: 0 0 .4rem; color: var(--on-accent); }
 .demo__intro { margin: 0; max-width: 54ch; color: var(--on-accent-muted); }
+.demo__q { margin: .5rem 0 0; font-family: var(--serif); color: var(--on-accent); }
 .demo__run[hidden] { display: none; }
 
 .pipe { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2.2rem; }
@@ -348,26 +352,20 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
 .calc__cta { margin: 0; }
 .calc__cta .link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 
-/* ---------- Przykłady: przełącznik i listy kroków ---------- */
-.example__count { margin: 0 0 1rem; color: var(--muted); font-size: .95rem; }
-.example__count strong { font-family: var(--serif); font-weight: 400; font-size: 1.3rem; color: var(--accent); }
-.example__switch { display: inline-flex; flex-wrap: wrap; margin: 0 0 1.2rem; border: 1px solid var(--accent); border-radius: 2px; }
-.example__switch button {
-  min-height: 44px; margin: 0; padding: .45rem .95rem; border: 0; border-left: 1px solid var(--accent);
-  background: transparent; color: var(--accent); font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer;
-  transition: background-color .15s, color .15s;
-}
-.example__switch button:first-child { border-left: 0; }
-.example__switch button:hover { background: var(--bg-alt); }
-.example__switch button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+/* ---------- Przykłady: porównanie wersji i listy kroków ---------- */
 .example__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem 2rem; }
-.example__cols.is-single { grid-template-columns: minmax(0, 1fr); }
-.example__col[hidden] { display: none; }
+.example__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.5rem; margin-top: 1rem; }
+.example__count { margin: 0; color: var(--muted); font-size: .95rem; }
+.example__count strong { font-family: var(--serif); font-weight: 400; font-size: 1.3rem; color: var(--accent); }
+.example__cmp[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
 .example__colh { margin: 0 0 .4rem; font-size: .875rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.steps li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: baseline; padding: .5rem 0; border-top: 1px solid var(--line); font-size: .95rem; line-height: 1.45; }
+.steps { margin-inline: -.5rem; }
+.steps li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: baseline; padding: .5rem; border-top: 1px solid var(--line); font-size: .95rem; line-height: 1.45; transition: background-color .15s, color .15s; }
 .steps li:last-child { border-bottom: 1px solid var(--line); }
 .tag { justify-self: start; padding: 0 .4rem; border: 1px solid var(--accent); border-radius: 2px; background: var(--accent); color: var(--on-accent); font-size: .875rem; font-weight: 600; line-height: 1.5; }
 .tag--you { background: transparent; color: var(--accent); }
+.is-compare [data-gone] { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.is-compare [data-col="auto"] li:has(> .tag:not(.tag--you)) { background: var(--bg-alt); }
 
 /* ---------- Log przykładowej automatyzacji (kontakt) ---------- */
 .tlog { margin-top: 1.8rem; display: grid; gap: .8rem; }
@@ -440,8 +438,7 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
   .hero__cta .btn { width: 100%; }
   .demo__run { width: 100%; }
   .example__cols { grid-template-columns: minmax(0, 1fr); }
-  .example__switch { display: flex; }
-  .example__switch button { flex: 1 1 auto; padding-inline: .6rem; }
+  .example__cmp { width: 100%; }
   .tlog__btn { justify-self: stretch; }
   .price-table thead { display: none; }
   .price-table tbody tr { display: block; padding: 1rem 0; border-bottom: 1px solid var(--line); }

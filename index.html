@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>document.documentElement.classList.add('js');</script>
   <title>Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm</title>
-  <meta name="description" content="Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — tak, by dane nie wymagały ręcznego przepisywania. Narzędzia AI stosuję tam, gdzie mają uzasadnienie.">
+  <meta name="description" content="Powtarzalne czynności zabierają czas i nerwy. Łączę pocztę, arkusze i CRM tak, by dane nie wymagały ręcznego przepisywania. AI tam, gdzie ma uzasadnienie.">
   <link rel="canonical" href="https://archi310.github.io/moje_1_strona/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#1b2a41">
@@ -15,7 +15,7 @@
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="Pracownia Procesów">
   <meta property="og:title" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
-  <meta property="og:description" content="Karol Pucybut: automatyzacje, narzędzia AI i strony dla małych firm. Odpowiedź w 2 dni robocze. Strona ćwiczeniowa, dane fikcyjne.">
+  <meta property="og:description" content="Karol Pucybut automatyzuje czynności, które w małej firmie ciągle się powtarzają. Odpowiedź w 2 dni robocze. Strona ćwiczeniowa, dane fikcyjne.">
   <meta property="og:url" content="https://archi310.github.io/moje_1_strona/">
   <meta property="og:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
   <meta property="og:image:alt" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
-  <meta name="twitter:description" content="Karol Pucybut: automatyzacje, narzędzia AI i strony dla małych firm. Odpowiedź w 2 dni robocze. Strona ćwiczeniowa, dane fikcyjne.">
+  <meta name="twitter:description" content="Karol Pucybut automatyzuje czynności, które w małej firmie ciągle się powtarzają. Odpowiedź w 2 dni robocze. Strona ćwiczeniowa, dane fikcyjne.">
   <meta name="twitter:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
 
   <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -87,6 +87,7 @@
         <div class="hero__text">
           <p class="kicker">Automatyzacje · narzędzia AI · strony internetowe</p>
           <h1 id="hero-h">Porządek w&nbsp;codziennej pracy małej firmy.</h1>
+          <p class="hook">Masz w&nbsp;pracy czynności, które ciągle się powtarzają i&nbsp;działają na nerwy? Pozwól mi je zautomatyzować, a&nbsp;odzyskasz czas i&nbsp;spokój.</p>
           <p class="lead">Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — żeby nikt nie przepisywał danych ręcznie. AI dokładam tylko tam, gdzie się sprawdza.</p>
           <p class="hero__cta">
             <a href="#kontakt" class="btn btn--light">Opisz proces — odpowiem mailem</a>
@@ -110,6 +111,7 @@
           <div>
             <h2 id="demo-h" class="demo__title">Zobacz, jak to działa</h2>
             <p class="demo__intro">Przykładowe zapytanie z formularza przechodzi przez pięć etapów. Człowiek wkracza dopiero na końcu.</p>
+            <p class="demo__q">Które z&nbsp;tych kroków robisz dziś ręcznie?</p>
           </div>
           <button type="button" class="btn btn--light demo__run" hidden>Uruchom przykład</button>
         </div>
@@ -208,6 +210,7 @@
           <p class="row__hint">Pomyśl o jednym powtarzalnym zadaniu, np. przepisywaniu zapytań do arkusza.</p>
         </header>
         <div class="row__body">
+          <p class="hook">Drobna czynność powtarzana codziennie rzadko wygląda na problem, dopóki nie policzy się jej w&nbsp;skali roku.</p>
           <div class="calc" data-calc>
             <div class="calc__field">
               <div class="calc__top">
@@ -257,22 +260,22 @@
           <p class="row__hint">Scenariusze przykładowe, nie realizacje dla klientów.</p>
         </header>
         <div class="row__body">
+          <p class="hook">Rozpoznajesz u&nbsp;siebie któryś z&nbsp;tych scenariuszy? Porządki zaczynam zawsze od jednej, najbardziej uciążliwej czynności.</p>
           <article class="example" data-example aria-labelledby="ex1-h">
             <h3 id="ex1-h">Zapytania z formularza</h3>
-            <p class="example__count">Kroki ręczne: <strong>5</strong> przed, <strong>1</strong> po automatyzacji</p>
-            <div class="example__cols">
+            <div class="example__cols" id="ex1-cols">
               <div class="example__col" data-col="manual">
                 <h4 class="example__colh">Ręcznie · 5 kroków</h4>
                 <ol class="steps">
-                  <li><span class="tag tag--you">Ty</span>Sprawdzasz skrzynkę z formularza</li>
-                  <li><span class="tag tag--you">Ty</span>Przepisujesz dane do arkusza</li>
-                  <li><span class="tag tag--you">Ty</span>Oceniasz temat i pilność</li>
-                  <li><span class="tag tag--you">Ty</span>Wpisujesz kontakt do CRM</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Sprawdzasz skrzynkę z formularza</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Przepisujesz dane do arkusza</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Oceniasz temat i pilność</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Wpisujesz kontakt do CRM</li>
                   <li><span class="tag tag--you">Ty</span>Piszesz odpowiedź od zera</li>
                 </ol>
               </div>
               <div class="example__col" data-col="auto">
-                <h4 class="example__colh">Automatycznie · 4 AI + 1 Ty</h4>
+                <h4 class="example__colh">Z automatyzacją · 4 AI + 1 Ty</h4>
                 <ol class="steps">
                   <li><span class="tag">AI</span>Zgłoszenie trafia do automatyzacji</li>
                   <li><span class="tag">AI</span>AI nadaje temat i pilność</li>
@@ -282,22 +285,24 @@
                 </ol>
               </div>
             </div>
+            <div class="example__foot">
+              <p class="example__count">Kroki ręczne: <strong>5</strong><span class="visually-hidden"> przed automatyzacją,</span> <span aria-hidden="true">→</span> <strong>1</strong><span class="visually-hidden"> po automatyzacji</span></p>
+            </div>
           </article>
           <article class="example" data-example aria-labelledby="ex2-h">
             <h3 id="ex2-h">Faktury z poczty</h3>
-            <p class="example__count">Kroki ręczne: <strong>4</strong> przed, <strong>1</strong> po automatyzacji</p>
-            <div class="example__cols">
+            <div class="example__cols" id="ex2-cols">
               <div class="example__col" data-col="manual">
                 <h4 class="example__colh">Ręcznie · 4 kroki</h4>
                 <ol class="steps">
-                  <li><span class="tag tag--you">Ty</span>Otwierasz maila i załącznik PDF</li>
-                  <li><span class="tag tag--you">Ty</span>Przepisujesz kontrahenta, kwotę i termin</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Otwierasz maila i załącznik PDF</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Przepisujesz kontrahenta, kwotę i termin</li>
                   <li><span class="tag tag--you">Ty</span>Sprawdzasz, czy nie ma literówek</li>
-                  <li><span class="tag tag--you">Ty</span>Zapisujesz plik w folderze</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Zapisujesz plik w folderze</li>
                 </ol>
               </div>
               <div class="example__col" data-col="auto">
-                <h4 class="example__colh">Automatycznie · 3 AI + 1 Ty</h4>
+                <h4 class="example__colh">Z automatyzacją · 3 AI + 1 Ty</h4>
                 <ol class="steps">
                   <li><span class="tag">AI</span>Faktura z wydzielonej skrzynki trafia do automatyzacji</li>
                   <li><span class="tag">AI</span>Odczyt kontrahenta, kwoty i terminu</li>
@@ -306,29 +311,34 @@
                 </ol>
               </div>
             </div>
+            <div class="example__foot">
+              <p class="example__count">Kroki ręczne: <strong>4</strong><span class="visually-hidden"> przed automatyzacją,</span> <span aria-hidden="true">→</span> <strong>1</strong><span class="visually-hidden"> po automatyzacji</span></p>
+            </div>
           </article>
           <article class="example" data-example aria-labelledby="ex3-h">
             <h3 id="ex3-h">Cotygodniowe zestawienie</h3>
-            <p class="example__count">Kroki ręczne: <strong>5</strong> przed, <strong>0</strong> po automatyzacji</p>
-            <div class="example__cols">
+            <div class="example__cols" id="ex3-cols">
               <div class="example__col" data-col="manual">
                 <h4 class="example__colh">Ręcznie · 5 kroków</h4>
                 <ol class="steps">
-                  <li><span class="tag tag--you">Ty</span>Eksportujesz dane ze sprzedaży</li>
-                  <li><span class="tag tag--you">Ty</span>Eksportujesz dane z księgowości</li>
-                  <li><span class="tag tag--you">Ty</span>Eksportujesz stany magazynu</li>
-                  <li><span class="tag tag--you">Ty</span>Sklejasz liczby w arkuszu</li>
-                  <li><span class="tag tag--you">Ty</span>Wysyłasz zestawienie zespołowi</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Eksportujesz dane ze sprzedaży</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Eksportujesz dane z księgowości</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Eksportujesz stany magazynu</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Sklejasz liczby w arkuszu</li>
+                  <li data-gone><span class="tag tag--you">Ty</span>Wysyłasz zestawienie zespołowi</li>
                 </ol>
               </div>
               <div class="example__col" data-col="auto">
-                <h4 class="example__colh">Automatycznie · 3 AI, bez Ciebie</h4>
+                <h4 class="example__colh">Z automatyzacją · 3 AI, bez Ciebie</h4>
                 <ol class="steps">
                   <li><span class="tag">AI</span>W poniedziałek rano pobranie danych z trzech systemów</li>
                   <li><span class="tag">AI</span>Złożenie zestawienia w arkuszu</li>
                   <li><span class="tag">AI</span>Mail z zestawieniem do zespołu</li>
                 </ol>
               </div>
+            </div>
+            <div class="example__foot">
+              <p class="example__count">Kroki ręczne: <strong>5</strong><span class="visually-hidden"> przed automatyzacją,</span> <span aria-hidden="true">→</span> <strong>0</strong><span class="visually-hidden"> po automatyzacji</span></p>
             </div>
           </article>
         </div>
@@ -424,6 +434,7 @@
           </div>
         </header>
         <div class="row__body">
+          <p class="hook">Wybierz jedną czynność, która najbardziej Cię męczy, i&nbsp;opisz ją własnymi słowami. Resztę ustalimy spokojnie, krok po kroku.</p>
           <p>Kilka zdań wystarczy. Odpowiadam osobiście w ciągu 2 dni roboczych.</p>
           <p class="contact__info">
             <a data-contact-email href="mailto:kontakt@example.com">kontakt@example.com</a> · Polska, praca zdalna

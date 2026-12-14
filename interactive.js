@@ -170,32 +170,34 @@
     }
   }
 
-  // ===== 3. Przełączniki w przykładach =====
-  const VIEWS = [['both', 'Obie wersje'], ['manual', 'Ręcznie'], ['auto', 'Automatycznie']];
+  // ===== 3. Przykłady: przycisk „Porównaj wersje” =====
+  // Bez JS obie kolumny są po prostu widoczne. Przycisk tylko wyróżnia różnice:
+  // przekreśla kroki ręczne, które znikają ([data-gone]), i podświetla kroki AI.
   document.querySelectorAll('[data-example]').forEach((ex) => {
-    const title = ex.querySelector('h3').textContent;
+    const foot = ex.querySelector('.example__foot');
     const cols = ex.querySelector('.example__cols');
-    const group = document.createElement('div');
-    group.className = 'example__switch';
-    group.setAttribute('role', 'group');
-    group.setAttribute('aria-label', `Widok: ${title}`);
-
-    const set = (view) => {
-      group.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
-      ex.querySelectorAll('[data-col]').forEach((c) => { c.hidden = view !== 'both' && c.dataset.col !== view; });
-      cols.classList.toggle('is-single', view !== 'both');
-    };
-
-    VIEWS.forEach(([view, label]) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.dataset.view = view;
-      b.textContent = label;
-      b.addEventListener('click', () => set(view));
-      group.append(b);
+    if (!foot || !cols) return;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn--quiet example__cmp';
+    b.textContent = 'Porównaj wersje';
+    b.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-controls', cols.id);
+    b.addEventListener('click', () => {
+      const on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on));
+      ex.classList.toggle('is-compare', on);
+      ex.querySelectorAll('[data-gone]').forEach((li) => {
+        const note = li.querySelector('.step__note');
+        if (on && !note) {
+          const s = document.createElement('span');
+          s.className = 'visually-hidden step__note';
+          s.textContent = ' (znika po automatyzacji)';
+          li.append(s);
+        } else if (!on && note) note.remove();
+      });
     });
-    ex.querySelector('.example__count').after(group);
-    set('both');
+    foot.append(b);
   });
 
   // ===== 4. Log przykładowej automatyzacji =====
