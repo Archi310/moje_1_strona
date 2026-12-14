@@ -82,6 +82,7 @@
 
   <main id="tresc" tabindex="-1">
     <!-- Znaki wodne: sekcja .wm + inline SVG .wm__icon (styl w styles.css, hover/klik w interactive.js).
+         Sekcje 2–8: ikona w .wm__slot na końcu lewej kolumny (.row__label); hero: ikona pod kartą.
          Inline, a nie maska z pliku, żeby działały też po otwarciu z dysku (file://). Etapy automatyzacji od góry do dołu:
          1 hero: Wyzwalacz (koperta) · 2 Zakres: Odbiór danych (lejek) · 3 Kalkulator: Przetwarzanie (trybik)
          4 Przykłady: AI (iskra) · 5 O mnie: Zapis (baza danych) · 6 Pytania: Zatwierdzenie (lista kontrolna)
@@ -176,12 +177,12 @@
 
     <!-- ZAKRES I KOSZTY -->
     <section class="section wm wm--2" id="uslugi" aria-labelledby="uslugi-h">
-      <svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><path class="wm-funnel" d="M8 10h32L28 25v11l-8 4V25z"/><path class="wm-drop" d="M24 2v4M20 4l4 3 4-3"/></g></svg>
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Zakres i koszty</p>
           <h2 id="uslugi-h">Co robię i&nbsp;ile to kosztuje</h2>
           <p class="row__hint">Ceny orientacyjne, netto, bez abonamentów narzędzi. Dane demonstracyjne.</p>
+          <div class="wm__slot"><svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><path class="wm-funnel" d="M8 10h32L28 25v11l-8 4V25z"/><path class="wm-drop" d="M24 2v4M20 4l4 3 4-3"/></g></svg></div>
         </header>
         <div class="row__body">
           <table class="price-table">
@@ -211,12 +212,12 @@
 
     <!-- KALKULATOR (interactive.js). Bez JS: wynik dla wartości domyślnych. -->
     <section class="section section--alt wm wm--3" id="kalkulator" aria-labelledby="kalk-h">
-      <svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><g class="wm-gear"><path d="M37.60 20.67 L42.32 21.42 L42.32 26.58 L37.60 27.33 L35.97 31.26 L38.78 35.13 L35.13 38.78 L31.26 35.97 L27.33 37.60 L26.58 42.32 L21.42 42.32 L20.67 37.60 L16.74 35.97 L12.87 38.78 L9.22 35.13 L12.03 31.26 L10.40 27.33 L5.68 26.58 L5.68 21.42 L10.40 20.67 L12.03 16.74 L9.22 12.87 L12.87 9.22 L16.74 12.03 L20.67 10.40 L21.42 5.68 L26.58 5.68 L27.33 10.40 L31.26 12.03 L35.13 9.22 L38.78 12.87 L35.97 16.74 Z"/><circle cx="24" cy="24" r="6"/></g></g></svg>
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Kalkulator</p>
           <h2 id="kalk-h">Ile czasu odzyskasz</h2>
           <p class="row__hint">Pomyśl o jednym powtarzalnym zadaniu, np. przepisywaniu zapytań do arkusza.</p>
+          <div class="wm__slot"><svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><g class="wm-gear"><path d="M37.60 20.67 L42.32 21.42 L42.32 26.58 L37.60 27.33 L35.97 31.26 L38.78 35.13 L35.13 38.78 L31.26 35.97 L27.33 37.60 L26.58 42.32 L21.42 42.32 L20.67 37.60 L16.74 35.97 L12.87 38.78 L9.22 35.13 L12.03 31.26 L10.40 27.33 L5.68 26.58 L5.68 21.42 L10.40 20.67 L12.03 16.74 L9.22 12.87 L12.87 9.22 L16.74 12.03 L20.67 10.40 L21.42 5.68 L26.58 5.68 L27.33 10.40 L31.26 12.03 L35.13 9.22 L38.78 12.87 L35.97 16.74 Z"/><circle cx="24" cy="24" r="6"/></g></g></svg></div>
         </header>
         <div class="row__body">
           <p class="hook">Drobna czynność powtarzana codziennie rzadko wygląda na problem, dopóki nie policzy się jej w&nbsp;skali roku.</p>
@@ -263,12 +264,12 @@
     <!-- PRZYKŁADY: kartki z zakładkami. Bez JS trzy sekcje jedna pod drugą;
          interactive.js dokłada pasek zakładek (wzorzec tabs) i pokazuje jedną kartkę naraz. -->
     <section class="section wm wm--4" id="przyklady" aria-labelledby="przyklady-h">
-      <svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><path class="wm-star" d="M24 6c1.8 11 6 15.2 17 17-11 1.8-15.2 6-17 17-1.8-11-6-15.2-17-17 11-1.8 15.2-6 17-17z"/><path class="wm-plus" d="M38 5v7M34.5 8.5h7"/><path class="wm-rays" d="M41.6 30.3 45.7 32.0M31.3 40.6 33.0 44.7M16.7 40.6 15.0 44.7M6.4 30.3 2.3 32.0M6.4 15.7 2.3 14.0M16.7 5.4 15.0 1.3M31.3 5.4 33.0 1.3M41.6 15.7 45.7 14.0"/></g></svg>
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Przykłady</p>
           <h2 id="przyklady-h">Jak to może wyglądać</h2>
           <p class="row__hint">Scenariusze przykładowe, nie realizacje dla klientów.</p>
+          <div class="wm__slot"><svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><path class="wm-star" d="M24 6c1.8 11 6 15.2 17 17-11 1.8-15.2 6-17 17-1.8-11-6-15.2-17-17 11-1.8 15.2-6 17-17z"/><path class="wm-plus" d="M38 5v7M34.5 8.5h7"/><path class="wm-rays" d="M41.6 30.3 45.7 32.0M31.3 40.6 33.0 44.7M16.7 40.6 15.0 44.7M6.4 30.3 2.3 32.0M6.4 15.7 2.3 14.0M16.7 5.4 15.0 1.3M31.3 5.4 33.0 1.3M41.6 15.7 45.7 14.0"/></g></svg></div>
         </header>
         <div class="row__body">
           <p class="hook">Rozpoznajesz u&nbsp;siebie któryś z&nbsp;tych scenariuszy? Porządki zaczynam zawsze od jednej, najbardziej uciążliwej czynności.</p>
@@ -360,7 +361,6 @@
 
     <!-- O MNIE -->
     <section class="section section--alt wm wm--5" id="o-mnie" aria-labelledby="o-mnie-h">
-      <svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><path class="wm-body" d="M10 11v26c0 2.8 6.3 5 14 5s14-2.2 14-5V11"/><path class="wm-l3" d="M10 28.5c0 2.8 6.3 5 14 5s14-2.2 14-5"/><path class="wm-l2" d="M10 20c0 2.8 6.3 5 14 5s14-2.2 14-5"/><ellipse class="wm-l1" cx="24" cy="11" rx="14" ry="5"/></g></svg>
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">O mnie</p>
@@ -368,6 +368,7 @@
             <div class="monogram__mark" aria-hidden="true">KP</div>
             <figcaption>Karol Pucybut</figcaption>
           </figure>
+          <div class="wm__slot"><svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><path class="wm-body" d="M10 11v26c0 2.8 6.3 5 14 5s14-2.2 14-5V11"/><path class="wm-l3" d="M10 28.5c0 2.8 6.3 5 14 5s14-2.2 14-5"/><path class="wm-l2" d="M10 20c0 2.8 6.3 5 14 5s14-2.2 14-5"/><ellipse class="wm-l1" cx="24" cy="11" rx="14" ry="5"/></g></svg></div>
         </header>
         <div class="row__body">
           <h2 id="o-mnie-h">Karol Pucybut</h2>
@@ -397,11 +398,11 @@
 
     <!-- PYTANIA -->
     <section class="section wm wm--6" id="faq" aria-labelledby="faq-h">
-      <svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><rect x="10" y="8" width="28" height="36" rx="2"/><rect x="18" y="5" width="12" height="6" rx="1.5"/><rect x="15" y="16" width="5" height="5" rx=".8"/><rect x="15" y="25" width="5" height="5" rx=".8"/><rect x="15" y="34" width="5" height="5" rx=".8"/><path d="M24 18.5h9M24 27.5h9M24 36.5h7"/><path class="wm-check wm-check1" pathLength="1" d="M15.5 18.2l2 2.1 4.2-5"/><path class="wm-check wm-check2" pathLength="1" d="M15.5 27.2l2 2.1 4.2-5"/><path class="wm-check wm-check3" pathLength="1" d="M15.5 36.2l2 2.1 4.2-5"/></g></svg>
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Pytania</p>
           <h2 id="faq-h">Najczęstsze pytania</h2>
+          <div class="wm__slot"><svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><rect x="10" y="8" width="28" height="36" rx="2"/><rect x="18" y="5" width="12" height="6" rx="1.5"/><rect x="15" y="16" width="5" height="5" rx=".8"/><rect x="15" y="25" width="5" height="5" rx=".8"/><rect x="15" y="34" width="5" height="5" rx=".8"/><path d="M24 18.5h9M24 27.5h9M24 36.5h7"/><path class="wm-check wm-check1" pathLength="1" d="M15.5 18.2l2 2.1 4.2-5"/><path class="wm-check wm-check2" pathLength="1" d="M15.5 27.2l2 2.1 4.2-5"/><path class="wm-check wm-check3" pathLength="1" d="M15.5 36.2l2 2.1 4.2-5"/></g></svg></div>
         </header>
         <div class="row__body faq">
           <details>
@@ -426,7 +427,6 @@
 
     <!-- KONTAKT -->
     <section class="section section--alt wm wm--7" id="kontakt" aria-labelledby="kontakt-h">
-      <svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><g class="wm-swing"><path d="M14 33V22a10 10 0 0 1 20 0v11l3 3H11z"/><path d="M24 9v3"/><path class="wm-clap" d="M21 40a3 3 0 0 0 6 0"/></g></g></svg>
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Kontakt</p>
@@ -448,6 +448,7 @@
               </ol>
             </div>
           </div>
+          <div class="wm__slot"><svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><g class="wm-swing"><path d="M14 33V22a10 10 0 0 1 20 0v11l3 3H11z"/><path d="M24 9v3"/><path class="wm-clap" d="M21 40a3 3 0 0 0 6 0"/></g></g></svg></div>
         </header>
         <div class="row__body">
           <p class="hook">Wybierz jedną czynność, która najbardziej Cię męczy, i&nbsp;opisz ją własnymi słowami. Resztę ustalimy spokojnie, krok po kroku.</p>
@@ -517,12 +518,12 @@
 
     <!-- NA KONIEC — memory (game.js). Bez JS sekcja jest ukryta (html:not(.js) .game-section). -->
     <section class="section game-section wm wm--8" id="gra" aria-labelledby="gra-h">
-      <svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><g class="wm-plane"><path d="M6 23 42 8l-8 32-12-10z"/><path d="M42 8 22 30v9l5-5"/></g></g></svg>
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Na koniec</p>
           <h2 id="gra-h">Nie masz co robić?</h2>
           <p class="row__hint">Czekasz na decyzję szefa albo wspólnika? Znajdź osiem par.</p>
+          <div class="wm__slot"><svg class="wm__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g class="wm__g"><g class="wm-plane"><path d="M6 23 42 8l-8 32-12-10z"/><path d="M42 8 22 30v9l5-5"/></g></g></svg></div>
         </header>
         <div class="row__body">
           <div id="game-slot" class="game-slot">

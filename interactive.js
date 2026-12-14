@@ -310,38 +310,31 @@
     });
   }
   // ===== 6. Znaki wodne: hover i klik =====
-  // Ikona ma pointer-events: none, więc zdarzenia łapie sekcja. Ikona reaguje tylko,
-  // gdy kursor jest w jej obrysie (koło ~46% rozmiaru) I nad pustym tłem — nie nad tekstem,
-  // polem formularza czy przyciskiem. Znak zostaje dekoracyjny (aria-hidden, bez fokusu).
-  const EMPTY = '.wm, .container, .row, .row__label, .row__body, .hero__inner, .hero__text, .game-slot';
+  // Ikona leży w swoim slocie (lewa kolumna) albo pod kartą hero, więc nigdy nie przykrywa tekstu.
+  // Zdarzenia łapie tylko sama ikona (pointer-events: auto na <svg>, none na kształtach)
+  // i tylko w jej obrysie (koło ~46% rozmiaru). W hero karta leży nad ikoną: tam liczy się
+  // puste tło karty (nie tytuł, nie dt/dd). Hover tylko dla myszy; klik i tapnięcie uruchamiają ruch.
+  // Czas ruchu po kliknięciu = --wm-pop (700 ms) w styles.css.
+  const POP_MS = 700;
+  const OVER = '.hero__card, .terms, .terms > div';   // puste tło karty nad znakiem w hero
   document.querySelectorAll('.wm').forEach((sec) => {
     const icon = sec.querySelector('.wm__icon');
     if (!icon) return;
     const hit = (e) => {
-      if (!(e.target instanceof Element) || !e.target.matches(EMPTY)) return false;
+      if (!(e.target instanceof Element) || !(e.target === icon || e.target.matches(OVER))) return false;
       const r = icon.getBoundingClientRect();
-      const dx = e.clientX - (r.left + r.width / 2);
-      const dy = e.clientY - (r.top + r.height / 2);
-      return Math.hypot(dx, dy) <= r.width * 0.46;
+      return Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2)) <= r.width * 0.46;
     };
     sec.addEventListener('pointermove', (e) => {
-      if (e.pointerType !== 'mouse') return;
-      sec.classList.toggle('is-hot', hit(e));
+      if (e.pointerType === 'mouse') sec.classList.toggle('is-hot', hit(e));
     });
     sec.addEventListener('pointerleave', () => sec.classList.remove('is-hot'));
     let busy = false;
-    const done = () => { busy = false; sec.classList.remove('is-pop'); };
-    icon.addEventListener('animationend', (e) => {
-      if (e.animationName.startsWith('wm-pop-')) done();
-    });
     sec.addEventListener('click', (e) => {
       if (busy || !hit(e)) return;
-      const sel = window.getSelection && window.getSelection();
-      if (sel && !sel.isCollapsed) return;
       busy = true;
       sec.classList.add('is-pop');
-      // Bez animacji (reduced motion) zostaje tylko krótkie pociemnienie; zabezpieczenie na wypadek braku animationend.
-      setTimeout(() => { if (busy) done(); }, reduced() ? 400 : 1200);
+      setTimeout(() => { busy = false; sec.classList.remove('is-pop'); }, reduced() ? 400 : POP_MS + 30);
     });
   });
   // ===== 7. Przebieg: trybik jadący po linii do wybranego kroku =====
