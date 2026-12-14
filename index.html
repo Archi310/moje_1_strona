@@ -15,7 +15,7 @@
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="Pracownia Procesów">
   <meta property="og:title" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
-  <meta property="og:description" content="Łączę aplikacje, których już używasz, tak by dane nie wymagały ręcznego przepisywania. Strona ćwiczeniowa, dane fikcyjne.">
+  <meta property="og:description" content="Karol Pucybut: automatyzacje, narzędzia AI i strony dla małych firm. Odpowiedź w 2 dni robocze. Strona ćwiczeniowa, dane fikcyjne.">
   <meta property="og:url" content="https://archi310.github.io/moje_1_strona/">
   <meta property="og:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
   <meta property="og:image:alt" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
-  <meta name="twitter:description" content="Łączę aplikacje, których już używasz, tak by dane nie wymagały ręcznego przepisywania. Strona ćwiczeniowa, dane fikcyjne.">
+  <meta name="twitter:description" content="Karol Pucybut: automatyzacje, narzędzia AI i strony dla małych firm. Odpowiedź w 2 dni robocze. Strona ćwiczeniowa, dane fikcyjne.">
   <meta name="twitter:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
 
   <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -71,10 +71,8 @@
       </button>
 
       <nav class="nav__menu" id="menu" aria-label="Główna nawigacja">
-        <a href="#uslugi">Zakres</a>
+        <a href="#uslugi">Zakres i koszty</a>
         <a href="#przyklady">Przykłady</a>
-        <a href="#proces">Przebieg</a>
-        <a href="#koszty">Koszty</a>
         <a href="#o-mnie">O mnie</a>
         <a href="#faq">Pytania</a>
         <a href="#kontakt">Kontakt</a>
@@ -101,32 +99,33 @@
       </div>
     </section>
 
-    <!-- ZAKRES -->
+    <!-- ZAKRES, TRYB PRACY I KOSZTY -->
     <section class="section" id="uslugi" aria-labelledby="uslugi-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Zakres</p>
-          <h2 id="uslugi-h">W czym pomagam</h2>
+          <h2 id="uslugi-h">Zakres, tryb pracy i&nbsp;koszty</h2>
         </header>
         <div class="row__body">
-          <dl class="services">
-            <div>
-              <dt>Automatyzacje między aplikacjami</dt>
-              <dd>Gdy te same dane są kopiowane z maila do arkusza, z arkusza do CRM i dalej do faktury. Każde połączenie ma obsługę błędów i powiadomienie, gdy coś nie przejdzie.<span class="services__tools">Make, n8n, Zapier, Google Workspace, Microsoft 365</span></dd>
-            </div>
-            <div>
-              <dt>Narzędzia AI w konkretnym zadaniu</dt>
-              <dd>Jedno, dobrze określone zadanie — klasyfikacja zapytań, odczyt danych z PDF, szkic odpowiedzi do zatwierdzenia. Sprawdzam na Twoich przykładach, czy model radzi sobie wystarczająco dobrze. Jeśli nie, proponuję prostsze rozwiązanie.</dd>
-            </div>
-            <div>
-              <dt>Strony i landing page</dt>
-              <dd>Lekkie, czytelne na telefonie, bez zbędnych wtyczek. Formularz od razu trafia tam, gdzie trzeba — do arkusza, CRM lub komunikatora.</dd>
-            </div>
-            <div>
-              <dt>Przegląd procesów i warsztaty</dt>
-              <dd>Lista rzeczy do automatyzacji uszeregowana według korzyści i kosztu. Albo warsztat dla zespołu o bezpiecznym korzystaniu z narzędzi AI, na Waszych przykładach.</dd>
-            </div>
-          </dl>
+          <table class="price-table">
+            <caption>Orientacyjnie, netto, bez abonamentów narzędzi (Make, n8n, API modelu). Dane demonstracyjne.</caption>
+            <thead>
+              <tr><th scope="col">Zakres</th><th scope="col">Netto</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Automatyzacja między aplikacjami<small>np. formularz → arkusz → e-mail, z powiadomieniem o błędach</small></th><td>1 200 – 2 500 zł</td></tr>
+              <tr><th scope="row">Narzędzie AI w konkretnym zadaniu<small>klasyfikacja zapytań, odczyt faktur, szkice odpowiedzi</small></th><td>3 000 – 7 000 zł</td></tr>
+              <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td>2 500 – 6 000 zł</td></tr>
+              <tr><th scope="row">Przegląd procesów lub warsztat<small>lista priorytetów albo szkolenie zespołu</small></th><td>od 1 500 zł / dzień</td></tr>
+            </tbody>
+          </table>
+
+          <h3 class="subhead">Tryb pracy</h3>
+          <ol class="steps">
+            <li><h4>Opis problemu</h4><p>Kilka zdań mailem; dopytuję o szczegóły.</p></li>
+            <li><h4>Propozycja na piśmie</h4><p>Zakres, termin, koszt wdrożenia i abonamentów. Bez zobowiązań.</p></li>
+            <li><h4>Wdrożenie i opieka</h4><p>Testy na danych próbnych, krótka instrukcja, poprawki po zmianach w narzędziach.</p></li>
+          </ol>
         </div>
       </div>
     </section>
@@ -168,75 +167,30 @@
       </div>
     </section>
 
-    <!-- PRZEBIEG -->
-    <section class="section" id="proces" aria-labelledby="proces-h">
-      <div class="container row">
-        <header class="row__label">
-          <p class="eyebrow">Przebieg</p>
-          <h2 id="proces-h">Jak pracuję</h2>
-        </header>
-        <div class="row__body">
-          <ol class="steps">
-            <li><h3>Opis problemu</h3><p>Kilka zdań wystarczy. Dopytuję, jak często, kto i w jakich narzędziach.</p></li>
-            <li><h3>Propozycja na piśmie</h3><p>Zakres, narzędzia, koszt wdrożenia i miesięczne koszty abonamentów. Bez zobowiązań.</p></li>
-            <li><h3>Wdrożenie i testy</h3><p>Najpierw na danych testowych, potem na prawdziwych. Do tego krótka instrukcja.</p></li>
-            <li><h3>Opieka</h3><p>Gdy zmieni się któreś z narzędzi, dostosowuję automatyzację. Zakres opieki ustalamy osobno.</p></li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- KOSZTY -->
-    <section class="section" id="koszty" aria-labelledby="koszty-h">
-      <div class="container row">
-        <header class="row__label">
-          <p class="eyebrow">Koszty</p>
-          <h2 id="koszty-h">Orientacyjne widełki</h2>
-        </header>
-        <div class="row__body">
-          <table class="price-table">
-            <caption>Kwoty netto, bez abonamentów narzędzi. Dane demonstracyjne.</caption>
-            <thead>
-              <tr><th scope="col">Zakres</th><th scope="col">Netto</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Pojedyncza automatyzacja<small>np. formularz → arkusz → e-mail</small></th><td>1 200 – 2 500 zł</td></tr>
-              <tr><th scope="row">Automatyzacja z elementem AI<small>np. klasyfikacja zapytań, odczyt faktur</small></th><td>3 000 – 7 000 zł</td></tr>
-              <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td>2 500 – 6 000 zł</td></tr>
-              <tr><th scope="row">Przegląd procesów lub warsztat<small>lista priorytetów albo szkolenie zespołu</small></th><td>od 1 500 zł / dzień</td></tr>
-            </tbody>
-          </table>
-          <p class="muted">Dokładną kwotę podaję na piśmie po rozmowie. Abonamenty narzędzi (np. Make, n8n, API modelu) opłacasz bezpośrednio u dostawcy.</p>
-        </div>
-      </div>
-    </section>
-
     <!-- O MNIE -->
     <section class="section" id="o-mnie" aria-labelledby="o-mnie-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">O mnie</p>
           <figure class="portrait">
-            <img src="img/avatar-karol.svg" width="400" height="500" alt="Ilustracja przedstawiająca Karola Pucybuta — mężczyznę z siwiejącymi, krótko przyciętymi włosami i brodą, w marynarce (postać fikcyjna)" loading="lazy">
-            <figcaption>Ilustracja, postać fikcyjna</figcaption>
+            <img src="img/avatar-karol.svg" width="400" height="500" alt="Karol Pucybut (ilustracja, postać fikcyjna)" loading="lazy">
           </figure>
         </header>
         <div class="row__body">
           <h2 id="o-mnie-h">Karol Pucybut</h2>
           <p class="lead">Pracownię prowadzę jednoosobowo. Rozmawiasz z osobą, która potem buduje i utrzymuje Twoją automatyzację.</p>
-          <p>Przez osiem lat pracowałem w dziale operacyjnym firmy dystrybucyjnej, najpierw przy zamówieniach, potem przy raportowaniu. Pierwszą automatyzację zbudowałem dla siebie, żeby nie przepisywać co tydzień tych samych liczb. Od 2023 roku robię to dla małych firm: biur rachunkowych, sklepów internetowych i gabinetów usługowych.</p>
+          <p>Osiem lat pracowałem w dziale operacyjnym firmy dystrybucyjnej. Od 2023 roku automatyzuję pracę biur rachunkowych, sklepów internetowych i gabinetów usługowych.</p>
 
           <h3 class="subhead">Projekty demonstracyjne</h3>
-          <p class="muted">Fikcyjne projekty przygotowane na potrzeby tej strony — bez prawdziwych klientów i opinii.</p>
+          <p class="muted">Fikcyjne, bez prawdziwych klientów i opinii.</p>
           <dl class="projects">
-            <dt>Biuro rachunkowe: faktury z poczty do arkusza</dt>
-            <dd>Załączniki z wydzielonej skrzynki trafiają do folderu klienta, a n8n z modułem odczytu dokumentów wpisuje kontrahenta, kwotę i termin do arkusza. Niepewne odczyty są oznaczane do sprawdzenia.</dd>
-            <dt>Sklep z rękodziełem: sortowanie zapytań</dt>
-            <dd>Wiadomości są klasyfikowane przez model językowy — zamówienie nietypowe, reklamacja, pytanie o wysyłkę. Do każdej powstaje szkic odpowiedzi, który właścicielka zatwierdza.</dd>
-            <dt>Gabinet fizjoterapii: strona z zapisami</dt>
-            <dd>Zgłoszenie z formularza trafia do kalendarza i arkusza, a pacjent dostaje potwierdzenie i przypomnienie dzień przed wizytą.</dd>
+            <dt>Biuro rachunkowe</dt>
+            <dd>Faktury z wydzielonej skrzynki trafiają do arkusza z kontrahentem, kwotą i terminem, a niepewne odczyty są oznaczane do sprawdzenia.</dd>
+            <dt>Sklep z rękodziełem</dt>
+            <dd>Model językowy sortuje zapytania i przygotowuje szkice odpowiedzi do zatwierdzenia.</dd>
+            <dt>Gabinet fizjoterapii</dt>
+            <dd>Strona z formularzem zapisów, który tworzy wpis w kalendarzu i wysyła pacjentowi przypomnienie.</dd>
           </dl>
-          <p><a class="link" href="https://example.com/portfolio" rel="noopener">Portfolio (przykładowy adres example.com)</a></p>
         </div>
       </div>
     </section>
@@ -281,7 +235,8 @@
           <h2 id="kontakt-h">Opisz jedną rzecz, która zabiera czas</h2>
         </header>
         <div class="row__body">
-          <p>Wystarczy kilka zdań: czym zajmuje się firma, co robicie ręcznie i jak często. Odpowiadam osobiście — z pytaniami albo propozycją krótkiej rozmowy online.</p>
+          <p>Wystarczy kilka zdań: czym zajmuje się firma, co robicie ręcznie i jak często. Odpowiadam osobiście w ciągu 2 dni roboczych.</p>
+          <p class="note">W wersji ćwiczeniowej adres kontaktowy jest przykładowy (domena example.com), więc wiadomości nigdzie nie trafią.</p>
           <p class="contact__info">
             <a data-contact-email href="#kontakt">adres e-mail pojawi się po załadowaniu strony</a><br>
             Polska, praca zdalna
@@ -347,19 +302,19 @@
       MIEJSCE NA MINIGRĘ (gra zostanie wybrana później).
       Jak podpiąć: dodaj plik game.js (czysty JS, bez bibliotek) dołączony przez
       <script src="game.js" defer></script> przed </body>; skrypt powinien znaleźć
-      #game-slot, wyczyścić jego zawartość i zbudować w nim planszę. Bez JS zostaje
-      obecny komunikat. Pamiętaj o obsłudze klawiatury, aria-live dla wyniku
+      #game-slot, wyczyścić jego zawartość i zbudować w nim planszę. Bez JS cała
+      sekcja jest ukryta (CSS: html:not(.js) .game-section). Pamiętaj o obsłudze klawiatury, aria-live dla wyniku
       i przycisku „Zagraj jeszcze raz”.
     -->
     <section class="section game-section" id="gra" aria-labelledby="gra-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Na koniec</p>
-          <h2 id="gra-h">Jesteś na końcu strony. Czekasz na decyzję szefa albo wspólnika?</h2>
+          <h2 id="gra-h">Chwila oddechu</h2>
         </header>
         <div class="row__body">
-          <p>Wkrótce pojawi się tu krótka gra na czas oczekiwania.</p>
-          <div id="game-slot" class="game-slot">Miejsce na grę — w przygotowaniu.</div>
+          <p>Czekasz na decyzję szefa albo wspólnika?</p>
+          <div id="game-slot" class="game-slot"><p>Gra pojawi się tutaj</p></div>
         </div>
       </div>
     </section>

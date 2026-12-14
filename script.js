@@ -6,9 +6,11 @@
 // =====================================================================
 const CONTACT_EMAIL = 'kontakt@example.com';
 
-// Opcjonalnie: adres endpointu Formspree / webhooka Make / n8n.
-// Gdy jest pusty, formularz otwiera program pocztowy (mailto).
-// Opis podpięcia: komentarz nad <form> w index.html.
+// WAŻNE PRZED UŻYCIEM PRODUKCYJNYM: ustaw FORM_ENDPOINT (Formspree, webhook
+// Make lub węzeł Webhook w n8n). Wariant mailto zależy od programu pocztowego
+// odwiedzającego i nie daje pewności, że wiadomość dotrze — to rozwiązanie
+// tylko na wersję ćwiczeniową. Gdy FORM_ENDPOINT jest pusty, formularz
+// otwiera program pocztowy (mailto). Opis podpięcia: komentarz nad <form> w index.html.
 const FORM_ENDPOINT = '';
 
 // ===== Adres e-mail w treści strony =====

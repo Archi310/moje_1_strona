@@ -154,6 +154,7 @@ main:focus { outline: none; }
 .steps { counter-reset: step; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
 .steps li:first-child { padding-top: 0; }
+.steps h4 { margin: 0 0 .3em; font-size: 1rem; font-weight: 600; }
 .steps li::before { content: counter(step) "."; grid-row: span 2; font-family: var(--serif); font-size: 1.15rem; color: var(--accent); line-height: 1.4; }
 .steps p { margin: 0; color: var(--muted); }
 
@@ -170,7 +171,7 @@ main:focus { outline: none; }
 .portrait { margin: 1.2rem 0 0; max-width: 220px; }
 .portrait img { width: 100%; height: auto; border: 1px solid var(--line); }
 .portrait figcaption { margin-top: .5rem; font-size: .82rem; color: var(--muted); }
-.subhead { margin-top: 2.5rem; font-family: var(--serif); font-weight: 400; font-size: 1.25rem; }
+.subhead { margin-top: 2.5rem; margin-bottom: 1rem; font-family: var(--serif); font-weight: 400; font-size: 1.25rem; }
 .projects { margin-bottom: 1.5rem; border-top: 1px solid var(--line); }
 .projects dt { font-weight: 600; padding-top: 1.1rem; }
 .projects dd { color: var(--muted); padding-bottom: 1.1rem; border-bottom: 1px solid var(--line); }
@@ -184,13 +185,13 @@ main:focus { outline: none; }
 .faq details[open] summary::after { content: "−"; }
 .faq details p { color: var(--muted); padding-bottom: 1.1rem; }
 
-/* Miejsce na przyszłą minigrę (sekcja #gra na końcu strony) */
-.game-section .row__body > p { color: var(--muted); }
+/* Miejsce na przyszłą minigrę (sekcja #gra na końcu strony; bez JS ukryta) */
+html:not(.js) .game-section { display: none; }
 .game-slot {
-  display: grid; place-items: center; min-height: 220px; margin-top: 1.5rem;
-  border: 1px dashed var(--border); background: var(--field);
-  color: var(--muted); font-size: .9rem; text-align: center; padding: 1.5rem;
+  display: grid; place-items: center; min-height: 180px; margin-top: 1.2rem;
+  border: 1px solid var(--line); background: var(--field);
 }
+.game-slot p { margin: 0; font-family: var(--serif); font-size: 1.1rem; color: var(--muted); }
 
 /* Kontakt */
 .contact__info { margin: 1.5rem 0 2.5rem; color: var(--muted); }
