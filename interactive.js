@@ -310,7 +310,7 @@
     });
   }
   // ===== 6. Znaki wodne: hover i klik =====
-  // Ikona leży pod treścią (z-index -1), więc zdarzenia łapie sekcja. Ikona reaguje tylko,
+  // Ikona ma pointer-events: none, więc zdarzenia łapie sekcja. Ikona reaguje tylko,
   // gdy kursor jest w jej obrysie (koło ~46% rozmiaru) I nad pustym tłem — nie nad tekstem,
   // polem formularza czy przyciskiem. Znak zostaje dekoracyjny (aria-hidden, bez fokusu).
   const EMPTY = '.wm, .container, .row, .row__label, .row__body, .hero__inner, .hero__text, .game-slot';
@@ -347,7 +347,7 @@
   // ===== 7. Przebieg: trybik jadący po linii do wybranego kroku =====
   // Bez JS: cztery kroki z opisami pod spodem. Tu: kroki stają się przyciskami (aria-current="step"),
   // opis aktywnego kroku trafia do regionu aria-live, a trybik toczy się po linii — obrót
-  // proporcjonalny do przebytej drogi (obwód = π · średnica), na końcu krótki dobieg.
+  // proporcjonalny do przebytej drogi (z przełożeniem, żeby nie wirował), na końcu krótki dobieg.
   const flow = document.querySelector('[data-flow]');
   if (flow) {
     const items = [...flow.querySelectorAll('.flow__step')];
@@ -400,7 +400,7 @@
       let frames, duration;
       if (Math.abs(to.y - from.y) < 2) {
         // ta sama linia: toczenie — obrót w stronę ruchu, proporcjonalny do drogi
-        angle += ((to.x - from.x) / (Math.PI * SIZE)) * 360;
+        angle += ((to.x - from.x) / 330) * 360;   // przełożenie: ok. 1 obrót na 330 px (krok 1→3 na desktopie)
         frames = [{ transform: tf(from, a0) }, { transform: tf(to, angle) }];
         duration = Math.min(800, Math.max(600, Math.abs(to.x - from.x) * 1.2));
       } else {

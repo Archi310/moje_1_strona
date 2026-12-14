@@ -178,7 +178,7 @@ main:focus { outline: none; }
 .flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem 1rem; }
 .flow__step { position: relative; padding-top: .8rem; line-height: 1.4; }
 .flow__step::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent); transition: background-color var(--t), height var(--t); }
-.flow__n { display: block; margin-bottom: .2rem; font-family: var(--serif); font-weight: 400; font-size: 1.4rem; color: var(--accent); font-variant-numeric: lining-nums; }
+.flow__n { display: block; margin-bottom: .2rem; font-family: var(--serif); font-weight: 400; font-size: 1.4rem; color: var(--accent); }
 .flow__t { display: block; font-weight: 600; }
 .flow__d { display: block; margin-top: .35rem; font-size: .92rem; color: var(--muted); }
 .flow.is-enhanced { padding-top: 34px; row-gap: calc(1.2rem + 34px); }
@@ -206,8 +206,8 @@ main:focus { outline: none; }
 .price-table thead th { padding-top: .9rem; padding-bottom: .7rem; font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border-bottom-color: var(--border); }
 .price-table tbody th { font-weight: 600; padding-right: 1.5rem; }
 .price-table tbody th small { display: block; margin-top: .25rem; font-weight: 400; font-size: .9rem; line-height: 1.55; color: var(--muted); }
-/* Kwoty: szeryf jak nagłówki. Subset fontu nie ma cechy tnum, więc wyrównanie daje text-align: right. */
-.price-table td, .price-table thead th:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
+/* Kwoty: szeryf jak nagłówki, wyrównane do prawej. (Subset fontów nie ma cech tnum/lnum — nie deklarujemy ich.) */
+.price-table td, .price-table thead th:last-child { text-align: right; white-space: nowrap; }
 .price-table td { font-family: var(--serif); font-size: 1.12rem; color: var(--accent); }
 
 /* O mnie — monogram zamiast portretu */
@@ -373,7 +373,7 @@ html:not(.js) .demo__panel { display: none; }
 .calc__field { display: grid; gap: .1rem; }
 .calc__top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .calc__top label { font-weight: 600; }
-.calc__val { flex: none; min-width: 4.5ch; text-align: right; font-family: var(--serif); font-size: 1.45rem; color: var(--accent); font-variant-numeric: tabular-nums lining-nums; }
+.calc__val { flex: none; min-width: 4.5ch; text-align: right; font-family: var(--serif); font-size: 1.45rem; color: var(--accent); }
 .calc__scale { display: flex; justify-content: space-between; font-size: .875rem; color: var(--muted); margin-top: -.35rem; }
 
 .range { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; --fill: 50%; }
@@ -387,7 +387,7 @@ html:not(.js) .demo__panel { display: none; }
 
 .calc__result { padding: 1.5rem 1.6rem 1.3rem; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); }
 .calc__label { margin: 0 0 .3rem; font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--on-accent-muted); }
-.calc__sum { margin: 0; font-family: var(--serif); font-size: clamp(1.75rem, 3.8vw, 2.5rem); line-height: 1.2; letter-spacing: -.01em; font-variant-numeric: tabular-nums lining-nums; }
+.calc__sum { margin: 0; font-family: var(--serif); font-size: clamp(1.75rem, 3.8vw, 2.5rem); line-height: 1.2; letter-spacing: -.01em; }
 .calc__and { color: var(--on-accent-muted); font-size: .7em; }
 .calc__how { margin: .5rem 0 0; font-size: .92rem; color: var(--on-accent-muted); }
 noscript .calc__how, .calc > noscript p { color: var(--muted); }
@@ -396,8 +396,8 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
 .calc__cta .link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 
 /* ---------- Przykłady: porównanie wersji i listy kroków ---------- */
-/* Przykłady: kartki z pionowymi zakładkami jak w kartotece. Bez JS — trzy kartki jedna pod drugą;
-   z JS (.is-enhanced) — kolumna zakładek przy lewej krawędzi kartki, pod kartką druga wystaje jak stos. */
+/* Przykłady: karta z pionowymi zakładkami. Bez JS — trzy karty jedna pod drugą;
+   z JS (.is-enhanced) — kolumna zakładek przy lewej krawędzi jednej karty z delikatnym cieniem. */
 .tabs__panel { position: relative; padding: 1.4rem 1.4rem 1.5rem; background: var(--card); border: 1px solid var(--hair); border-radius: var(--radius); }
 .tabs__panel + .tabs__panel { margin-top: 1rem; }
 .tabs__panel:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -426,13 +426,22 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
 .tabs__tab[aria-selected="true"] { position: relative; z-index: 1; translate: 0 0; background: var(--field); color: var(--accent); border-color: var(--border); }
 .tabs__tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
 .tabs__stack { position: relative; z-index: 1; display: flex; min-width: 0; }
-.is-enhanced .tabs__panel { flex: 1 1 auto; min-height: 300px; margin: 0 8px 8px 0; background: var(--field); border-color: var(--border); border-top-left-radius: 4px; }
-/* Kartka pod spodem: wystaje w prawo i w dół, bez cienia. */
-.tabs__stack::before { content: ""; position: absolute; inset: 7px 0 0 7px; z-index: -1; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-alt); }
+.is-enhanced .tabs__panel { flex: 1 1 auto; min-height: 300px; margin: 0; box-shadow: 0 1px 2px rgba(27, 42, 65, .05), 0 6px 18px rgba(27, 42, 65, .07); background: var(--field); border-color: var(--border); border-top-left-radius: 4px; }
 @media (prefers-reduced-motion: no-preference) {
   .is-enhanced .tabs__panel:not([hidden]) { animation: tab-in .2s ease-out; }
 }
 @keyframes tab-in { from { opacity: .4; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+/* Porównanie w karcie przykładu: Wcześniej (Ty) → Teraz, z AI. Na wąskim ekranie kolumny jedna pod drugą. */
+.cmp { display: grid; grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr); gap: .9rem; align-items: start; }
+.cmp__h { margin: 0 0 .45rem; font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.cmp__arrow { align-self: center; width: 22px; height: 11px; fill: none; stroke: var(--border); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.cmp__sum { margin: 1rem 0 0; padding-top: .8rem; border-top: 1px solid var(--line); font-family: var(--serif); font-size: 1.08rem; color: var(--accent); }
+.cmp .steps { margin-inline: 0; }
+.cmp .steps li { grid-template-columns: 2.6rem minmax(0, 1fr); padding-inline: 0; font-size: .92rem; }
+@media (max-width: 700px) {
+  .cmp { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+  .cmp__arrow { justify-self: center; transform: rotate(90deg); }
+}
 .steps { margin-inline: -.5rem; }
 .steps li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: baseline; padding: .5rem; border-top: 1px solid var(--line); font-size: .95rem; line-height: 1.45; }
 .steps li:last-child { border-bottom: 1px solid var(--line); }
@@ -523,17 +532,23 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
 
 /* ---------- Znaki wodne: etapy automatyzacji (kolejność sekcji = kolejność potoku) ----------
    Inline <svg class="wm__icon"> w każdej sekcji .wm (index.html) — bez zewnętrznych plików
-   i masek, więc działa także z file://. Duża ikona wyśrodkowana w sekcji, za treścią
-   (z-index -1 w izolowanej sekcji). Obrys w jednostkach viewBox 48: .5 ≈ 3.3–4.6 px.
+   i masek, więc działa także z file://. Ikona jest półprzezroczystą warstwą NAD treścią sekcji
+   (z-index 5 w izolowanej sekcji, pointer-events: none): dzięki temu cały obrys widać także
+   na kartach z tłem — nic go nie ucina. Wizualnie odpowiada to znakowi „za tekstem”: obrys
+   granat .11–.14 przyciemnia tekst i tło tak samo, a nie zasłania niczego. Kliknięcia, zaznaczanie
+   tekstu i fokus trafiają do treści pod spodem.
    Hover/klik: interactive.js sprawdza, czy kursor jest nad ikoną I nad pustym tłem sekcji
    (nie nad tekstem ani kontrolką), i ustawia na sekcji .is-hot (hover) / .is-pop (klik).
-   W hero ikona leży w .hero__inner (środek bloku nagłówek + karta); karta ma kryjące tło.
-   Kontrast najgorszych miejsc: --muted (#4f5562) nad obrysem granat .11 na --bg-alt 4.9:1,
-   na --bg 5.4:1; beż .13 na granacie: --on-accent-muted 5.7:1, --on-accent 8.7:1. */
+   Kontrast w najgorszym punkcie (tekst i tło raz pod obrysem, raz nie; alfa „hot”):
+   --muted na --bg-alt 4.62:1, na --bg 5.09:1; beż na granatowej plakietce 9.8:1;
+   w hero (beż .16) --on-accent-muted na karcie 4.95:1. Położenie: pionowo środek sekcji (--wm-y), poziomo krawędź kontenera. */
 .wm, .hero__inner { position: relative; }
-.wm { isolation: isolate; overflow: clip; --wm-ink: rgba(27, 42, 65, .11); --wm-ink-hot: rgba(27, 42, 65, .14); --wm-size: clamp(320px, 34vw, 440px); --wm-stroke: .5; }
-.hero.wm { --wm-ink: rgba(245, 241, 234, .13); --wm-ink-hot: rgba(245, 241, 234, .16); --wm-size: clamp(280px, 28vw, 360px); }
-.wm__icon { position: absolute; z-index: -1; top: 50%; left: 50%; transform: translate(-50%, -50%);
+.wm { isolation: isolate; overflow: clip; --wm-ink: rgba(27, 42, 65, .11); --wm-ink-hot: rgba(27, 42, 65, .14); --wm-size: clamp(300px, 30vw, 400px); --wm-stroke: .5;
+  --wm-cl: max(1.25rem, (100% - var(--container)) / 2);   /* lewa krawędź kontenera względem sekcji */ }
+.hero.wm { --wm-ink: rgba(245, 241, 234, .13); --wm-ink-hot: rgba(245, 241, 234, .16); }
+/* Pionowo: środek sekcji. Poziomo: przy lewej krawędzi kontenera (w lewej kolumnie z etykietą),
+   częściowo poza kontenerem, ale nie dalej niż do krawędzi okna (nic nie ucina ikony). */
+.wm__icon { position: absolute; z-index: 5; top: var(--wm-y, 50%); left: max(calc(var(--wm-size) / 2 + .5rem), calc(var(--wm-cl) + 40px)); transform: translate(-50%, -50%);
   width: var(--wm-size); height: var(--wm-size); max-width: none; overflow: visible; color: var(--wm-ink); stroke-width: var(--wm-stroke); pointer-events: none;
   transition: color .3s ease-in-out; }
 .wm__icon * { transform-box: view-box; }
@@ -618,12 +633,21 @@ noscript .calc__how, .calc > noscript p { color: var(--muted); }
   .wm--8.is-pop .wm__g { animation: wm-pop-fly .9s ease-in-out; }
   @keyframes wm-pop-fly { 0% { transform: none; opacity: 1; } 45% { transform: translate(130px, -60px); opacity: 0; } 55% { transform: translate(-130px, 60px); opacity: 0; } 100% { transform: none; opacity: 1; } }
 }
-.hero .wm__icon { left: calc(50% - 64px); }   /* trochę w lewo od środka: koperta nie dotyka karty */
-.hero__card { background: #1f2f48; }   /* kryjące: koperta nie prześwituje przez kartę; --on-accent-muted na #1f2f48: 8.0:1 */
+.hero__card { background: #1f2f48; }   /* --on-accent-muted na #1f2f48: 8.0:1 */
+/* Hero: koperta w .hero__inner, środek na prawej krawędzi kontenera (pół na karcie, pół na marginesie), z dala od H1 i leadu. */
+.hero.wm { --wm-size: 260px; }
+.hero .wm__icon { left: min(100%, calc(100% + (100vw - 100%) / 2 - var(--wm-size) / 2 - 1.5rem)); }
+/* Pytania: sekcja niska, lewa kolumna to sam nagłówek — znak przy PRAWEJ krawędzi kontenera, mniejszy. */
+.wm--6 { --wm-size: clamp(240px, 22vw, 290px); }
+.wm--6 .wm__icon { left: min(calc(100% - var(--wm-cl) - 40px), calc(100% - var(--wm-size) / 2 - .5rem)); }
+.wm--7 { --wm-y: 60%; }   /* Kontakt: poniżej granatowego logu w lewej kolumnie */
 @media (max-width: 860px) {
-  /* Telefon: mniejsza i bledsza, nadal na środku sekcji. */
+  /* Telefon: mniejsza i bledsza, pionowo na środku sekcji, przy prawej krawędzi (w całości w oknie). */
+  .wm__icon, .hero .wm__icon { left: calc(100% - var(--wm-size) / 2 - .5rem); }
+  .hero .wm__icon { left: calc(100% - var(--wm-size) / 2 + .75rem); }
+  .wm.wm--6 { --wm-size: 210px; }
+  .wm.wm--7 { --wm-y: 34.5%; --wm-size: 200px; }   /* Kontakt: między logiem a formularzem (zmierzone 320–600 px), nie na polach */
   .wm { --wm-ink: rgba(27, 42, 65, .075); --wm-ink-hot: rgba(27, 42, 65, .105); --wm-size: 230px; --wm-stroke: .65; }
-  .hero.wm { --wm-ink: rgba(245, 241, 234, .1); --wm-ink-hot: rgba(245, 241, 234, .13); --wm-size: 220px; }
-  .hero .wm__icon { left: 50%; top: 27%; }   /* za nagłówkiem i akapitami, nad kartą */
+  .hero.wm { --wm-ink: rgba(245, 241, 234, .1); --wm-ink-hot: rgba(245, 241, 234, .13); --wm-size: 210px; }
 }
 @media (prefers-contrast: more) { .wm__icon { display: none; } }
