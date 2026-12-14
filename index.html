@@ -103,6 +103,66 @@
           </dl>
         </aside>
       </div>
+
+      <!-- Diagram „Zobacz, jak to działa” (interactive.js). Bez JS: statyczna lista etapów z opisami. -->
+      <div class="container hero__demo" id="jak-to-dziala" data-demo>
+        <div class="demo__head">
+          <div>
+            <h2 id="demo-h" class="demo__title">Zobacz, jak to działa</h2>
+            <p class="demo__intro">Przykładowe zapytanie z formularza przechodzi przez pięć etapów. Człowiek wkracza dopiero na końcu.</p>
+          </div>
+          <button type="button" class="btn btn--light demo__run" hidden>Uruchom przykład</button>
+        </div>
+        <ol class="pipe" aria-labelledby="demo-h">
+          <li class="pipe__step" data-run="Formularz: nowe zapytanie — „Ile kosztuje strona dla gabinetu?”">
+            <span class="pipe__node">
+              <svg class="pipe__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="1"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg>
+              <span class="pipe__name">Formularz</span>
+              <span class="pipe__status"></span>
+            </span>
+            <p class="pipe__desc">Klient wpisuje pytanie na Twojej stronie. Nikt nie musi pilnować skrzynki.</p>
+            <svg class="pipe__arrow" viewBox="0 0 24 12" aria-hidden="true" focusable="false"><path d="M1 6h20M16 1.5 21.5 6 16 10.5"/></svg>
+          </li>
+          <li class="pipe__step" data-run="Automatyzacja: zgłoszenie odebrane i przekazane dalej, bez przepisywania.">
+            <span class="pipe__node">
+              <svg class="pipe__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12a7 7 0 0 1 12-4.9M19 12a7 7 0 0 1-12 4.9"/><path d="M17.2 3.5v3.8h-3.8M6.8 20.5v-3.8h3.8"/></svg>
+              <span class="pipe__name">Automatyzacja</span>
+              <span class="pipe__status"></span>
+            </span>
+            <p class="pipe__desc">Scenariusz w Make lub n8n od razu odbiera zgłoszenie i przekazuje je dalej.</p>
+            <svg class="pipe__arrow" viewBox="0 0 24 12" aria-hidden="true" focusable="false"><path d="M1 6h20M16 1.5 21.5 6 16 10.5"/></svg>
+          </li>
+          <li class="pipe__step" data-run="AI: kategoria „wycena”, pilność zwykła.">
+            <span class="pipe__node">
+              <svg class="pipe__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 12.5v-8h8l9 9-8 8z"/><circle cx="8" cy="9" r="1.5"/></svg>
+              <span class="pipe__name">AI nadaje kategorię</span>
+              <span class="pipe__status"></span>
+            </span>
+            <p class="pipe__desc">Model językowy czyta treść i przypisuje kategorię (np. wycena, reklamacja, pytanie) oraz pilność.</p>
+            <svg class="pipe__arrow" viewBox="0 0 24 12" aria-hidden="true" focusable="false"><path d="M1 6h20M16 1.5 21.5 6 16 10.5"/></svg>
+          </li>
+          <li class="pipe__step" data-run="CRM: kontakt zapisany razem z kategorią i treścią pytania.">
+            <span class="pipe__node">
+              <svg class="pipe__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>
+              <span class="pipe__name">CRM</span>
+              <span class="pipe__status"></span>
+            </span>
+            <p class="pipe__desc">Kontakt trafia do CRM z kategorią i treścią. Cała historia rozmowy jest w jednym miejscu.</p>
+            <svg class="pipe__arrow" viewBox="0 0 24 12" aria-hidden="true" focusable="false"><path d="M1 6h20M16 1.5 21.5 6 16 10.5"/></svg>
+          </li>
+          <li class="pipe__step" data-run="Szkic odpowiedzi czeka na Twoje zatwierdzenie. Bez Twojej zgody nic nie wychodzi.">
+            <span class="pipe__node">
+              <svg class="pipe__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 6.5h17v11h-17z"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+              <span class="pipe__name">Szkic do zatwierdzenia</span>
+              <span class="pipe__status"></span>
+            </span>
+            <p class="pipe__desc">AI przygotowuje szkic odpowiedzi. Wysyłasz go dopiero po przeczytaniu — decyzja zostaje po Twojej stronie.</p>
+          </li>
+        </ol>
+        <div class="demo__panel" id="demo-panel" aria-live="polite">
+          <p>Kliknij etap, aby zobaczyć jego opis, albo uruchom przykład.</p>
+        </div>
+      </div>
       <div class="hero__band" aria-hidden="true"></div>
     </section>
 
@@ -139,8 +199,57 @@
       </div>
     </section>
 
-    <!-- PRZYKŁADY -->
-    <section class="section section--alt" id="przyklady" aria-labelledby="przyklady-h">
+    <!-- KALKULATOR (interactive.js). Bez JS: wynik dla wartości domyślnych. -->
+    <section class="section section--alt" id="kalkulator" aria-labelledby="kalk-h">
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Kalkulator</p>
+          <h2 id="kalk-h">Ile czasu odzyskasz</h2>
+          <p class="row__hint">Pomyśl o jednym powtarzalnym zadaniu, np. przepisywaniu zapytań do arkusza.</p>
+        </header>
+        <div class="row__body">
+          <div class="calc" data-calc>
+            <div class="calc__field">
+              <div class="calc__top">
+                <label for="c-times">Ile razy w tygodniu</label>
+                <output class="calc__val" for="c-times" id="c-times-out">20 razy</output>
+              </div>
+              <input class="range" type="range" id="c-times" min="1" max="50" step="1" value="20">
+              <div class="calc__scale" aria-hidden="true"><span>1</span><span>50</span></div>
+            </div>
+            <div class="calc__field">
+              <div class="calc__top">
+                <label for="c-mins">Ile minut zajmuje jeden raz</label>
+                <output class="calc__val" for="c-mins" id="c-mins-out">5 min</output>
+              </div>
+              <input class="range" type="range" id="c-mins" min="1" max="60" step="1" value="5">
+              <div class="calc__scale" aria-hidden="true"><span>1 min</span><span>60 min</span></div>
+            </div>
+            <div class="calc__field">
+              <div class="calc__top">
+                <label for="c-rate">Stawka godzinowa (zł)</label>
+                <output class="calc__val" for="c-rate" id="c-rate-out">60 zł</output>
+              </div>
+              <input class="range" type="range" id="c-rate" min="20" max="300" step="5" value="60">
+              <div class="calc__scale" aria-hidden="true"><span>20 zł</span><span>300 zł</span></div>
+            </div>
+
+            <div class="calc__result">
+              <p class="calc__label">Rocznie do odzyskania</p>
+              <p class="calc__sum"><span id="c-hours">~77 godzin</span> <span class="calc__and">i</span> <span id="c-money">~4&nbsp;600 zł</span></p>
+              <p class="calc__how" id="c-how">Tygodniowo: 1 godz. 40 min</p>
+            </div>
+            <p class="visually-hidden" id="c-live" aria-live="polite"></p>
+            <noscript><p class="calc__how">Bez JavaScriptu widać wynik dla wartości domyślnych.</p></noscript>
+            <p class="note">Szacunek orientacyjny, nie obietnica. Liczę 46 tygodni pracy w roku i zakładam, że automatyzacja przejmuje całe zadanie — w praktyce zwykle zostaje chwila na sprawdzenie wyniku. Nie wliczam kosztu wdrożenia ani abonamentów narzędzi.</p>
+            <p class="calc__cta"><a class="link" href="#kontakt" id="c-cta">Opisz to zadanie w formularzu</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRZYKŁADY (przełączniki widoku: interactive.js). Bez JS widoczne obie wersje. -->
+    <section class="section" id="przyklady" aria-labelledby="przyklady-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Przykłady</p>
@@ -148,33 +257,86 @@
           <p class="row__hint">Scenariusze przykładowe, nie realizacje dla klientów.</p>
         </header>
         <div class="row__body">
-          <article class="example">
-            <h3>Zapytania z formularza</h3>
-            <dl class="example__ba">
-              <dt>Dziś</dt><dd>Ktoś przepisuje zapytania do arkusza i odpisuje, gdy znajdzie czas.</dd>
-              <dt>Po zmianie</dt><dd>Kontakt trafia do CRM z tematem i pilnością, a szkic odpowiedzi czeka na zatwierdzenie.</dd>
-            </dl>
+          <article class="example" data-example aria-labelledby="ex1-h">
+            <h3 id="ex1-h">Zapytania z formularza</h3>
+            <p class="example__count">Kroki ręczne: <strong>5</strong> przed, <strong>1</strong> po automatyzacji</p>
+            <div class="example__cols">
+              <div class="example__col" data-col="manual">
+                <h4 class="example__colh">Ręcznie · 5 kroków</h4>
+                <ol class="steps">
+                  <li><span class="tag tag--you">Ty</span>Sprawdzasz skrzynkę z formularza</li>
+                  <li><span class="tag tag--you">Ty</span>Przepisujesz dane do arkusza</li>
+                  <li><span class="tag tag--you">Ty</span>Oceniasz temat i pilność</li>
+                  <li><span class="tag tag--you">Ty</span>Wpisujesz kontakt do CRM</li>
+                  <li><span class="tag tag--you">Ty</span>Piszesz odpowiedź od zera</li>
+                </ol>
+              </div>
+              <div class="example__col" data-col="auto">
+                <h4 class="example__colh">Automatycznie · 4 auto + 1 Ty</h4>
+                <ol class="steps">
+                  <li><span class="tag">auto</span>Zgłoszenie trafia do automatyzacji</li>
+                  <li><span class="tag">auto</span>AI nadaje temat i pilność</li>
+                  <li><span class="tag">auto</span>Kontakt zapisuje się w CRM</li>
+                  <li><span class="tag">auto</span>Powstaje szkic odpowiedzi</li>
+                  <li><span class="tag tag--you">Ty</span>Czytasz szkic i wysyłasz</li>
+                </ol>
+              </div>
+            </div>
           </article>
-          <article class="example">
-            <h3>Faktury z poczty</h3>
-            <dl class="example__ba">
-              <dt>Dziś</dt><dd>Kwoty i terminy z PDF-ów przepisywane ręcznie do arkusza.</dd>
-              <dt>Po zmianie</dt><dd>Dane trafiają do arkusza same; niepewne odczyty są oznaczone do sprawdzenia.</dd>
-            </dl>
+          <article class="example" data-example aria-labelledby="ex2-h">
+            <h3 id="ex2-h">Faktury z poczty</h3>
+            <p class="example__count">Kroki ręczne: <strong>4</strong> przed, <strong>1</strong> po automatyzacji</p>
+            <div class="example__cols">
+              <div class="example__col" data-col="manual">
+                <h4 class="example__colh">Ręcznie · 4 kroki</h4>
+                <ol class="steps">
+                  <li><span class="tag tag--you">Ty</span>Otwierasz maila i załącznik PDF</li>
+                  <li><span class="tag tag--you">Ty</span>Przepisujesz kontrahenta, kwotę i termin</li>
+                  <li><span class="tag tag--you">Ty</span>Sprawdzasz, czy nie ma literówek</li>
+                  <li><span class="tag tag--you">Ty</span>Zapisujesz plik w folderze</li>
+                </ol>
+              </div>
+              <div class="example__col" data-col="auto">
+                <h4 class="example__colh">Automatycznie · 3 auto + 1 Ty</h4>
+                <ol class="steps">
+                  <li><span class="tag">auto</span>Faktura z wydzielonej skrzynki trafia do automatyzacji</li>
+                  <li><span class="tag">auto</span>Odczyt kontrahenta, kwoty i terminu</li>
+                  <li><span class="tag">auto</span>Wiersz w arkuszu, plik w folderze</li>
+                  <li><span class="tag tag--you">Ty</span>Sprawdzasz tylko odczyty oznaczone jako niepewne</li>
+                </ol>
+              </div>
+            </div>
           </article>
-          <article class="example">
-            <h3>Cotygodniowe zestawienie</h3>
-            <dl class="example__ba">
-              <dt>Dziś</dt><dd>W piątek ktoś skleja liczby z trzech systemów.</dd>
-              <dt>Po zmianie</dt><dd>W poniedziałek rano zestawienie przychodzi mailem.</dd>
-            </dl>
+          <article class="example" data-example aria-labelledby="ex3-h">
+            <h3 id="ex3-h">Cotygodniowe zestawienie</h3>
+            <p class="example__count">Kroki ręczne: <strong>5</strong> przed, <strong>0</strong> po automatyzacji</p>
+            <div class="example__cols">
+              <div class="example__col" data-col="manual">
+                <h4 class="example__colh">Ręcznie · 5 kroków</h4>
+                <ol class="steps">
+                  <li><span class="tag tag--you">Ty</span>Eksportujesz dane ze sprzedaży</li>
+                  <li><span class="tag tag--you">Ty</span>Eksportujesz dane z księgowości</li>
+                  <li><span class="tag tag--you">Ty</span>Eksportujesz stany magazynu</li>
+                  <li><span class="tag tag--you">Ty</span>Sklejasz liczby w arkuszu</li>
+                  <li><span class="tag tag--you">Ty</span>Wysyłasz zestawienie zespołowi</li>
+                </ol>
+              </div>
+              <div class="example__col" data-col="auto">
+                <h4 class="example__colh">Automatycznie · 3 auto, bez Ciebie</h4>
+                <ol class="steps">
+                  <li><span class="tag">auto</span>W poniedziałek rano pobranie danych z trzech systemów</li>
+                  <li><span class="tag">auto</span>Złożenie zestawienia w arkuszu</li>
+                  <li><span class="tag">auto</span>Mail z zestawieniem do zespołu</li>
+                </ol>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
     <!-- O MNIE -->
-    <section class="section" id="o-mnie" aria-labelledby="o-mnie-h">
+    <section class="section section--alt" id="o-mnie" aria-labelledby="o-mnie-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">O mnie</p>
@@ -210,7 +372,7 @@
     </section>
 
     <!-- PYTANIA -->
-    <section class="section section--alt" id="faq" aria-labelledby="faq-h">
+    <section class="section" id="faq" aria-labelledby="faq-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Pytania</p>
@@ -238,11 +400,28 @@
     </section>
 
     <!-- KONTAKT -->
-    <section class="section" id="kontakt" aria-labelledby="kontakt-h">
+    <section class="section section--alt" id="kontakt" aria-labelledby="kontakt-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Kontakt</p>
           <h2 id="kontakt-h">Opisz jedną rzecz, która zabiera czas</h2>
+
+          <!-- Log przykładowej automatyzacji (interactive.js). Bez JS: pełny log widoczny od razu. -->
+          <div class="tlog" data-tlog>
+            <button type="button" class="btn btn--quiet tlog__btn" aria-controls="tlog-lines" hidden>Pokaż log przykładowej automatyzacji</button>
+            <div class="tlog__box">
+              <p class="tlog__bar">zapytania-z-formularza.log <span>· przykład, dane fikcyjne</span></p>
+              <ol class="tlog__lines" id="tlog-lines" aria-live="polite" aria-label="Log przykładowej automatyzacji">
+                <li><span class="tlog__t">[10:42]</span> formularz: nowe zapytanie</li>
+                <li><span class="tlog__t">[10:42]</span> automatyzacja: start</li>
+                <li><span class="tlog__t">[10:42]</span> klasyfikacja: wycena</li>
+                <li><span class="tlog__t">[10:42]</span> CRM: zapisano kontakt</li>
+                <li><span class="tlog__t">[10:43]</span> szkic odpowiedzi: gotowy</li>
+                <li><span class="tlog__t">[10:43]</span> powiadomienie: do Karola</li>
+                <li><span class="tlog__t">[10:51]</span> Karol: zatwierdził</li>
+              </ol>
+            </div>
+          </div>
         </header>
         <div class="row__body">
           <p>Kilka zdań wystarczy. Odpowiadam osobiście w ciągu 2 dni roboczych.</p>
@@ -310,7 +489,7 @@
     </section>
 
     <!-- NA KONIEC — memory (game.js). Bez JS sekcja jest ukryta (html:not(.js) .game-section). -->
-    <section class="section section--alt game-section" id="gra" aria-labelledby="gra-h">
+    <section class="section game-section" id="gra" aria-labelledby="gra-h">
       <div class="container row">
         <header class="row__label">
           <p class="eyebrow">Na koniec</p>
@@ -338,6 +517,7 @@
   </footer>
 
   <script src="script.js" defer></script>
+  <script src="interactive.js" defer></script>
   <script src="game.js" defer></script>
 </body>
 </html>

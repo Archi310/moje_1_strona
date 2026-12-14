@@ -49,14 +49,6 @@ if (toggle && menu) {
   });
 }
 
-// ===== Nawigacja: obramowanie po przewinięciu =====
-const nav = document.querySelector('.nav');
-if (nav) {
-  const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-}
-
 // ===== Formularz kontaktowy =====
 const form = document.getElementById('contact-form');
 
