@@ -52,25 +52,6 @@ if (nav) {
   onScroll();
 }
 
-// ===== Animacja pojawiania się sekcji =====
-// Elementy .reveal są ukryte tylko przy klasie .js na <html> (ustawiana w <head>),
-// więc bez JavaScriptu cała treść jest widoczna.
-const revealEls = document.querySelectorAll('.reveal');
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if ('IntersectionObserver' in window && !reduceMotion) {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  revealEls.forEach((el) => observer.observe(el));
-} else {
-  revealEls.forEach((el) => el.classList.add('is-visible'));
-}
-
 // ===== Formularz kontaktowy =====
 const form = document.getElementById('contact-form');
 

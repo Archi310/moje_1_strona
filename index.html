@@ -4,26 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>document.documentElement.classList.add('js');</script>
-  <title>Iskra AI — automatyzacje i AI dla małych firm</title>
-  <meta name="description" content="Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — żeby dane nie wymagały ręcznego przepisywania. Tam, gdzie to ma sens, dokładam AI. Robię też strony podpięte pod te procesy.">
+  <title>Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm</title>
+  <meta name="description" content="Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — tak, by dane nie wymagały ręcznego przepisywania. Narzędzia AI stosuję tam, gdzie mają uzasadnienie.">
   <link rel="canonical" href="https://archi310.github.io/moje_1_strona/">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#15110e">
+  <meta name="theme-color" content="#f3eee4">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
-  <meta property="og:site_name" content="Iskra AI">
-  <meta property="og:title" content="Iskra AI — automatyzacje i AI dla małych firm">
-  <meta property="og:description" content="Łączę aplikacje, których już używasz, żeby dane nie wymagały ręcznego przepisywania. AI tam, gdzie to ma sens.">
+  <meta property="og:site_name" content="Pracownia Procesów">
+  <meta property="og:title" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
+  <meta property="og:description" content="Łączę aplikacje, których już używasz, tak by dane nie wymagały ręcznego przepisywania. Strona ćwiczeniowa, dane fikcyjne.">
   <meta property="og:url" content="https://archi310.github.io/moje_1_strona/">
   <meta property="og:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Iskra AI — automatyzacje i AI dla małych firm">
+  <meta property="og:image:alt" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Iskra AI — automatyzacje i AI dla małych firm">
-  <meta name="twitter:description" content="Łączę aplikacje, których już używasz, żeby dane nie wymagały ręcznego przepisywania. AI tam, gdzie to ma sens.">
+  <meta name="twitter:title" content="Pracownia Procesów — automatyzacje i narzędzia AI dla małych firm">
+  <meta name="twitter:description" content="Łączę aplikacje, których już używasz, tak by dane nie wymagały ręcznego przepisywania. Strona ćwiczeniowa, dane fikcyjne.">
   <meta name="twitter:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
 
   <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -31,18 +31,15 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <link rel="preload" href="fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-serif-4-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 
-  <!--
-    JSON-LD: dane strukturalne. UWAGA: strona ćwiczeniowa — osoba i e-mail są fikcyjne
-    (domena example.com jest zarezerwowana do przykładów).
-  -->
+  <!-- JSON-LD. Strona ćwiczeniowa: osoba i e-mail są fikcyjne (example.com to domena zarezerwowana do przykładów). -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "name": "Iskra AI",
+    "name": "Pracownia Procesów",
     "url": "https://archi310.github.io/moje_1_strona/",
     "image": "https://archi310.github.io/moje_1_strona/og-image.png",
     "logo": "https://archi310.github.io/moje_1_strona/apple-touch-icon.png",
@@ -51,7 +48,7 @@
     "knowsAbout": ["automatyzacja procesów", "Make", "n8n", "Zapier", "sztuczna inteligencja", "strony internetowe"],
     "email": "kontakt@example.com",
     "priceRange": "1200–7000 PLN",
-    "founder": { "@type": "Person", "name": "Marta Wierzbicka", "jobTitle": "Automatyzacje i wdrożenia AI" },
+    "founder": { "@type": "Person", "name": "Karol Pucybut", "jobTitle": "Automatyzacje i wdrożenia AI" },
     "disambiguatingDescription": "Strona ćwiczeniowa — wszystkie dane są fikcyjne."
   }
   </script>
@@ -61,375 +58,321 @@
 
   <header class="nav" id="top">
     <div class="container nav__inner">
-      <a href="#top" class="logo" aria-label="Iskra AI — początek strony">
+      <a href="#top" class="logo" aria-label="Pracownia Procesów — początek strony">
         <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-          <rect width="32" height="32" rx="7" fill="currentColor"/>
-          <path d="M18.5 5 9 18h6.2L13.5 27 23 13.8h-6.2z" fill="#15110e"/>
+          <rect x="1" y="1" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <text x="16" y="22.5" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="18" fill="currentColor">P</text>
         </svg>
-        <span>Iskra<span class="logo__ai">AI</span></span>
+        <span>Pracownia Procesów</span>
       </a>
 
       <button class="nav__toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span><span></span>
+        <span></span><span></span>
       </button>
 
       <nav class="nav__menu" id="menu" aria-label="Główna nawigacja">
-        <a href="#uslugi">Co robię</a>
+        <a href="#uslugi">Zakres</a>
         <a href="#przyklady">Przykłady</a>
-        <a href="#proces">Jak pracuję</a>
+        <a href="#proces">Przebieg</a>
         <a href="#koszty">Koszty</a>
         <a href="#o-mnie">O mnie</a>
-        <a href="#faq">FAQ</a>
-        <a href="#kontakt" class="nav__contact">Kontakt</a>
+        <a href="#faq">Pytania</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
     </div>
   </header>
 
   <main id="tresc" tabindex="-1">
-    <!-- HERO -->
+    <!-- WSTĘP -->
     <section class="hero">
-      <div class="container hero__inner">
-        <div class="hero__text reveal">
-          <p class="kicker">Automatyzacje · AI · strony WWW</p>
-          <h1>Mniej przepisywania. <span class="accent">Więcej pracy, za&nbsp;którą ktoś płaci.</span></h1>
-          <p class="lead">
-            Łączę aplikacje, których już używasz — pocztę, arkusze, CRM, system do faktur — tak,
-            żeby dane przechodziły między nimi bez ręcznego kopiowania. Tam, gdzie to ma sens,
-            dokładam AI: do sortowania zapytań, wyciągania danych z dokumentów, szkiców odpowiedzi.
-          </p>
-          <div class="hero__cta">
-            <a href="#kontakt" class="btn">
-              Opisz swój proces — odpiszę mailem
-              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a href="#przyklady" class="link-arrow">albo zobacz przykładowe scenariusze</a>
-          </div>
-          <p class="hero__note">Najpierw rozmowa i propozycja na piśmie. Decyzję podejmujesz, kiedy znasz zakres i koszt.</p>
-        </div>
-
-        <figure class="hero__visual reveal">
-          <div class="flow" role="img" aria-label="Schemat przykładowej automatyzacji: zapytanie z formularza na stronie trafia do automatyzacji, model AI nadaje mu kategorię i pilność, kontakt zapisuje się w CRM, a szkic odpowiedzi czeka na Twoje zatwierdzenie.">
-            <div class="flow__step">
-              <span class="flow__icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              </span>
-              <span class="flow__label"><strong>Nowe zapytanie</strong><small>formularz na stronie</small></span>
-            </div>
-            <div class="flow__step flow__step--ai">
-              <span class="flow__icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>
-              </span>
-              <span class="flow__label"><strong>AI nadaje kategorię</strong><small>temat, pilność, język</small></span>
-            </div>
-            <div class="flow__step">
-              <span class="flow__icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
-              </span>
-              <span class="flow__label"><strong>Wpis w CRM</strong><small>kontakt + historia</small></span>
-            </div>
-            <div class="flow__step flow__step--you">
-              <span class="flow__icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
-              </span>
-              <span class="flow__label"><strong>Szkic odpowiedzi</strong><small>czeka na Twoje „wyślij”</small></span>
-            </div>
-          </div>
-          <figcaption>Schemat ilustracyjny. Rzeczywisty przebieg zależy od Twoich narzędzi.</figcaption>
-        </figure>
+      <div class="container">
+        <p class="kicker">Automatyzacje · narzędzia AI · strony internetowe</p>
+        <h1>Porządek w&nbsp;codziennej pracy małej firmy.</h1>
+        <p class="lead">
+          Łączę aplikacje, których już używasz — pocztę, arkusze, CRM, system do faktur — tak,
+          by dane nie wymagały ręcznego przepisywania. Narzędzia AI stosuję tam, gdzie mają uzasadnienie:
+          przy sortowaniu zapytań, odczycie dokumentów, szkicach odpowiedzi.
+        </p>
+        <p class="hero__cta">
+          <a href="#kontakt" class="btn">Opisz proces — odpowiem mailem</a>
+          <a href="#przyklady" class="link">Przykładowe scenariusze</a>
+        </p>
+        <p class="hero__note">Najpierw rozmowa i propozycja na piśmie. Decyzję podejmujesz, znając zakres i koszt.</p>
       </div>
     </section>
 
-    <!-- USŁUGI -->
+    <!-- ZAKRES -->
     <section class="section" id="uslugi" aria-labelledby="uslugi-h">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span>01</span> Co robię</p>
-          <h2 id="uslugi-h">Cztery rzeczy, w których mogę pomóc</h2>
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Zakres</p>
+          <h2 id="uslugi-h">W czym pomagam</h2>
         </header>
-
-        <ol class="services">
-          <li class="service reveal">
-            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6.3 8.2l4.4 7.6M17.7 8.2l-4.4 7.6"/></svg>
-            <h3>Automatyzacje między aplikacjami</h3>
-            <p>Jeśli ktoś w firmie regularnie kopiuje dane z maila do arkusza, z arkusza do CRM, a potem do faktury — to kandydat do automatyzacji. Buduję takie połączenia z obsługą błędów: gdy coś nie przejdzie, dostajesz powiadomienie, zamiast odkryć to po miesiącu.</p>
-            <ul class="tags" aria-label="Narzędzia"><li>Make</li><li>n8n</li><li>Zapier</li><li>Google Workspace</li><li>Microsoft 365</li></ul>
-          </li>
-          <li class="service reveal">
-            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5 14 10l7.5 2-7.5 2-2 7.5-2-7.5-7.5-2L10 10z"/></svg>
-            <h3>AI w jednym, konkretnym zadaniu</h3>
-            <p>Zaczynam od jednego zadania — np. klasyfikacji zapytań, wyciągania danych z PDF-ów albo szkiców odpowiedzi do zatwierdzenia — i sprawdzam na Twoich przykładach, czy model radzi sobie wystarczająco dobrze. Jeśli nie, mówię to wprost i proponuję prostsze rozwiązanie.</p>
-            <ul class="tags" aria-label="Narzędzia"><li>API modeli językowych</li><li>asystent na stronę</li><li>dokumenty i PDF</li></ul>
-          </li>
-          <li class="service reveal">
-            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M2.5 8.5h19M6 6.3h.01M9 6.3h.01"/></svg>
-            <h3>Strony i landing page</h3>
-            <p>Lekkie strony bez stosu wtyczek, czytelne na telefonie. Formularz od razu trafia tam, gdzie trzeba — do arkusza, CRM albo na komunikator — zamiast ginąć w ogólnej skrzynce.</p>
-            <ul class="tags" aria-label="Zakres"><li>strony firmowe</li><li>landing page</li><li>formularze z automatyzacją</li></ul>
-          </li>
-          <li class="service reveal">
-            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v10H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>
-            <h3>Przegląd procesów i warsztaty</h3>
-            <p>Przechodzę z Tobą przez codzienną pracę i spisuję, co da się zautomatyzować, w kolejności: najpierw to, co daje najwięcej przy najmniejszym koszcie. Albo prowadzę warsztat dla zespołu: jak bezpiecznie używać narzędzi AI na Waszych przykładach.</p>
-            <ul class="tags" aria-label="Zakres"><li>lista priorytetów</li><li>warsztat dla zespołu</li></ul>
-          </li>
-        </ol>
+        <div class="row__body">
+          <dl class="services">
+            <div>
+              <dt>Automatyzacje między aplikacjami</dt>
+              <dd>Gdy te same dane są kopiowane z maila do arkusza, z arkusza do CRM i dalej do faktury. Każde połączenie ma obsługę błędów i powiadomienie, gdy coś nie przejdzie.<span class="services__tools">Make, n8n, Zapier, Google Workspace, Microsoft 365</span></dd>
+            </div>
+            <div>
+              <dt>Narzędzia AI w konkretnym zadaniu</dt>
+              <dd>Jedno, dobrze określone zadanie — klasyfikacja zapytań, odczyt danych z PDF, szkic odpowiedzi do zatwierdzenia. Sprawdzam na Twoich przykładach, czy model radzi sobie wystarczająco dobrze. Jeśli nie, proponuję prostsze rozwiązanie.</dd>
+            </div>
+            <div>
+              <dt>Strony i landing page</dt>
+              <dd>Lekkie, czytelne na telefonie, bez zbędnych wtyczek. Formularz od razu trafia tam, gdzie trzeba — do arkusza, CRM lub komunikatora.</dd>
+            </div>
+            <div>
+              <dt>Przegląd procesów i warsztaty</dt>
+              <dd>Lista rzeczy do automatyzacji uszeregowana według korzyści i kosztu. Albo warsztat dla zespołu o bezpiecznym korzystaniu z narzędzi AI, na Waszych przykładach.</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </section>
 
     <!-- PRZYKŁADY -->
-    <section class="section section--light" id="przyklady" aria-labelledby="przyklady-h">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span>02</span> Przykładowe automatyzacje</p>
-          <h2 id="przyklady-h">Jak to może wyglądać w praktyce</h2>
-          <p class="notice">
-            <strong>To są przykładowe scenariusze, nie opisy realizacji dla klientów.</strong>
-            Pokazują typ problemów, które rozwiązuję. Czas wdrożenia i efekt zależą od Twoich narzędzi i skali.
-          </p>
+    <section class="section" id="przyklady" aria-labelledby="przyklady-h">
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Przykłady</p>
+          <h2 id="przyklady-h">Jak to może wyglądać</h2>
         </header>
+        <div class="row__body">
+          <p class="note">Poniżej są przykładowe scenariusze, nie opisy realizacji dla klientów. Czas wdrożenia i efekt zależą od narzędzi i skali.</p>
 
-        <div class="examples">
-          <article class="example reveal">
-            <p class="example__tag">Przykład A</p>
+          <article class="example">
             <h3>Zapytania z formularza</h3>
             <dl class="example__ba">
-              <div><dt>Dziś</dt><dd>Zapytania wpadają na ogólną skrzynkę. Ktoś je czyta, przepisuje do arkusza i odpisuje — kiedy znajdzie czas.</dd></div>
-              <div><dt>Po zmianie</dt><dd>Formularz zapisuje kontakt w CRM, AI oznacza temat i pilność, a szkic odpowiedzi czeka na Twoje zatwierdzenie.</dd></div>
+              <dt>Dziś</dt><dd>Zapytania trafiają na ogólną skrzynkę. Ktoś je czyta, przepisuje do arkusza i odpisuje, gdy znajdzie czas.</dd>
+              <dt>Po zmianie</dt><dd>Formularz zapisuje kontakt w CRM, model językowy oznacza temat i pilność, a szkic odpowiedzi czeka na zatwierdzenie.</dd>
             </dl>
-            <p class="example__tools">formularz · Make lub n8n · model językowy · CRM</p>
           </article>
 
-          <article class="example reveal">
-            <p class="example__tag">Przykład B</p>
-            <h3>Faktury kosztowe z maila</h3>
+          <article class="example">
+            <h3>Faktury kosztowe z poczty</h3>
             <dl class="example__ba">
-              <div><dt>Dziś</dt><dd>PDF-y z różnych skrzynek są ręcznie zapisywane w folderze, a kwoty i terminy przepisywane do arkusza dla księgowości.</dd></div>
-              <div><dt>Po zmianie</dt><dd>Załączniki same trafiają do folderu, dane (kontrahent, kwota, termin) — do arkusza. Pozycje, których system nie jest pewien, są oznaczone do sprawdzenia.</dd></div>
+              <dt>Dziś</dt><dd>Pliki PDF z kilku skrzynek są ręcznie zapisywane w folderze, a kwoty i terminy przepisywane do arkusza.</dd>
+              <dt>Po zmianie</dt><dd>Załączniki trafiają do folderu, a kontrahent, kwota i termin — do arkusza. Niepewne odczyty są oznaczone do sprawdzenia.</dd>
             </dl>
-            <p class="example__tools">poczta · dysk w chmurze · odczyt dokumentów · arkusz</p>
           </article>
 
-          <article class="example reveal">
-            <p class="example__tag">Przykład C</p>
-            <h3>Cotygodniowy raport</h3>
+          <article class="example">
+            <h3>Cotygodniowe zestawienie</h3>
             <dl class="example__ba">
-              <div><dt>Dziś</dt><dd>W piątek ktoś zbiera liczby z trzech systemów i skleja je w jedną tabelę.</dd></div>
-              <div><dt>Po zmianie</dt><dd>W poniedziałek rano zestawienie samo przychodzi mailem albo na komunikator, z krótkim opisem zmian względem poprzedniego tygodnia.</dd></div>
+              <dt>Dziś</dt><dd>W piątek ktoś zbiera liczby z trzech systemów i składa je w jedną tabelę.</dd>
+              <dt>Po zmianie</dt><dd>W poniedziałek rano zestawienie przychodzi mailem, z krótkim opisem zmian wobec poprzedniego tygodnia.</dd>
             </dl>
-            <p class="example__tools">sklep / CRM · arkusz · harmonogram · e-mail</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PROCES -->
+    <!-- PRZEBIEG -->
     <section class="section" id="proces" aria-labelledby="proces-h">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span>03</span> Jak pracuję</p>
-          <h2 id="proces-h">Od pierwszego maila do działającego procesu</h2>
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Przebieg</p>
+          <h2 id="proces-h">Jak pracuję</h2>
         </header>
-
-        <ol class="timeline">
-          <li class="reveal">
-            <h3>Opisujesz problem</h3>
-            <p>Kilka zdań wystarczy. Dopytuję o szczegóły: jak często to robicie, kto to robi, w jakich narzędziach.</p>
-          </li>
-          <li class="reveal">
-            <h3>Dostajesz propozycję na piśmie</h3>
-            <p>Zakres, narzędzia, koszt wdrożenia i miesięczne koszty abonamentów. Bez zobowiązań.</p>
-          </li>
-          <li class="reveal">
-            <h3>Wdrażam i testuję</h3>
-            <p>Najpierw na danych testowych, potem na prawdziwych. Dostajesz krótką instrukcję obsługi.</p>
-          </li>
-          <li class="reveal">
-            <h3>Opieka po starcie</h3>
-            <p>Gdy zmieni się któreś z narzędzi, dostosowuję automatyzację. Zakres opieki ustalamy osobno.</p>
-          </li>
-        </ol>
+        <div class="row__body">
+          <ol class="steps">
+            <li><h3>Opis problemu</h3><p>Kilka zdań wystarczy. Dopytuję, jak często, kto i w jakich narzędziach.</p></li>
+            <li><h3>Propozycja na piśmie</h3><p>Zakres, narzędzia, koszt wdrożenia i miesięczne koszty abonamentów. Bez zobowiązań.</p></li>
+            <li><h3>Wdrożenie i testy</h3><p>Najpierw na danych testowych, potem na prawdziwych. Do tego krótka instrukcja.</p></li>
+            <li><h3>Opieka</h3><p>Gdy zmieni się któreś z narzędzi, dostosowuję automatyzację. Zakres opieki ustalamy osobno.</p></li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <!-- KOSZTY -->
-    <section class="section section--alt" id="koszty" aria-labelledby="koszty-h">
-      <div class="container pricing">
-        <header class="pricing__head reveal">
-          <p class="eyebrow"><span>04</span> Koszty</p>
+    <section class="section" id="koszty" aria-labelledby="koszty-h">
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Koszty</p>
           <h2 id="koszty-h">Orientacyjne widełki</h2>
-          <p>Dokładną kwotę podaję po rozmowie, na piśmie. Abonamenty narzędzi (np. Make, n8n w chmurze, API modelu) opłacasz bezpośrednio u dostawcy — wiesz, za co płacisz.</p>
         </header>
-
-        <table class="price-table reveal">
-          <caption>Kwoty netto, bez abonamentów narzędzi. Dane demonstracyjne (strona ćwiczeniowa).</caption>
-          <thead>
-            <tr><th scope="col">Zakres</th><th scope="col">Orientacyjnie (netto)</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Pojedyncza automatyzacja<small>np. formularz → arkusz → e-mail</small></th><td>1 200 – 2 500 zł</td></tr>
-            <tr><th scope="row">Automatyzacja z elementem AI<small>np. klasyfikacja zapytań, odczyt faktur</small></th><td>3 000 – 7 000 zł</td></tr>
-            <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td>2 500 – 6 000 zł</td></tr>
-            <tr><th scope="row">Przegląd procesów / warsztat<small>lista priorytetów lub szkolenie zespołu</small></th><td>od 1 500 zł / dzień</td></tr>
-          </tbody>
-        </table>
+        <div class="row__body">
+          <table class="price-table">
+            <caption>Kwoty netto, bez abonamentów narzędzi. Dane demonstracyjne.</caption>
+            <thead>
+              <tr><th scope="col">Zakres</th><th scope="col">Netto</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pojedyncza automatyzacja<small>np. formularz → arkusz → e-mail</small></th><td>1 200 – 2 500 zł</td></tr>
+              <tr><th scope="row">Automatyzacja z elementem AI<small>np. klasyfikacja zapytań, odczyt faktur</small></th><td>3 000 – 7 000 zł</td></tr>
+              <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td>2 500 – 6 000 zł</td></tr>
+              <tr><th scope="row">Przegląd procesów lub warsztat<small>lista priorytetów albo szkolenie zespołu</small></th><td>od 1 500 zł / dzień</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Dokładną kwotę podaję na piśmie po rozmowie. Abonamenty narzędzi (np. Make, n8n, API modelu) opłacasz bezpośrednio u dostawcy.</p>
+        </div>
       </div>
     </section>
 
     <!-- O MNIE -->
     <section class="section" id="o-mnie" aria-labelledby="o-mnie-h">
-      <div class="container about">
-        <figure class="about__photo reveal">
-          <img src="img/avatar-marta.svg" width="400" height="500" alt="Ilustracja przedstawiająca Martę Wierzbicką — kobietę w okularach, z ciemnymi włosami do ramion (postać fikcyjna)" loading="lazy">
-          <figcaption>Ilustracja — postać fikcyjna</figcaption>
-        </figure>
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">O mnie</p>
+          <figure class="portrait">
+            <img src="img/avatar-karol.svg" width="400" height="500" alt="Ilustracja przedstawiająca Karola Pucybuta — mężczyznę z siwiejącymi, krótko przyciętymi włosami i brodą, w marynarce (postać fikcyjna)" loading="lazy">
+            <figcaption>Ilustracja, postać fikcyjna</figcaption>
+          </figure>
+        </header>
+        <div class="row__body">
+          <h2 id="o-mnie-h">Karol Pucybut</h2>
+          <p class="lead">Pracownię prowadzę jednoosobowo. Rozmawiasz z osobą, która potem buduje i utrzymuje Twoją automatyzację.</p>
+          <p>Przez osiem lat pracowałem w dziale operacyjnym firmy dystrybucyjnej, najpierw przy zamówieniach, potem przy raportowaniu. Pierwszą automatyzację zbudowałem dla siebie, żeby nie przepisywać co tydzień tych samych liczb. Od 2023 roku robię to dla małych firm: biur rachunkowych, sklepów internetowych i gabinetów usługowych.</p>
 
-        <div class="about__text reveal">
-          <p class="eyebrow"><span>05</span> Kto za tym stoi</p>
-          <h2 id="o-mnie-h">Marta Wierzbicka</h2>
-          <p class="lead">Iskrę AI prowadzę jednoosobowo. Rozmawiasz z osobą, która potem buduje i utrzymuje Twoją automatyzację — bez pośredników i przekazywania sprawy dalej.</p>
-          <p class="about__bio">Przez osiem lat pracowałam w dziale operacyjnym firmy dystrybucyjnej — najpierw przy zamówieniach, potem przy raportowaniu. Pierwszą automatyzację zbudowałam dla siebie, żeby nie przepisywać co tydzień tych samych liczb. Od 2023 roku robię to dla małych firm: biur rachunkowych, sklepów internetowych i gabinetów usługowych.</p>
-
-          <h3 class="about__sub">Projekty demonstracyjne</h3>
-          <p class="about__hint">Fikcyjne projekty przygotowane na potrzeby tej strony ćwiczeniowej — bez prawdziwych klientów i opinii.</p>
-          <ul class="projects">
-            <li>
-              <h4>Biuro rachunkowe: faktury z maila do arkusza</h4>
-              <p>Załączniki PDF z dedykowanej skrzynki trafiają do folderu klienta, a n8n z modułem odczytu dokumentów wpisuje kontrahenta, kwotę i termin płatności do arkusza. Niepewne odczyty są oznaczane do ręcznego sprawdzenia.</p>
-            </li>
-            <li>
-              <h4>Sklep z rękodziełem: sortowanie zapytań</h4>
-              <p>Wiadomości z formularza i maila są klasyfikowane przez model językowy (zamówienie nietypowe, reklamacja, pytanie o wysyłkę). Do każdej powstaje szkic odpowiedzi, który właścicielka zatwierdza jednym kliknięciem.</p>
-            </li>
-            <li>
-              <h4>Gabinet fizjoterapii: strona z zapisami</h4>
-              <p>Lekka strona z formularzem zgłoszenia na wizytę. Zgłoszenie trafia do kalendarza i arkusza, a pacjent dostaje mail z potwierdzeniem i przypomnienie dzień przed terminem.</p>
-            </li>
-          </ul>
-
-          <p class="about__links"><a class="link-arrow" href="https://example.com/portfolio" rel="noopener">Portfolio (przykładowy adres example.com)</a></p>
+          <h3 class="subhead">Projekty demonstracyjne</h3>
+          <p class="muted">Fikcyjne projekty przygotowane na potrzeby tej strony — bez prawdziwych klientów i opinii.</p>
+          <dl class="projects">
+            <dt>Biuro rachunkowe: faktury z poczty do arkusza</dt>
+            <dd>Załączniki z wydzielonej skrzynki trafiają do folderu klienta, a n8n z modułem odczytu dokumentów wpisuje kontrahenta, kwotę i termin do arkusza. Niepewne odczyty są oznaczane do sprawdzenia.</dd>
+            <dt>Sklep z rękodziełem: sortowanie zapytań</dt>
+            <dd>Wiadomości są klasyfikowane przez model językowy — zamówienie nietypowe, reklamacja, pytanie o wysyłkę. Do każdej powstaje szkic odpowiedzi, który właścicielka zatwierdza.</dd>
+            <dt>Gabinet fizjoterapii: strona z zapisami</dt>
+            <dd>Zgłoszenie z formularza trafia do kalendarza i arkusza, a pacjent dostaje potwierdzenie i przypomnienie dzień przed wizytą.</dd>
+          </dl>
+          <p><a class="link" href="https://example.com/portfolio" rel="noopener">Portfolio (przykładowy adres example.com)</a></p>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section section--alt" id="faq" aria-labelledby="faq-h">
-      <div class="container faq-wrap">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span>06</span> FAQ</p>
-          <h2 id="faq-h">Pytania, które słyszę najczęściej</h2>
+    <!-- PYTANIA -->
+    <section class="section" id="faq" aria-labelledby="faq-h">
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Pytania</p>
+          <h2 id="faq-h">Najczęstsze pytania</h2>
         </header>
-
-        <div class="faq">
-          <details class="reveal">
+        <div class="row__body faq">
+          <details>
             <summary>Czy muszę znać się na technologii?</summary>
-            <p>Nie. Potrzebuję od Ciebie opisu, jak dziś wygląda praca, i dostępu do używanych narzędzi. Po wdrożeniu dostajesz instrukcję — tak krótką, jak się da.</p>
+            <p>Nie. Potrzebuję opisu, jak dziś wygląda praca, i dostępu do używanych narzędzi. Po wdrożeniu dostajesz krótką instrukcję.</p>
           </details>
-          <details class="reveal">
+          <details>
             <summary>Ile to kosztuje?</summary>
-            <p>Zależy od liczby kroków i systemów, które trzeba połączyć. Orientacyjne widełki są w sekcji „Koszty”, a konkretną kwotę podaję w propozycji na piśmie, zanim cokolwiek zaczniemy.</p>
+            <p>Zależy od liczby kroków i systemów do połączenia. Orientacyjne widełki są wyżej; konkretną kwotę podaję na piśmie, zanim cokolwiek zaczniemy.</p>
           </details>
-          <details class="reveal">
+          <details>
             <summary>Ile trwa wdrożenie?</summary>
-            <p>Termin podaję w propozycji, bo zależy od zakresu i od tego, jak szybko dostanę dostępy. Połączenie dwóch aplikacji to zwykle mniej pracy niż projekt z AI i kilkoma systemami.</p>
+            <p>Termin podaję w propozycji. Zależy od zakresu i od tego, jak szybko dostanę dostępy. Połączenie dwóch aplikacji to zwykle mniej pracy niż projekt z AI i kilkoma systemami.</p>
           </details>
-          <details class="reveal">
+          <details>
             <summary>Co z danymi i RODO?</summary>
-            <p>Przed startem ustalamy, jakie dane przechodzą przez automatyzację i u jakich dostawców są przetwarzane. Tam, gdzie to wymagane, zawieramy umowę powierzenia przetwarzania danych. Dane osobowe trafiają do modelu AI tylko wtedy, gdy jest to potrzebne i uzgodnione.</p>
+            <p>Przed startem ustalamy, jakie dane przechodzą przez automatyzację i u jakich dostawców są przetwarzane. Tam, gdzie to wymagane, zawieramy umowę powierzenia. Dane osobowe trafiają do modelu AI tylko wtedy, gdy jest to potrzebne i uzgodnione.</p>
           </details>
-          <details class="reveal">
+          <details>
             <summary>Co, jeśli automatyzacja przestanie działać?</summary>
-            <p>Każda automatyzacja ma powiadomienie o błędzie, więc problem widać od razu. W ramach opieki poprawiam to w uzgodnionym czasie; poza nią wyceniam poprawkę przed rozpoczęciem pracy.</p>
+            <p>Każda automatyzacja ma powiadomienie o błędzie. W ramach opieki poprawiam ją w uzgodnionym czasie; poza nią wyceniam poprawkę przed rozpoczęciem pracy.</p>
           </details>
         </div>
       </div>
     </section>
 
     <!-- KONTAKT -->
-    <section class="section section--contact" id="kontakt" aria-labelledby="kontakt-h">
-      <div class="container contact">
-        <div class="contact__text reveal">
-          <p class="eyebrow"><span>07</span> Kontakt</p>
-          <h2 id="kontakt-h">Opisz jedną rzecz, która zabiera Ci czas</h2>
-          <p>Wystarczy kilka zdań: czym zajmuje się firma, co robicie ręcznie i jak często. Każdą wiadomość czytam i odpisuję osobiście — z pytaniami albo propozycją krótkiej rozmowy online.</p>
-          <ul class="contact__info">
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              <a data-contact-email href="#kontakt">adres e-mail pojawi się po załadowaniu strony</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              Polska · pracuję zdalnie
-            </li>
-          </ul>
+    <section class="section" id="kontakt" aria-labelledby="kontakt-h">
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Kontakt</p>
+          <h2 id="kontakt-h">Opisz jedną rzecz, która zabiera czas</h2>
+        </header>
+        <div class="row__body">
+          <p>Wystarczy kilka zdań: czym zajmuje się firma, co robicie ręcznie i jak często. Odpowiadam osobiście — z pytaniami albo propozycją krótkiej rozmowy online.</p>
+          <p class="contact__info">
+            <a data-contact-email href="#kontakt">adres e-mail pojawi się po załadowaniu strony</a><br>
+            Polska, praca zdalna
+          </p>
+
+          <!--
+            Formularz nie wysyła danych na serwer (GitHub Pages to hosting statyczny).
+            Po kliknięciu otwiera program pocztowy z gotową wiadomością (mailto).
+            Prawdziwa wysyłka: ustaw FORM_ENDPOINT w script.js na adres Formspree
+            (formspree.io/f/…), webhooka Make (Webhooks → Custom webhook) lub węzła Webhook w n8n,
+            zmień tekst przycisku i dopisz dostawcę do polityki prywatności.
+          -->
+          <form class="form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="f-name">Imię</label>
+              <input id="f-name" type="text" name="name" required autocomplete="given-name" aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">E-mail</label>
+              <input id="f-email" type="email" name="email" required autocomplete="email" inputmode="email" aria-describedby="f-email-err">
+              <p class="field__error" id="f-email-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-topic">Temat</label>
+              <select id="f-topic" name="topic">
+                <option>Automatyzacja procesu</option>
+                <option>Narzędzie AI w konkretnym zadaniu</option>
+                <option>Strona internetowa</option>
+                <option>Przegląd procesów lub warsztat</option>
+                <option>Jeszcze nie wiem</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-message">Co robicie ręcznie i jak często?</label>
+              <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-hint f-message-err"></textarea>
+              <p class="field__hint" id="f-message-hint">Np. „Codziennie ok. 20 zapytań z formularza przepisujemy do arkusza i odpisujemy ręcznie.”</p>
+              <p class="field__error" id="f-message-err"></p>
+            </div>
+            <div class="field field--check">
+              <input id="f-consent" type="checkbox" name="consent" required aria-describedby="f-consent-err">
+              <label for="f-consent">Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na wiadomość. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</label>
+              <p class="field__error" id="f-consent-err"></p>
+            </div>
+
+            <button type="submit" class="btn">Przygotuj wiadomość w programie pocztowym</button>
+            <p class="form__note">Otworzy się Twój program pocztowy z gotowym tekstem. Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij” w poczcie.</p>
+            <noscript><p class="form__note">Formularz wymaga włączonego JavaScriptu.</p></noscript>
+
+            <div class="form__status" role="status" aria-live="polite"></div>
+            <div class="form__fallback" hidden>
+              <p>Jeśli program pocztowy się nie otworzył, skopiuj wiadomość lub napisz na <a data-contact-email href="#kontakt">adres kontaktowy</a>.</p>
+              <button type="button" class="btn btn--quiet" id="copy-message">Kopiuj wiadomość</button>
+              <label class="visually-hidden" for="message-preview">Treść wiadomości do skopiowania</label>
+              <textarea id="message-preview" class="form__preview" rows="6" readonly hidden></textarea>
+            </div>
+          </form>
         </div>
+      </div>
+    </section>
 
-        <!--
-          Formularz NIE wysyła danych na serwer (GitHub Pages to hosting statyczny).
-          Po kliknięciu otwiera program pocztowy z gotową wiadomością (mailto).
-
-          Jak podpiąć prawdziwą wysyłkę (wtedy zmień też tekst przycisku i opis poniżej):
-          - Formspree: załóż formularz na formspree.io, ustaw w script.js FORM_ENDPOINT = 'https://formspree.io/f/XXXX'.
-          - Make: scenariusz z modułem „Webhooks → Custom webhook”, skopiuj URL do FORM_ENDPOINT.
-          - n8n: węzeł „Webhook” (metoda POST), adres produkcyjny wpisz do FORM_ENDPOINT.
-          Pamiętaj, żeby dopisać wybranego dostawcę do polityki prywatności.
-        -->
-        <form class="form reveal" id="contact-form" novalidate>
-          <div class="field">
-            <label for="f-name">Imię</label>
-            <input id="f-name" type="text" name="name" required autocomplete="given-name" aria-describedby="f-name-err">
-            <p class="field__error" id="f-name-err"></p>
-          </div>
-          <div class="field">
-            <label for="f-email">E-mail</label>
-            <input id="f-email" type="email" name="email" required autocomplete="email" inputmode="email" aria-describedby="f-email-err">
-            <p class="field__error" id="f-email-err"></p>
-          </div>
-          <div class="field">
-            <label for="f-topic">Temat</label>
-            <select id="f-topic" name="topic">
-              <option>Automatyzacja procesu</option>
-              <option>AI w konkretnym zadaniu</option>
-              <option>Strona internetowa</option>
-              <option>Przegląd procesów / warsztat</option>
-              <option>Jeszcze nie wiem</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f-message">Co robicie ręcznie i jak często?</label>
-            <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-hint f-message-err"></textarea>
-            <p class="field__hint" id="f-message-hint">Np. „Codziennie ok. 20 zapytań z formularza przepisujemy do arkusza i odpisujemy ręcznie”.</p>
-            <p class="field__error" id="f-message-err"></p>
-          </div>
-          <div class="field field--check">
-            <input id="f-consent" type="checkbox" name="consent" required aria-describedby="f-consent-err">
-            <label for="f-consent">Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na wiadomość. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</label>
-            <p class="field__error" id="f-consent-err"></p>
-          </div>
-
-          <button type="submit" class="btn btn--full">Przygotuj wiadomość w programie pocztowym</button>
-          <p class="form__note">Kliknięcie otworzy Twój program pocztowy z gotowym tekstem. Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij” w poczcie.</p>
-          <noscript><p class="form__note">Formularz wymaga włączonego JavaScriptu.</p></noscript>
-
-          <div class="form__status" role="status" aria-live="polite"></div>
-          <div class="form__fallback" hidden>
-            <p>Jeśli program pocztowy się nie otworzył, skopiuj wiadomość lub napisz na <a data-contact-email href="#kontakt">adres kontaktowy</a>.</p>
-            <button type="button" class="btn btn--ghost" id="copy-message">Kopiuj wiadomość</button>
-            <label class="visually-hidden" for="message-preview">Treść wiadomości do skopiowania</label>
-            <textarea id="message-preview" class="form__preview" rows="6" readonly hidden></textarea>
-          </div>
-        </form>
+    <!--
+      MIEJSCE NA MINIGRĘ (gra zostanie wybrana później).
+      Jak podpiąć: dodaj plik game.js (czysty JS, bez bibliotek) dołączony przez
+      <script src="game.js" defer></script> przed </body>; skrypt powinien znaleźć
+      #game-slot, wyczyścić jego zawartość i zbudować w nim planszę. Bez JS zostaje
+      obecny komunikat. Pamiętaj o obsłudze klawiatury, aria-live dla wyniku
+      i przycisku „Zagraj jeszcze raz”.
+    -->
+    <section class="section game-section" id="gra" aria-labelledby="gra-h">
+      <div class="container row">
+        <header class="row__label">
+          <p class="eyebrow">Na koniec</p>
+          <h2 id="gra-h">Jesteś na końcu strony. Czekasz na decyzję szefa albo wspólnika?</h2>
+        </header>
+        <div class="row__body">
+          <p>Wkrótce pojawi się tu krótka gra na czas oczekiwania.</p>
+          <div id="game-slot" class="game-slot">Miejsce na grę — w przygotowaniu.</div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© <span id="year">2026</span> Iskra AI · Marta Wierzbicka · NIP 000-000-00-00</p>
-      <p class="footer__demo"><strong>Strona ćwiczeniowa — wszystkie dane są fikcyjne.</strong> Osoba, adres e-mail, NIP, ceny i projekty zostały wymyślone na potrzeby ćwiczenia.</p>
+      <p>© <span id="year">2026</span> Pracownia Procesów · Karol Pucybut · NIP 000-000-00-00</p>
       <nav aria-label="Stopka">
         <a href="polityka-prywatnosci.html">Polityka prywatności</a>
         <a href="#top">Do góry</a>
       </nav>
+      <p class="footer__demo">Strona ćwiczeniowa — wszystkie dane są fikcyjne. Osoba, adres e-mail, NIP, ceny i projekty zostały wymyślone na potrzeby ćwiczenia.</p>
     </div>
   </footer>
 
