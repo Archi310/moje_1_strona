@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iskra AI — automatyzacje, wdrożenia AI i strony internetowe</title>
+  <meta name="description" content="Automatyzujemy powtarzalną pracę, wdrażamy narzędzia AI i budujemy szybkie strony internetowe dla małych i średnich firm.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- NAWIGACJA -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Iskra AI — strona główna">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M13.5 2 5 14h6l-1.5 8L19 9.5h-6z"/></svg>
+        </span>
+        Iskra<span class="logo__ai">AI</span>
+      </a>
+
+      <button class="nav__toggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__menu" id="menu">
+        <a href="#uslugi">Usługi</a>
+        <a href="#proces">Jak działamy</a>
+        <a href="#korzysci">Korzyści</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontakt" class="btn btn--small">Bezpłatna konsultacja</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="badge"><span class="badge__dot"></span> Automatyzacje · AI · Strony WWW</p>
+          <h1>Twoja firma pracuje&nbsp;mądrzej, <span class="gradient-text">a nie ciężej.</span></h1>
+          <p class="lead">
+            Automatyzujemy powtarzalne zadania, wdrażamy sprawdzone narzędzia AI
+            i budujemy szybkie strony, które zamieniają odwiedzających w klientów.
+            Ty zajmujesz się biznesem — resztę robią systemy.
+          </p>
+          <div class="hero__cta">
+            <a href="#kontakt" class="btn">Umów bezpłatną konsultację</a>
+            <a href="#uslugi" class="btn btn--ghost">Zobacz, co robimy</a>
+          </div>
+          <ul class="hero__points">
+            <li>Bez zbędnego żargonu</li>
+            <li>Wdrożenie krok po kroku</li>
+            <li>Wsparcie po starcie</li>
+          </ul>
+        </div>
+
+        <!-- Wizualizacja automatyzacji -->
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="flow">
+            <div class="flow__card">
+              <span class="flow__icon">📩</span>
+              <div><strong>Nowe zapytanie</strong><small>formularz na stronie</small></div>
+            </div>
+            <div class="flow__line"></div>
+            <div class="flow__card flow__card--ai">
+              <span class="flow__icon">🤖</span>
+              <div><strong>AI analizuje</strong><small>kategoria, priorytet, odpowiedź</small></div>
+            </div>
+            <div class="flow__line"></div>
+            <div class="flow__split">
+              <div class="flow__card flow__card--sm">
+                <span class="flow__icon">📊</span>
+                <div><strong>CRM</strong><small>dodano kontakt</small></div>
+              </div>
+              <div class="flow__card flow__card--sm">
+                <span class="flow__icon">✉️</span>
+                <div><strong>E-mail</strong><small>wysłano ofertę</small></div>
+              </div>
+            </div>
+            <div class="flow__done">✓ Gotowe w 30 sekund — bez Twojego udziału</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USŁUGI -->
+    <section class="section" id="uslugi">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Usługi</p>
+          <h2>Wszystko, czego potrzebujesz, żeby firma działała szybciej</h2>
+          <p>Zaczynamy od rozmowy o Twoich procesach, a nie od sprzedawania narzędzi.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card reveal">
+            <div class="card__icon">⚙️</div>
+            <h3>Automatyzacja procesów</h3>
+            <p>Łączymy Twoje aplikacje (e-mail, CRM, arkusze, faktury) tak, żeby dane przepływały same — bez kopiowania i przepisywania.</p>
+            <ul class="card__list">
+              <li>Make, Zapier, n8n</li>
+              <li>Obsługa zapytań i zamówień</li>
+              <li>Raporty generowane automatycznie</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">🧠</div>
+            <h3>Wdrożenia AI</h3>
+            <p>Dobieramy i konfigurujemy narzędzia AI do realnych zadań w Twojej firmie — tak, żeby faktycznie oszczędzały czas.</p>
+            <ul class="card__list">
+              <li>Chatboty i asystenci na stronę</li>
+              <li>AI do treści, ofert i maili</li>
+              <li>Analiza dokumentów i danych</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">💻</div>
+            <h3>Strony internetowe</h3>
+            <p>Nowoczesne, szybkie i responsywne strony oraz landing page, które dobrze wyglądają na telefonie i sprzedają.</p>
+            <ul class="card__list">
+              <li>Strony firmowe i wizytówki</li>
+              <li>Landing page pod kampanie</li>
+              <li>Formularze podpięte pod automatyzacje</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">🎓</div>
+            <h3>Szkolenia i konsultacje</h3>
+            <p>Pokazujemy Tobie i Twojemu zespołowi, jak na co dzień korzystać z AI i nowinek technologicznych — praktycznie, na Waszych przykładach.</p>
+            <ul class="card__list">
+              <li>Warsztaty dla zespołów</li>
+              <li>Audyt procesów</li>
+              <li>Plan wdrożenia AI</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCES -->
+    <section class="section section--alt" id="proces">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Jak działamy</p>
+          <h2>Od pomysłu do działającego systemu w 4 krokach</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Rozmowa</h3>
+            <p>Bezpłatna konsultacja: poznajemy Twoją firmę i szukamy zadań, które zjadają najwięcej czasu.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Plan</h3>
+            <p>Przygotowujemy konkretny plan: co automatyzujemy, jakimi narzędziami, ile to kosztuje i ile zaoszczędzisz.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Wdrożenie</h3>
+            <p>Budujemy i testujemy rozwiązanie na Twoich danych. Na każdym etapie widzisz postępy.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Wsparcie</h3>
+            <p>Szkolimy zespół, monitorujemy działanie i rozwijamy system razem z Twoją firmą.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- KORZYŚCI -->
+    <section class="section" id="korzysci">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Korzyści</p>
+          <h2>Co zyskujesz dzięki automatyzacji i AI?</h2>
+          <p class="muted">
+            Większość firm traci kilka godzin tygodniowo na czynności, które da się zautomatyzować:
+            przepisywanie danych, odpowiadanie na te same pytania, ręczne raporty.
+            Odzyskaj ten czas.
+          </p>
+          <a href="#kontakt" class="btn">Sprawdź, co da się zautomatyzować</a>
+        </div>
+
+        <div class="benefits">
+          <div class="benefit reveal">
+            <span class="benefit__icon">⏱️</span>
+            <div><h3>Więcej czasu</h3><p>Rutynowe zadania wykonują się same, 24/7.</p></div>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit__icon">🎯</span>
+            <div><h3>Mniej błędów</h3><p>Systemy nie mylą cyfr i nie zapominają o mailach.</p></div>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit__icon">⚡</span>
+            <div><h3>Szybsza obsługa klienta</h3><p>Odpowiedź w minuty zamiast w dni.</p></div>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit__icon">📈</span>
+            <div><h3>Łatwiejszy rozwój</h3><p>Obsłużysz więcej klientów bez zatrudniania kolejnych osób do papierologii.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Najczęściej zadawane pytania</h2>
+        </div>
+
+        <div class="faq">
+          <details class="reveal">
+            <summary>Czy muszę znać się na technologii?</summary>
+            <p>Nie. Tłumaczymy wszystko prostym językiem, a gotowe rozwiązanie obsługujesz tak samo jak dotąd — tylko z mniejszą ilością pracy.</p>
+          </details>
+          <details class="reveal">
+            <summary>Ile kosztuje automatyzacja?</summary>
+            <p>To zależy od zakresu. Po bezpłatnej konsultacji dostajesz konkretną wycenę i szacunek, ile czasu (i pieniędzy) zaoszczędzisz.</p>
+          </details>
+          <details class="reveal">
+            <summary>Ile trwa wdrożenie?</summary>
+            <p>Proste automatyzacje uruchamiamy zwykle w kilka dni, strony internetowe w 1–3 tygodnie. Większe projekty dzielimy na etapy.</p>
+          </details>
+          <details class="reveal">
+            <summary>Czy moje dane są bezpieczne?</summary>
+            <p>Tak. Korzystamy ze sprawdzonych narzędzi, dbamy o zgodność z RODO i zawsze ustalamy, jakie dane i gdzie są przetwarzane.</p>
+          </details>
+          <details class="reveal">
+            <summary>Co jeśli coś przestanie działać?</summary>
+            <p>Po wdrożeniu zapewniamy wsparcie i monitoring. Jeśli coś się zmieni (np. aplikacja, z której korzystasz), dostosujemy automatyzację.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section" id="kontakt">
+      <div class="container">
+        <div class="contact reveal">
+          <div class="contact__text">
+            <p class="eyebrow">Kontakt</p>
+            <h2>Porozmawiajmy o Twojej firmie</h2>
+            <p>Napisz, czym się zajmujesz i co zabiera Ci najwięcej czasu. Odezwiemy się w ciągu 24 godzin z propozycją bezpłatnej konsultacji.</p>
+            <ul class="contact__info">
+              <li>✉️ <a href="mailto:kontakt@iskra-ai.pl">kontakt@iskra-ai.pl</a></li>
+              <li>📞 <a href="tel:+48000000000">+48 000 000 000</a></li>
+              <li>📍 Polska · pracujemy zdalnie</li>
+            </ul>
+          </div>
+
+          <form class="form" id="contact-form" novalidate>
+            <label>
+              Imię
+              <input type="text" name="name" required autocomplete="name" placeholder="Jan">
+            </label>
+            <label>
+              E-mail
+              <input type="email" name="email" required autocomplete="email" placeholder="jan@firma.pl">
+            </label>
+            <label>
+              Czym mogę pomóc?
+              <select name="topic">
+                <option>Automatyzacja procesów</option>
+                <option>Wdrożenie AI</option>
+                <option>Strona internetowa</option>
+                <option>Szkolenie / konsultacja</option>
+                <option>Jeszcze nie wiem</option>
+              </select>
+            </label>
+            <label>
+              Wiadomość
+              <textarea name="message" rows="4" required placeholder="Opisz krótko swoją firmę i wyzwanie…"></textarea>
+            </label>
+            <button type="submit" class="btn btn--full">Wyślij wiadomość</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--small">
+        <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2 5 14h6l-1.5 8L19 9.5h-6z"/></svg></span>
+        Iskra<span class="logo__ai">AI</span>
+      </a>
+      <p>© <span id="year"></span> Iskra AI. Automatyzacje, AI i strony internetowe.</p>
+      <a href="#top" class="footer__top">Do góry ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
