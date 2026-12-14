@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://archi310.github.io/moje_1_strona/sitemap.xml

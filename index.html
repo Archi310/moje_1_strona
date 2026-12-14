@@ -3,305 +3,418 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Iskra AI — automatyzacje, wdrożenia AI i strony internetowe</title>
-  <meta name="description" content="Automatyzujemy powtarzalną pracę, wdrażamy narzędzia AI i budujemy szybkie strony internetowe dla małych i średnich firm.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Iskra AI — automatyzacje i AI dla małych firm</title>
+  <meta name="description" content="Łączę aplikacje, których już używasz — pocztę, arkusze, CRM — żeby dane nie wymagały ręcznego przepisywania. Tam, gdzie to ma sens, dokładam AI. Robię też strony podpięte pod te procesy.">
+  <link rel="canonical" href="https://archi310.github.io/moje_1_strona/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#15110e">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Iskra AI">
+  <meta property="og:title" content="Iskra AI — automatyzacje i AI dla małych firm">
+  <meta property="og:description" content="Łączę aplikacje, których już używasz, żeby dane nie wymagały ręcznego przepisywania. AI tam, gdzie to ma sens.">
+  <meta property="og:url" content="https://archi310.github.io/moje_1_strona/">
+  <meta property="og:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Iskra AI — automatyzacje i AI dla małych firm">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Iskra AI — automatyzacje i AI dla małych firm">
+  <meta name="twitter:description" content="Łączę aplikacje, których już używasz, żeby dane nie wymagały ręcznego przepisywania. AI tam, gdzie to ma sens.">
+  <meta name="twitter:image" content="https://archi310.github.io/moje_1_strona/og-image.png">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='white'/%3E%3C/svg%3E">
+
+  <!--
+    JSON-LD: dane strukturalne. Pola w nawiasach [DO UZUPEŁNIENIA] podmień na prawdziwe
+    dane albo usuń całą linię. Nie wpisuj danych, których nie masz (adres, telefon, oceny).
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Iskra AI",
+    "url": "https://archi310.github.io/moje_1_strona/",
+    "image": "https://archi310.github.io/moje_1_strona/og-image.png",
+    "logo": "https://archi310.github.io/moje_1_strona/apple-touch-icon.png",
+    "description": "Automatyzacje procesów, wdrożenia narzędzi AI i strony internetowe dla małych firm.",
+    "areaServed": { "@type": "Country", "name": "Polska" },
+    "knowsAbout": ["automatyzacja procesów", "Make", "n8n", "Zapier", "sztuczna inteligencja", "strony internetowe"],
+    "email": "[DO UZUPEŁNIENIA: adres e-mail]",
+    "founder": { "@type": "Person", "name": "[DO UZUPEŁNIENIA: imię i nazwisko]" }
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
 
-  <!-- NAWIGACJA -->
   <header class="nav" id="top">
     <div class="container nav__inner">
-      <a href="#top" class="logo" aria-label="Iskra AI — strona główna">
-        <span class="logo__mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M13.5 2 5 14h6l-1.5 8L19 9.5h-6z"/></svg>
-        </span>
-        Iskra<span class="logo__ai">AI</span>
+      <a href="#top" class="logo" aria-label="Iskra AI — początek strony">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="7" fill="currentColor"/>
+          <path d="M18.5 5 9 18h6.2L13.5 27 23 13.8h-6.2z" fill="#15110e"/>
+        </svg>
+        <span>Iskra<span class="logo__ai">AI</span></span>
       </a>
 
-      <button class="nav__toggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu">
+      <button class="nav__toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu">
         <span></span><span></span><span></span>
       </button>
 
-      <nav class="nav__menu" id="menu">
-        <a href="#uslugi">Usługi</a>
-        <a href="#proces">Jak działamy</a>
-        <a href="#korzysci">Korzyści</a>
+      <nav class="nav__menu" id="menu" aria-label="Główna nawigacja">
+        <a href="#uslugi">Co robię</a>
+        <a href="#przyklady">Przykłady</a>
+        <a href="#proces">Jak pracuję</a>
+        <a href="#koszty">Koszty</a>
+        <a href="#o-mnie">O mnie</a>
         <a href="#faq">FAQ</a>
-        <a href="#kontakt" class="btn btn--small">Bezpłatna konsultacja</a>
+        <a href="#kontakt" class="nav__contact">Kontakt</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="tresc" tabindex="-1">
     <!-- HERO -->
     <section class="hero">
-      <div class="hero__glow" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__text reveal">
-          <p class="badge"><span class="badge__dot"></span> Automatyzacje · AI · Strony WWW</p>
-          <h1>Twoja firma pracuje&nbsp;mądrzej, <span class="gradient-text">a nie ciężej.</span></h1>
+          <p class="kicker">Automatyzacje · AI · strony WWW</p>
+          <h1>Mniej przepisywania. <span class="accent">Więcej pracy, za&nbsp;którą ktoś płaci.</span></h1>
           <p class="lead">
-            Automatyzujemy powtarzalne zadania, wdrażamy sprawdzone narzędzia AI
-            i budujemy szybkie strony, które zamieniają odwiedzających w klientów.
-            Ty zajmujesz się biznesem — resztę robią systemy.
+            Łączę aplikacje, których już używasz — pocztę, arkusze, CRM, system do faktur — tak,
+            żeby dane przechodziły między nimi bez ręcznego kopiowania. Tam, gdzie to ma sens,
+            dokładam AI: do sortowania zapytań, wyciągania danych z dokumentów, szkiców odpowiedzi.
           </p>
           <div class="hero__cta">
-            <a href="#kontakt" class="btn">Umów bezpłatną konsultację</a>
-            <a href="#uslugi" class="btn btn--ghost">Zobacz, co robimy</a>
+            <a href="#kontakt" class="btn">
+              Opisz swój proces — odpiszę mailem
+              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#przyklady" class="link-arrow">albo zobacz przykładowe scenariusze</a>
           </div>
-          <ul class="hero__points">
-            <li>Bez zbędnego żargonu</li>
-            <li>Wdrożenie krok po kroku</li>
-            <li>Wsparcie po starcie</li>
-          </ul>
+          <p class="hero__note">Najpierw rozmowa i propozycja na piśmie. Decyzję podejmujesz, kiedy znasz zakres i koszt.</p>
         </div>
 
-        <!-- Wizualizacja automatyzacji -->
-        <div class="hero__visual reveal" aria-hidden="true">
-          <div class="flow">
-            <div class="flow__card">
-              <span class="flow__icon">📩</span>
-              <div><strong>Nowe zapytanie</strong><small>formularz na stronie</small></div>
+        <figure class="hero__visual reveal">
+          <div class="flow" role="img" aria-label="Schemat przykładowej automatyzacji: zapytanie z formularza na stronie trafia do automatyzacji, model AI nadaje mu kategorię i pilność, kontakt zapisuje się w CRM, a szkic odpowiedzi czeka na Twoje zatwierdzenie.">
+            <div class="flow__step">
+              <span class="flow__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <span class="flow__label"><strong>Nowe zapytanie</strong><small>formularz na stronie</small></span>
             </div>
-            <div class="flow__line"></div>
-            <div class="flow__card flow__card--ai">
-              <span class="flow__icon">🤖</span>
-              <div><strong>AI analizuje</strong><small>kategoria, priorytet, odpowiedź</small></div>
+            <div class="flow__step flow__step--ai">
+              <span class="flow__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>
+              </span>
+              <span class="flow__label"><strong>AI nadaje kategorię</strong><small>temat, pilność, język</small></span>
             </div>
-            <div class="flow__line"></div>
-            <div class="flow__split">
-              <div class="flow__card flow__card--sm">
-                <span class="flow__icon">📊</span>
-                <div><strong>CRM</strong><small>dodano kontakt</small></div>
-              </div>
-              <div class="flow__card flow__card--sm">
-                <span class="flow__icon">✉️</span>
-                <div><strong>E-mail</strong><small>wysłano ofertę</small></div>
-              </div>
+            <div class="flow__step">
+              <span class="flow__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+              </span>
+              <span class="flow__label"><strong>Wpis w CRM</strong><small>kontakt + historia</small></span>
             </div>
-            <div class="flow__done">✓ Gotowe w 30 sekund — bez Twojego udziału</div>
+            <div class="flow__step flow__step--you">
+              <span class="flow__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="flow__label"><strong>Szkic odpowiedzi</strong><small>czeka na Twoje „wyślij”</small></span>
+            </div>
           </div>
-        </div>
+          <figcaption>Schemat ilustracyjny. Rzeczywisty przebieg zależy od Twoich narzędzi.</figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- USŁUGI -->
-    <section class="section" id="uslugi">
+    <section class="section" id="uslugi" aria-labelledby="uslugi-h">
       <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow">Usługi</p>
-          <h2>Wszystko, czego potrzebujesz, żeby firma działała szybciej</h2>
-          <p>Zaczynamy od rozmowy o Twoich procesach, a nie od sprzedawania narzędzi.</p>
-        </div>
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>01</span> Co robię</p>
+          <h2 id="uslugi-h">Cztery rzeczy, w których mogę pomóc</h2>
+        </header>
 
-        <div class="grid grid--4">
-          <article class="card reveal">
-            <div class="card__icon">⚙️</div>
-            <h3>Automatyzacja procesów</h3>
-            <p>Łączymy Twoje aplikacje (e-mail, CRM, arkusze, faktury) tak, żeby dane przepływały same — bez kopiowania i przepisywania.</p>
-            <ul class="card__list">
-              <li>Make, Zapier, n8n</li>
-              <li>Obsługa zapytań i zamówień</li>
-              <li>Raporty generowane automatycznie</li>
-            </ul>
+        <ol class="services">
+          <li class="service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6.3 8.2l4.4 7.6M17.7 8.2l-4.4 7.6"/></svg>
+            <h3>Automatyzacje między aplikacjami</h3>
+            <p>Jeśli ktoś w firmie regularnie kopiuje dane z maila do arkusza, z arkusza do CRM, a potem do faktury — to kandydat do automatyzacji. Buduję takie połączenia z obsługą błędów: gdy coś nie przejdzie, dostajesz powiadomienie, zamiast odkryć to po miesiącu.</p>
+            <ul class="tags" aria-label="Narzędzia"><li>Make</li><li>n8n</li><li>Zapier</li><li>Google Workspace</li><li>Microsoft 365</li></ul>
+          </li>
+          <li class="service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5 14 10l7.5 2-7.5 2-2 7.5-2-7.5-7.5-2L10 10z"/></svg>
+            <h3>AI w jednym, konkretnym zadaniu</h3>
+            <p>Zaczynam od jednego zadania — np. klasyfikacji zapytań, wyciągania danych z PDF-ów albo szkiców odpowiedzi do zatwierdzenia — i sprawdzam na Twoich przykładach, czy model radzi sobie wystarczająco dobrze. Jeśli nie, mówię to wprost i proponuję prostsze rozwiązanie.</p>
+            <ul class="tags" aria-label="Narzędzia"><li>API modeli językowych</li><li>asystent na stronę</li><li>dokumenty i PDF</li></ul>
+          </li>
+          <li class="service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M2.5 8.5h19M6 6.3h.01M9 6.3h.01"/></svg>
+            <h3>Strony i landing page</h3>
+            <p>Lekkie strony bez stosu wtyczek, czytelne na telefonie. Formularz od razu trafia tam, gdzie trzeba — do arkusza, CRM albo na komunikator — zamiast ginąć w ogólnej skrzynce.</p>
+            <ul class="tags" aria-label="Zakres"><li>strony firmowe</li><li>landing page</li><li>formularze z automatyzacją</li></ul>
+          </li>
+          <li class="service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v10H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>
+            <h3>Przegląd procesów i warsztaty</h3>
+            <p>Przechodzę z Tobą przez codzienną pracę i spisuję, co da się zautomatyzować, w kolejności: najpierw to, co daje najwięcej przy najmniejszym koszcie. Albo prowadzę warsztat dla zespołu: jak bezpiecznie używać narzędzi AI na Waszych przykładach.</p>
+            <ul class="tags" aria-label="Zakres"><li>lista priorytetów</li><li>warsztat dla zespołu</li></ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PRZYKŁADY -->
+    <section class="section section--light" id="przyklady" aria-labelledby="przyklady-h">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>02</span> Przykładowe automatyzacje</p>
+          <h2 id="przyklady-h">Jak to może wyglądać w praktyce</h2>
+          <p class="notice">
+            <strong>To są przykładowe scenariusze, nie opisy realizacji dla klientów.</strong>
+            Pokazują typ problemów, które rozwiązuję. Czas wdrożenia i efekt zależą od Twoich narzędzi i skali.
+          </p>
+        </header>
+
+        <div class="examples">
+          <article class="example reveal">
+            <p class="example__tag">Przykład A</p>
+            <h3>Zapytania z formularza</h3>
+            <dl class="example__ba">
+              <div><dt>Dziś</dt><dd>Zapytania wpadają na ogólną skrzynkę. Ktoś je czyta, przepisuje do arkusza i odpisuje — kiedy znajdzie czas.</dd></div>
+              <div><dt>Po zmianie</dt><dd>Formularz zapisuje kontakt w CRM, AI oznacza temat i pilność, a szkic odpowiedzi czeka na Twoje zatwierdzenie.</dd></div>
+            </dl>
+            <p class="example__tools">formularz · Make lub n8n · model językowy · CRM</p>
           </article>
 
-          <article class="card reveal">
-            <div class="card__icon">🧠</div>
-            <h3>Wdrożenia AI</h3>
-            <p>Dobieramy i konfigurujemy narzędzia AI do realnych zadań w Twojej firmie — tak, żeby faktycznie oszczędzały czas.</p>
-            <ul class="card__list">
-              <li>Chatboty i asystenci na stronę</li>
-              <li>AI do treści, ofert i maili</li>
-              <li>Analiza dokumentów i danych</li>
-            </ul>
+          <article class="example reveal">
+            <p class="example__tag">Przykład B</p>
+            <h3>Faktury kosztowe z maila</h3>
+            <dl class="example__ba">
+              <div><dt>Dziś</dt><dd>PDF-y z różnych skrzynek są ręcznie zapisywane w folderze, a kwoty i terminy przepisywane do arkusza dla księgowości.</dd></div>
+              <div><dt>Po zmianie</dt><dd>Załączniki same trafiają do folderu, dane (kontrahent, kwota, termin) — do arkusza. Pozycje, których system nie jest pewien, są oznaczone do sprawdzenia.</dd></div>
+            </dl>
+            <p class="example__tools">poczta · dysk w chmurze · odczyt dokumentów · arkusz</p>
           </article>
 
-          <article class="card reveal">
-            <div class="card__icon">💻</div>
-            <h3>Strony internetowe</h3>
-            <p>Nowoczesne, szybkie i responsywne strony oraz landing page, które dobrze wyglądają na telefonie i sprzedają.</p>
-            <ul class="card__list">
-              <li>Strony firmowe i wizytówki</li>
-              <li>Landing page pod kampanie</li>
-              <li>Formularze podpięte pod automatyzacje</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card__icon">🎓</div>
-            <h3>Szkolenia i konsultacje</h3>
-            <p>Pokazujemy Tobie i Twojemu zespołowi, jak na co dzień korzystać z AI i nowinek technologicznych — praktycznie, na Waszych przykładach.</p>
-            <ul class="card__list">
-              <li>Warsztaty dla zespołów</li>
-              <li>Audyt procesów</li>
-              <li>Plan wdrożenia AI</li>
-            </ul>
+          <article class="example reveal">
+            <p class="example__tag">Przykład C</p>
+            <h3>Cotygodniowy raport</h3>
+            <dl class="example__ba">
+              <div><dt>Dziś</dt><dd>W piątek ktoś zbiera liczby z trzech systemów i skleja je w jedną tabelę.</dd></div>
+              <div><dt>Po zmianie</dt><dd>W poniedziałek rano zestawienie samo przychodzi mailem albo na komunikator, z krótkim opisem zmian względem poprzedniego tygodnia.</dd></div>
+            </dl>
+            <p class="example__tools">sklep / CRM · arkusz · harmonogram · e-mail</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- PROCES -->
-    <section class="section section--alt" id="proces">
+    <section class="section" id="proces" aria-labelledby="proces-h">
       <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow">Jak działamy</p>
-          <h2>Od pomysłu do działającego systemu w 4 krokach</h2>
-        </div>
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>03</span> Jak pracuję</p>
+          <h2 id="proces-h">Od pierwszego maila do działającego procesu</h2>
+        </header>
 
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step__num">01</span>
-            <h3>Rozmowa</h3>
-            <p>Bezpłatna konsultacja: poznajemy Twoją firmę i szukamy zadań, które zjadają najwięcej czasu.</p>
+        <ol class="timeline">
+          <li class="reveal">
+            <h3>Opisujesz problem</h3>
+            <p>Kilka zdań wystarczy. Dopytuję o szczegóły: jak często to robicie, kto to robi, w jakich narzędziach.</p>
           </li>
-          <li class="step reveal">
-            <span class="step__num">02</span>
-            <h3>Plan</h3>
-            <p>Przygotowujemy konkretny plan: co automatyzujemy, jakimi narzędziami, ile to kosztuje i ile zaoszczędzisz.</p>
+          <li class="reveal">
+            <h3>Dostajesz propozycję na piśmie</h3>
+            <p>Zakres, narzędzia, koszt wdrożenia i miesięczne koszty abonamentów. Bez zobowiązań.</p>
           </li>
-          <li class="step reveal">
-            <span class="step__num">03</span>
-            <h3>Wdrożenie</h3>
-            <p>Budujemy i testujemy rozwiązanie na Twoich danych. Na każdym etapie widzisz postępy.</p>
+          <li class="reveal">
+            <h3>Wdrażam i testuję</h3>
+            <p>Najpierw na danych testowych, potem na prawdziwych. Dostajesz krótką instrukcję obsługi.</p>
           </li>
-          <li class="step reveal">
-            <span class="step__num">04</span>
-            <h3>Wsparcie</h3>
-            <p>Szkolimy zespół, monitorujemy działanie i rozwijamy system razem z Twoją firmą.</p>
+          <li class="reveal">
+            <h3>Opieka po starcie</h3>
+            <p>Gdy zmieni się któreś z narzędzi, dostosowuję automatyzację. Zakres opieki ustalamy osobno.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- KORZYŚCI -->
-    <section class="section" id="korzysci">
-      <div class="container split">
-        <div class="reveal">
-          <p class="eyebrow">Korzyści</p>
-          <h2>Co zyskujesz dzięki automatyzacji i AI?</h2>
-          <p class="muted">
-            Większość firm traci kilka godzin tygodniowo na czynności, które da się zautomatyzować:
-            przepisywanie danych, odpowiadanie na te same pytania, ręczne raporty.
-            Odzyskaj ten czas.
-          </p>
-          <a href="#kontakt" class="btn">Sprawdź, co da się zautomatyzować</a>
+    <!-- KOSZTY -->
+    <section class="section section--alt" id="koszty" aria-labelledby="koszty-h">
+      <div class="container pricing">
+        <header class="pricing__head reveal">
+          <p class="eyebrow"><span>04</span> Koszty</p>
+          <h2 id="koszty-h">Orientacyjne widełki</h2>
+          <p>Dokładną kwotę podaję po rozmowie, na piśmie. Abonamenty narzędzi (np. Make, n8n w chmurze, API modelu) opłacasz bezpośrednio u dostawcy — wiesz, za co płacisz.</p>
+        </header>
+
+        <!-- TODO(właściciel): wpisz prawdziwe widełki i usuń oznaczenia [DO POTWIERDZENIA]. -->
+        <table class="price-table reveal">
+          <caption class="todo">[DO POTWIERDZENIA PRZEZ WŁAŚCICIELA] — kwoty poniżej nie są jeszcze ustalone</caption>
+          <thead>
+            <tr><th scope="col">Zakres</th><th scope="col">Orientacyjnie (netto)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Pojedyncza automatyzacja<small>np. formularz → arkusz → e-mail</small></th><td><span class="todo">[DO UZUPEŁNIENIA: od … zł]</span></td></tr>
+            <tr><th scope="row">Automatyzacja z elementem AI<small>np. klasyfikacja zapytań, odczyt faktur</small></th><td><span class="todo">[DO UZUPEŁNIENIA: … – … zł]</span></td></tr>
+            <tr><th scope="row">Strona lub landing page<small>z formularzem podpiętym pod proces</small></th><td><span class="todo">[DO UZUPEŁNIENIA: … – … zł]</span></td></tr>
+            <tr><th scope="row">Przegląd procesów / warsztat<small>lista priorytetów lub szkolenie zespołu</small></th><td><span class="todo">[DO UZUPEŁNIENIA: … zł]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- O MNIE -->
+    <section class="section" id="o-mnie" aria-labelledby="o-mnie-h">
+      <div class="container about">
+        <!-- TODO(właściciel): podmień placeholder na <img src="img/zdjecie.jpg" alt="Imię Nazwisko" width="480" height="560"> -->
+        <div class="about__photo reveal" role="img" aria-label="Miejsce na zdjęcie właściciela (do uzupełnienia)">
+          <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false"><circle cx="60" cy="52" r="24"/><path d="M18 136c4-28 22-44 42-44s38 16 42 44"/></svg>
+          <span class="todo">[DO UZUPEŁNIENIA: zdjęcie]</span>
         </div>
 
-        <div class="benefits">
-          <div class="benefit reveal">
-            <span class="benefit__icon">⏱️</span>
-            <div><h3>Więcej czasu</h3><p>Rutynowe zadania wykonują się same, 24/7.</p></div>
-          </div>
-          <div class="benefit reveal">
-            <span class="benefit__icon">🎯</span>
-            <div><h3>Mniej błędów</h3><p>Systemy nie mylą cyfr i nie zapominają o mailach.</p></div>
-          </div>
-          <div class="benefit reveal">
-            <span class="benefit__icon">⚡</span>
-            <div><h3>Szybsza obsługa klienta</h3><p>Odpowiedź w minuty zamiast w dni.</p></div>
-          </div>
-          <div class="benefit reveal">
-            <span class="benefit__icon">📈</span>
-            <div><h3>Łatwiejszy rozwój</h3><p>Obsłużysz więcej klientów bez zatrudniania kolejnych osób do papierologii.</p></div>
-          </div>
+        <div class="about__text reveal">
+          <p class="eyebrow"><span>05</span> Kto za tym stoi</p>
+          <h2 id="o-mnie-h"><span class="todo">[DO UZUPEŁNIENIA: imię i nazwisko]</span></h2>
+          <p class="lead">Iskrę AI prowadzę jednoosobowo. Rozmawiasz z osobą, która potem buduje i utrzymuje Twoją automatyzację — bez pośredników i przekazywania sprawy dalej.</p>
+          <p class="todo todo--block">[DO UZUPEŁNIENIA: 2–3 zdania o sobie — doświadczenie zawodowe, w jakich branżach pracujesz, skąd zainteresowanie automatyzacją.]</p>
+
+          <h3 class="about__sub">Realizacje</h3>
+          <p class="todo todo--block">[DO UZUPEŁNIENIA: prawdziwe realizacje — tylko za zgodą klienta. Do tego czasu ta sekcja może zostać usunięta.]</p>
+
+          <p class="about__links"><span class="todo">[DO UZUPEŁNIENIA: link do LinkedIn / GitHub / portfolio]</span></p>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section section--alt" id="faq">
-      <div class="container container--narrow">
-        <div class="section__head reveal">
-          <p class="eyebrow">FAQ</p>
-          <h2>Najczęściej zadawane pytania</h2>
-        </div>
+    <section class="section section--alt" id="faq" aria-labelledby="faq-h">
+      <div class="container faq-wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>06</span> FAQ</p>
+          <h2 id="faq-h">Pytania, które słyszę najczęściej</h2>
+        </header>
 
         <div class="faq">
           <details class="reveal">
             <summary>Czy muszę znać się na technologii?</summary>
-            <p>Nie. Tłumaczymy wszystko prostym językiem, a gotowe rozwiązanie obsługujesz tak samo jak dotąd — tylko z mniejszą ilością pracy.</p>
+            <p>Nie. Potrzebuję od Ciebie opisu, jak dziś wygląda praca, i dostępu do używanych narzędzi. Po wdrożeniu dostajesz instrukcję — tak krótką, jak się da.</p>
           </details>
           <details class="reveal">
-            <summary>Ile kosztuje automatyzacja?</summary>
-            <p>To zależy od zakresu. Po bezpłatnej konsultacji dostajesz konkretną wycenę i szacunek, ile czasu (i pieniędzy) zaoszczędzisz.</p>
+            <summary>Ile to kosztuje?</summary>
+            <p>Zależy od liczby kroków i systemów, które trzeba połączyć. Orientacyjne widełki są w sekcji „Koszty”, a konkretną kwotę podaję w propozycji na piśmie, zanim cokolwiek zaczniemy.</p>
           </details>
           <details class="reveal">
             <summary>Ile trwa wdrożenie?</summary>
-            <p>Proste automatyzacje uruchamiamy zwykle w kilka dni, strony internetowe w 1–3 tygodnie. Większe projekty dzielimy na etapy.</p>
+            <p>Termin podaję w propozycji, bo zależy od zakresu i od tego, jak szybko dostanę dostępy. Połączenie dwóch aplikacji to zwykle mniej pracy niż projekt z AI i kilkoma systemami.</p>
           </details>
           <details class="reveal">
-            <summary>Czy moje dane są bezpieczne?</summary>
-            <p>Tak. Korzystamy ze sprawdzonych narzędzi, dbamy o zgodność z RODO i zawsze ustalamy, jakie dane i gdzie są przetwarzane.</p>
+            <summary>Co z danymi i RODO?</summary>
+            <p>Przed startem ustalamy, jakie dane przechodzą przez automatyzację i u jakich dostawców są przetwarzane. Tam, gdzie to wymagane, zawieramy umowę powierzenia przetwarzania danych. Dane osobowe trafiają do modelu AI tylko wtedy, gdy jest to potrzebne i uzgodnione.</p>
           </details>
           <details class="reveal">
-            <summary>Co jeśli coś przestanie działać?</summary>
-            <p>Po wdrożeniu zapewniamy wsparcie i monitoring. Jeśli coś się zmieni (np. aplikacja, z której korzystasz), dostosujemy automatyzację.</p>
+            <summary>Co, jeśli automatyzacja przestanie działać?</summary>
+            <p>Każda automatyzacja ma powiadomienie o błędzie, więc problem widać od razu. W ramach opieki poprawiam to w uzgodnionym czasie; poza nią wyceniam poprawkę przed rozpoczęciem pracy.</p>
           </details>
         </div>
       </div>
     </section>
 
     <!-- KONTAKT -->
-    <section class="section" id="kontakt">
-      <div class="container">
-        <div class="contact reveal">
-          <div class="contact__text">
-            <p class="eyebrow">Kontakt</p>
-            <h2>Porozmawiajmy o Twojej firmie</h2>
-            <p>Napisz, czym się zajmujesz i co zabiera Ci najwięcej czasu. Odezwiemy się w ciągu 24 godzin z propozycją bezpłatnej konsultacji.</p>
-            <ul class="contact__info">
-              <li>✉️ <a href="mailto:kontakt@iskra-ai.pl">kontakt@iskra-ai.pl</a></li>
-              <li>📞 <a href="tel:+48000000000">+48 000 000 000</a></li>
-              <li>📍 Polska · pracujemy zdalnie</li>
-            </ul>
+    <section class="section section--contact" id="kontakt" aria-labelledby="kontakt-h">
+      <div class="container contact">
+        <div class="contact__text reveal">
+          <p class="eyebrow"><span>07</span> Kontakt</p>
+          <h2 id="kontakt-h">Opisz jedną rzecz, która zabiera Ci czas</h2>
+          <p>Wystarczy kilka zdań: czym zajmuje się firma, co robicie ręcznie i jak często. Każdą wiadomość czytam i odpisuję osobiście — z pytaniami albo propozycją krótkiej rozmowy online.</p>
+          <ul class="contact__info">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <a data-contact-email href="#kontakt">adres e-mail pojawi się po załadowaniu strony</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Polska · pracuję zdalnie
+            </li>
+          </ul>
+        </div>
+
+        <!--
+          Formularz NIE wysyła danych na serwer (GitHub Pages to hosting statyczny).
+          Po kliknięciu otwiera program pocztowy z gotową wiadomością (mailto).
+
+          Jak podpiąć prawdziwą wysyłkę (wtedy zmień też tekst przycisku i opis poniżej):
+          - Formspree: załóż formularz na formspree.io, ustaw w script.js FORM_ENDPOINT = 'https://formspree.io/f/XXXX'.
+          - Make: scenariusz z modułem „Webhooks → Custom webhook”, skopiuj URL do FORM_ENDPOINT.
+          - n8n: węzeł „Webhook” (metoda POST), adres produkcyjny wpisz do FORM_ENDPOINT.
+          Pamiętaj, żeby dopisać wybranego dostawcę do polityki prywatności.
+        -->
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="f-name">Imię</label>
+            <input id="f-name" type="text" name="name" required autocomplete="given-name" aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" name="email" required autocomplete="email" inputmode="email" aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-topic">Temat</label>
+            <select id="f-topic" name="topic">
+              <option>Automatyzacja procesu</option>
+              <option>AI w konkretnym zadaniu</option>
+              <option>Strona internetowa</option>
+              <option>Przegląd procesów / warsztat</option>
+              <option>Jeszcze nie wiem</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-message">Co robicie ręcznie i jak często?</label>
+            <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-hint f-message-err"></textarea>
+            <p class="field__hint" id="f-message-hint">Np. „Codziennie ok. 20 zapytań z formularza przepisujemy do arkusza i odpisujemy ręcznie”.</p>
+            <p class="field__error" id="f-message-err"></p>
+          </div>
+          <div class="field field--check">
+            <input id="f-consent" type="checkbox" name="consent" required aria-describedby="f-consent-err">
+            <label for="f-consent">Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na wiadomość. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</label>
+            <p class="field__error" id="f-consent-err"></p>
           </div>
 
-          <form class="form" id="contact-form" novalidate>
-            <label>
-              Imię
-              <input type="text" name="name" required autocomplete="name" placeholder="Jan">
-            </label>
-            <label>
-              E-mail
-              <input type="email" name="email" required autocomplete="email" placeholder="jan@firma.pl">
-            </label>
-            <label>
-              Czym mogę pomóc?
-              <select name="topic">
-                <option>Automatyzacja procesów</option>
-                <option>Wdrożenie AI</option>
-                <option>Strona internetowa</option>
-                <option>Szkolenie / konsultacja</option>
-                <option>Jeszcze nie wiem</option>
-              </select>
-            </label>
-            <label>
-              Wiadomość
-              <textarea name="message" rows="4" required placeholder="Opisz krótko swoją firmę i wyzwanie…"></textarea>
-            </label>
-            <button type="submit" class="btn btn--full">Wyślij wiadomość</button>
-            <p class="form__status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
+          <button type="submit" class="btn btn--full">Przygotuj wiadomość w programie pocztowym</button>
+          <p class="form__note">Kliknięcie otworzy Twój program pocztowy z gotowym tekstem. Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij” w poczcie.</p>
+          <noscript><p class="form__note">Formularz wymaga włączonego JavaScriptu.</p></noscript>
+
+          <div class="form__status" role="status" aria-live="polite"></div>
+          <div class="form__fallback" hidden>
+            <p>Jeśli program pocztowy się nie otworzył, skopiuj wiadomość lub napisz na <a data-contact-email href="#kontakt">adres kontaktowy</a>.</p>
+            <button type="button" class="btn btn--ghost" id="copy-message">Kopiuj wiadomość</button>
+            <label class="visually-hidden" for="message-preview">Treść wiadomości do skopiowania</label>
+            <textarea id="message-preview" class="form__preview" rows="6" readonly hidden></textarea>
+          </div>
+        </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <a href="#top" class="logo logo--small">
-        <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2 5 14h6l-1.5 8L19 9.5h-6z"/></svg></span>
-        Iskra<span class="logo__ai">AI</span>
-      </a>
-      <p>© <span id="year"></span> Iskra AI. Automatyzacje, AI i strony internetowe.</p>
-      <a href="#top" class="footer__top">Do góry ↑</a>
+      <p>© <span id="year">2026</span> Iskra AI · <span class="todo">[DO UZUPEŁNIENIA: dane firmy, np. NIP — jeśli dotyczy]</span></p>
+      <nav aria-label="Stopka">
+        <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="#top">Do góry</a>
+      </nav>
     </div>
   </footer>
 
